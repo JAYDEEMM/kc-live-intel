@@ -1,5 +1,6 @@
-// Pulls Kansas City-area music and sports events from Ticketmaster and SeatGeek into events.json.
-// Usage: TICKETMASTER_KEY=... SEATGEEK_CLIENT_ID=... node fetch.mjs   (either key alone also works)
+// Pulls Kansas City-area music and sports events into events.json: Ticketmaster and SeatGeek when keys are set,
+// plus keyless pro and college schedules from MLB and ESPN.
+// Usage: [TICKETMASTER_KEY=...] [SEATGEEK_CLIENT_ID=...] node fetch.mjs
 import { writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
@@ -42,14 +43,69 @@ export function fromSeatGeek(e) {
   return { id: `sg-${e.id}`, title: e.title, type, date, time: e.time_tbd ? null : e.datetime_local.slice(11, 16), venue: e.venue.name, ...at, url: e.url };
 }
 
-// The same game or show often appears on both sites. Keep Ticketmaster's copy.
+// Kansas City wall-clock date and time for a UTC timestamp.
+export function central(iso) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  }).formatToParts(new Date(iso)).map((x) => [x.type, x.value]));
+  return { date: `${p.year}-${p.month}-${p.day}`, time: `${p.hour}:${p.minute}` };
+}
+
+// Keyless sports: MLB's public Stats API for the Royals, ESPN's public schedule feeds for everyone else.
+const KAUFFMAN = { venue: 'Kauffman Stadium', lat: 39.0517, lon: -94.4803 };
+const ESPN_TEAMS = [
+  { path: 'football/nfl', id: '12', venue: 'GEHA Field at Arrowhead Stadium', lat: 39.0489, lon: -94.4839 },
+  { path: 'soccer/usa.1', id: '186', venue: "Children's Mercy Park", lat: 39.1218, lon: -94.8231 },
+  { path: 'soccer/usa.nwsl', id: '20907', venue: 'CPKC Stadium', lat: 39.1136, lon: -94.5695 },
+  { path: 'football/college-football', id: '2305', venue: 'David Booth Kansas Memorial Stadium', lat: 38.9634, lon: -95.2459 },
+  { path: 'basketball/mens-college-basketball', id: '2305', venue: 'Allen Fieldhouse', lat: 38.9544, lon: -95.2525 },
+  { path: 'basketball/womens-college-basketball', id: '2305', venue: 'Allen Fieldhouse', lat: 38.9544, lon: -95.2525 },
+  { path: 'basketball/mens-college-basketball', id: '140', venue: 'Swinney Center', lat: 39.0335, lon: -94.5786 },
+];
+
+export function fromMlb(g) {
+  if (g.teams?.home?.team?.id !== 118 || g.venue?.id !== 7) return null; // Royals at Kauffman only, not spring training
+  const { date, time } = central(g.gameDate);
+  return { id: `mlb-${g.gamePk}`, title: `${g.teams.away.team.name} at Kansas City Royals`, type: 'sports', date,
+    time: g.status?.startTimeTBD ? null : time, ...KAUFFMAN, url: `https://www.mlb.com/gameday/${g.gamePk}` };
+}
+
+// shortcut: a "home" game played at a neutral site is pinned at the team's usual venue; rare, fix if one shows up wrong.
+export function fromEspn(e, team) {
+  const comp = e.competitions?.[0];
+  if (comp?.competitors?.find((c) => c.homeAway === 'home')?.team?.id !== team.id) return null;
+  const { date, time } = central(e.date);
+  return { id: `espn-${e.id}`, title: e.name, type: 'sports', date, time: comp.timeValid === false ? null : time,
+    venue: team.venue, lat: team.lat, lon: team.lon, url: e.links?.find((l) => l.href?.startsWith('https://'))?.href ?? null };
+}
+
+async function sportsSchedules() {
+  const out = [];
+  for (const year of [2026, 2027]) {
+    const j = await getJSON(`https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=118&season=${year}`);
+    out.push(...(j.dates ?? []).flatMap((d) => d.games.map(fromMlb)));
+  }
+  for (const team of ESPN_TEAMS) {
+    // Schedules move between "current" and next season as leagues release them, so ask for all three.
+    for (const season of ['', '?season=2027', '?season=2028']) {
+      const j = await getJSON(`https://site.api.espn.com/apis/site/v2/sports/${team.path}/teams/${team.id}/schedule${season}`);
+      out.push(...(j.events ?? []).map((e) => fromEspn(e, team)));
+    }
+  }
+  return out.filter(Boolean);
+}
+
+// The same game or show often appears in more than one source. The first source listed wins.
 // shortcut: "same" = same day, same type, venues within ~300 m; two different shows at neighbouring venues on one night would merge. Upgrade to title matching if that shows up.
-export function merge(tm, sg) {
+export function merge(...sources) {
   const near = (a, b) => Math.abs(a.lat - b.lat) < 0.003 && Math.abs(a.lon - b.lon) < 0.004;
-  const byDay = Map.groupBy(tm, (e) => e.date + e.type);
-  const unique = (list) => [...new Map(list.map((e) => [e.id, e])).values()];
-  return [...unique(tm), ...unique(sg).filter((e) => !(byDay.get(e.date + e.type) ?? []).some((t) => near(t, e)))]
-    .sort((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? '')));
+  const kept = new Map(); // date+type -> events kept so far
+  for (const list of sources) {
+    const added = [...new Map(list.map((e) => [e.id, e])).values()]
+      .filter((e) => !(kept.get(e.date + e.type) ?? []).some((k) => near(k, e)));
+    for (const e of added) kept.set(e.date + e.type, [...(kept.get(e.date + e.type) ?? []), e]);
+  }
+  return [...kept.values()].flat().sort((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? '')));
 }
 
 async function ticketmaster(key) {
@@ -94,13 +150,14 @@ async function seatgeek(clientId) {
 
 async function main() {
   const { TICKETMASTER_KEY, SEATGEEK_CLIENT_ID } = process.env;
-  if (!TICKETMASTER_KEY && !SEATGEEK_CLIENT_ID) throw new Error('Set TICKETMASTER_KEY and/or SEATGEEK_CLIENT_ID');
   // A failed source throws, so events.json is never overwritten with partial data.
   const tm = TICKETMASTER_KEY ? await ticketmaster(TICKETMASTER_KEY) : (console.warn('No TICKETMASTER_KEY, skipping Ticketmaster'), []);
   const sg = SEATGEEK_CLIENT_ID ? await seatgeek(SEATGEEK_CLIENT_ID) : (console.warn('No SEATGEEK_CLIENT_ID, skipping SeatGeek'), []);
-  const events = merge(tm, sg);
+  const sports = await sportsSchedules();
+  const today = central(new Date().toISOString()).date;
+  const events = merge(tm, sg, sports).filter((e) => e.date >= today && e.date <= '2027-12-31');
   await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), events }, null, 1) + '\n');
-  console.log(`Ticketmaster ${tm.length}, SeatGeek ${sg.length}, saved ${events.length} after removing duplicates`);
+  console.log(`Ticketmaster ${tm.length}, SeatGeek ${sg.length}, MLB/ESPN ${sports.length}, saved ${events.length} after removing duplicates and past dates`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
