@@ -30,6 +30,8 @@
   .teams { margin-top: 8px; }
   .team { font: inherit; font-size: 12px; color: var(--text); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px 5px 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
   .team::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: linear-gradient(135deg, var(--a) 50%, var(--b) 50%); box-shadow: 0 0 0 1px rgba(255,255,255,.35); }
+  .team.logo::before { display: none; }
+  .team img { width: 20px; height: 20px; object-fit: contain; padding: 2px; box-sizing: border-box; background: #fff; border-radius: 50%; } /* white disc keeps navy logos readable on the dark panel */
   .team[aria-pressed="true"] { border-color: var(--b); background: color-mix(in srgb, var(--a) 35%, transparent); box-shadow: 0 0 14px -2px var(--b); }
   .team:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
   .updated { margin: 12px 0 0; font-size: 12px; color: var(--muted); }
@@ -81,7 +83,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
 <script type="module">
-import { teamOf, teamsIn } from './teams.mjs';
+import { teamOf, teamsIn, teamButton } from './teams.mjs';
 
 const map = L.map('map', { zoomControl: false }).setView([39.0997, -94.5786], 10);
 L.control.zoom({ position: 'bottomright' }).addTo(map);
@@ -142,9 +144,7 @@ function render() {
 function teamButtons() {
   const row = document.getElementById('teams');
   row.replaceChildren(...teamsIn(events).map((t) => {
-    const b = document.createElement('button');
-    b.className = 'team'; b.textContent = t.name; b.setAttribute('aria-pressed', 'false');
-    b.style.setProperty('--a', t.colors[0]); b.style.setProperty('--b', t.colors[1]);
+    const b = teamButton(t);
     b.addEventListener('click', () => {
       team = team === t ? null : t;
       row.querySelectorAll('.team').forEach((x) => x.setAttribute('aria-pressed', x === b && !!team));
