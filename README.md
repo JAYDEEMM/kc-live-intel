@@ -6,6 +6,17 @@ An interactive map of every concert and sporting event in the Kansas City area (
 - Click a pin to see the venue's events with dates, times and ticket links.
 - Filter by type and by month.
 
+## 3D view
+
+[`3d.html`](3d.html) shows the same events in 3D ([live](https://jaydeemm.github.io/portfolio/tools/kc-events/3d.html)):
+
+- A column rises from each venue with events in the chosen window. Height follows the venue's approximate capacity (square-root scaled, so a 1,500-seat arena stays visible next to Arrowhead).
+- A timeline at the bottom picks a 1-day, 7-day or 30-day window. Press play to step through the year day by day.
+- Gold arcs connect venues whose events start within 3 hours of each other on the same day. "Next busy day" jumps to the next date with an overlap.
+- Camera buttons fly to the metro area, downtown and Power & Light, the Truman Sports Complex and Lawrence, with real 3D buildings from OpenStreetMap.
+
+Capacities are public figures kept in [`overlaps.mjs`](overlaps.mjs). Arcs mark scheduling overlaps only; they aren't a traffic forecast.
+
 ## Data
 
 [`fetch.mjs`](fetch.mjs) combines:
@@ -23,8 +34,8 @@ Needs Node 22 or newer. Sports work with no keys; concerts need a Ticketmaster o
 
 ```bash
 node fetch.mjs                # add TICKETMASTER_KEY=... and/or SEATGEEK_CLIENT_ID=... in front for concerts
-python3 -m http.server 8000   # then open http://localhost:8000
-node --test                   # tests for parsing and de-duplication
+python3 -m http.server 8000   # then open http://localhost:8000 (2D) or /3d.html
+node --test                   # tests for parsing, de-duplication, overlaps and capacities
 ```
 
-Built with [Leaflet](https://leafletjs.com) and [OpenStreetMap](https://www.openstreetmap.org) tiles. No framework, no build step.
+2D map: [Leaflet](https://leafletjs.com) with [OpenStreetMap](https://www.openstreetmap.org) tiles. 3D view: [MapLibre GL JS](https://maplibre.org) and [deck.gl](https://deck.gl) on [OpenFreeMap](https://openfreemap.org) tiles. No framework, no build step, no API keys for the maps.

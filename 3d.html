@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KC Live 3D</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.css">
+<style>
+  :root { --bg: #0b0d14; --panel: rgba(16, 19, 30, .84); --text: #eef0f7; --muted: #9aa1b5; --line: rgba(255,255,255,.1);
+          --music: #ff4fa3; --sports: #2ee6d6; --overlap: #ffc847; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 system-ui, -apple-system, sans-serif; }
+  #map { position: fixed; inset: 0; }
+  .glass { position: fixed; z-index: 2; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; backdrop-filter: blur(12px); }
+  .top { top: 16px; left: 16px; width: min(380px, calc(100% - 32px)); padding: 16px 18px; }
+  .bottom { left: 50%; bottom: 16px; transform: translateX(-50%); width: min(760px, calc(100% - 32px)); padding: 12px 16px; }
+  h1 { margin: 0; font-size: 22px; letter-spacing: -.02em; }
+  h1 span { background: linear-gradient(90deg, var(--music), var(--sports)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  h1 a { float: right; font-size: 13px; font-weight: 500; color: var(--muted); margin-top: 6px; }
+  .stats { margin: 4px 0 12px; color: var(--muted); }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .row + .row { margin-top: 8px; }
+  button, select { font: inherit; color: var(--text); background: #151926; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+  button:hover { border-color: rgba(255,255,255,.3); }
+  button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  button:disabled { opacity: .45; cursor: default; }
+  .chip { color: var(--muted); background: transparent; }
+  .chip[aria-pressed="true"] { color: var(--text); border-color: var(--c); box-shadow: 0 0 12px -2px var(--c); }
+  .chip::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; background: var(--c); }
+  .cams button { font-size: 12px; padding: 5px 10px; }
+  .legend { margin: 10px 0 0; font-size: 12px; color: var(--muted); }
+  .legend b { color: var(--overlap); font-weight: 600; }
+  .when { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 6px; font-weight: 600; }
+  .when span { color: var(--muted); font-weight: 400; }
+  input[type=range] { flex: 1; min-width: 140px; accent-color: var(--sports); }
+  #play { width: 40px; padding: 6px 0; }
+  #busy { border-color: rgba(255,200,71,.5); color: var(--overlap); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .deck-tooltip { max-width: 300px; }
+  .tip h2 { margin: 0 0 2px; font-size: 15px; }
+  .tip p { margin: 0 0 6px; color: var(--muted); font-size: 12px; }
+  .tip li { margin: 3px 0; padding-left: 8px; border-left: 3px solid var(--c); list-style: none; }
+  .tip ul { margin: 0; padding: 0; }
+  .tip time { color: var(--muted); }
+  .note { position: fixed; z-index: 3; left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: calc(100% - 32px); padding: 14px 18px; }
+  @media (max-width: 600px) {
+    .top { padding: 12px 14px; } .legend { display: none; } h1 { font-size: 19px; }
+    .bottom { bottom: 40px; } /* leave the map credits visible below */
+    .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group { display: none; } /* pinch and two-finger drag replace the buttons */
+  }
+</style>
+</head>
+<body>
+<div id="map" role="region" aria-label="3D map of event venues in the Kansas City area. The panels list the same information as text."></div>
+
+<section class="glass top">
+  <h1><span>KC Live</span> 3D <a href="./">2D map</a></h1>
+  <p class="stats" id="stats" aria-live="polite">Loading events…</p>
+  <div class="row" role="group" aria-label="Event types">
+    <button class="chip" style="--c: var(--music)" data-type="music" aria-pressed="true">Concerts</button>
+    <button class="chip" style="--c: var(--sports)" data-type="sports" aria-pressed="true">Sports</button>
+  </div>
+  <div class="row cams" role="group" aria-label="Camera views">
+    <button data-cam="metro">Metro</button>
+    <button data-cam="downtown">Downtown / P&amp;L</button>
+    <button data-cam="truman">Truman Sports Complex</button>
+    <button data-cam="lawrence">Lawrence</button>
+  </div>
+  <p class="legend">Column height: approx. venue capacity. <b>Gold arcs</b>: events at two venues starting within 3 hours of each other.</p>
+</section>
+
+<section class="glass bottom" aria-label="Timeline">
+  <div class="when"><div id="range">…</div><span id="count"></span></div>
+  <div class="row">
+    <button id="play" aria-label="Play timeline" aria-pressed="false">▶</button>
+    <label class="sr" for="day">Start date</label>
+    <input id="day" type="range" min="0" value="0" step="1">
+    <label class="sr" for="span">Time window</label>
+    <select id="span">
+      <option value="1">1 day</option>
+      <option value="7">7 days</option>
+      <option value="30" selected>30 days</option>
+      <option value="0">Everything</option>
+    </select>
+    <button id="busy">Next busy day →</button>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/deck.gl@9.3.12/dist.min.js"></script>
+<script type="module">
+import { overlaps, capacity } from './overlaps.mjs';
+
+const COLORS = { music: [255, 79, 163], sports: [46, 230, 214], mixed: [167, 139, 250] };
+// Square root keeps a 1,500-seat arena visible next to 76,000-seat Arrowhead.
+const height = (seats) => Math.sqrt(seats) * 26;
+const CAMERAS = {
+  metro: { center: [-94.86, 38.99], zoom: innerWidth < 600 ? 7.9 : 8.9, pitch: 52, bearing: -12 },
+  downtown: { center: [-94.583, 39.097], zoom: 14.6, pitch: 62, bearing: 28 },
+  truman: { center: [-94.482, 39.05], zoom: 14.4, pitch: 60, bearing: -38 },
+  lawrence: { center: [-95.25, 38.958], zoom: 14.2, pitch: 58, bearing: 15 },
+};
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const addDays = (date, n) => new Date(Date.parse(date + 'T00:00Z') + n * 864e5).toISOString().slice(0, 10);
+const fmtDay = (d, year) => new Date(d + 'T12:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', ...(year && { year: 'numeric' }) });
+const fmtTime = (t) => t ? new Date(`2000-01-01T${t}`).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) : 'time TBA';
+
+const map = new maplibregl.Map({ container: 'map', style: 'https://tiles.openfreemap.org/styles/dark', ...CAMERAS.metro, maxPitch: 75,
+  attributionControl: { compact: true, customAttribution: 'Events: MLB, ESPN, Ticketmaster, SeatGeek' } });
+// Keep the view's centre clear of the top panel and bottom timeline.
+const pad = () => ({ top: document.querySelector('.top').offsetHeight + 16, bottom: document.querySelector('.bottom').offsetHeight + 16, left: 0, right: 0 });
+map.setPadding(pad());
+map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
+map.on('load', () => {
+  // The style's buildings are flat; extrude them using OpenStreetMap heights.
+  map.addLayer({ id: 'buildings-3d', type: 'fill-extrusion', source: 'openmaptiles', 'source-layer': 'building', minzoom: 13,
+    paint: { 'fill-extrusion-color': '#20263a', 'fill-extrusion-opacity': 0.9,
+      'fill-extrusion-height': ['coalesce', ['get', 'render_height'], 6], 'fill-extrusion-base': ['coalesce', ['get', 'render_min_height'], 0] } });
+  if (map.getLayer('building')) map.setLayoutProperty('building', 'visibility', 'none');
+});
+
+const overlay = new deck.MapboxOverlay({ interleaved: true, layers: [], getTooltip: tooltip });
+map.addControl(overlay);
+
+let events = [], today, last;
+const types = new Set(['music', 'sports']);
+
+function windowDates() {
+  const span = Number($('span').value);
+  const start = span ? addDays(today, Number($('day').value)) : today;
+  return { start, end: span ? addDays(start, span - 1) : last, span };
+}
+
+function render() {
+  const { start, end, span } = windowDates();
+  const shown = events.filter((e) => types.has(e.type) && e.date >= start && e.date <= end);
+  const venues = [...Map.groupBy(shown, (e) => `${e.lat},${e.lon}`).values()].map((list) => {
+    const music = list.filter((e) => e.type === 'music').length;
+    const kind = music === list.length ? 'music' : music ? 'mixed' : 'sports';
+    return { position: [list[0].lon, list[0].lat], venue: list[0].venue, capacity: capacity(list[0].venue), kind, events: list };
+  });
+  const pairs = overlaps(shown);
+  current = { venues, pairs, start, end };
+  draw();
+
+  $('range').textContent = !span ? `Everything: ${fmtDay(start, true)} – ${fmtDay(end, true)}` : span === 1 ? fmtDay(start, true) : `${fmtDay(start)} – ${fmtDay(end, true)}`;
+  $('count').textContent = `${shown.length} events`;
+  $('stats').textContent = `${shown.length.toLocaleString()} events at ${venues.length} venues · ${pairs.length} overlap${pairs.length === 1 ? '' : 's'}`;
+  $('day').disabled = !span;
+}
+
+// Column size in metres shrinks as you zoom in, so columns look about the same on screen at metro and stadium zoom.
+// Close up, Arrowhead and Kauffman (450 m apart) separate; at metro zoom they share one spot anyway.
+let current = { venues: [], pairs: [] };
+function draw() {
+  const k = Math.min(1, 2 ** (9.5 - map.getZoom()));
+  const radius = Math.max(70, 900 * k);
+  overlay.setProps({ layers: [
+    new deck.ColumnLayer({
+      id: 'venues', data: current.venues, getPosition: (v) => v.position, getElevation: (v) => height(v.capacity), elevationScale: k,
+      radius, diskResolution: 32, extruded: true, pickable: true, autoHighlight: true, highlightColor: [255, 255, 255, 90],
+      getFillColor: (v) => [...COLORS[v.kind], 225], material: { ambient: 0.55, diffuse: 0.6, shininess: 40 },
+      transitions: reduceMotion ? {} : { getElevation: 500 }, updateTriggers: { getFillColor: [current.start, current.end] },
+    }),
+    new deck.ArcLayer({
+      id: 'overlaps', data: current.pairs, pickable: true, getWidth: 5, getHeight: 0.6, greatCircle: false,
+      getSourcePosition: ([a]) => [a.lon, a.lat, height(capacity(a.venue)) * k], getTargetPosition: ([, b]) => [b.lon, b.lat, height(capacity(b.venue)) * k],
+      getSourceColor: [255, 200, 71, 240], getTargetColor: [255, 140, 60, 240], updateTriggers: { getSourcePosition: k, getTargetPosition: k },
+    }),
+  ] });
+}
+map.on('zoom', draw);
+
+function tooltip({ object, layer }) {
+  if (!object) return null;
+  const style = { background: '#141824', color: '#eef0f7', border: '1px solid rgba(255,255,255,.12)', borderRadius: '12px', padding: '12px 14px', font: '13px/1.4 system-ui, sans-serif' };
+  if (layer.id === 'overlaps') {
+    const [a, b] = object;
+    return { style, html: `<div class="tip"><h2>Same-day overlap</h2><p>${fmtDay(a.date, true)}</p><ul>${[a, b].map((e) =>
+      `<li style="--c: var(--${e.type})"><time>${fmtTime(e.time)}</time> ${esc(e.title)}<br><small>${esc(e.venue)}</small></li>`).join('')}</ul></div>` };
+  }
+  const list = object.events.slice(0, 6).map((e) => `<li style="--c: var(--${e.type})"><time>${fmtDay(e.date)} · ${fmtTime(e.time)}</time><br>${esc(e.title)}</li>`).join('');
+  const more = object.events.length > 6 ? `<p>+${object.events.length - 6} more</p>` : '';
+  return { style, html: `<div class="tip"><h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window</p><ul>${list}</ul>${more}</div>` };
+}
+
+// Busy days: dates with at least one overlap, for the shown event types.
+function busyDays() {
+  return [...new Set(overlaps(events.filter((e) => types.has(e.type))).map(([a]) => a.date))].sort();
+}
+function updateBusy() {
+  const n = busyDays().length;
+  $('busy').disabled = !n;
+  $('busy').textContent = n ? `Next busy day → (${n})` : 'No busy days yet';
+}
+
+let timer = null;
+function setPlaying(on) {
+  clearInterval(timer); timer = null;
+  $('play').setAttribute('aria-pressed', on); $('play').textContent = on ? '❚❚' : '▶';
+  $('play').setAttribute('aria-label', on ? 'Pause timeline' : 'Play timeline');
+  if (!on) return;
+  if ($('span').value === '0') $('span').value = '7';
+  timer = setInterval(() => {
+    const day = $('day');
+    if (Number(day.value) >= Number(day.max)) return setPlaying(false);
+    day.value = Number(day.value) + 1; render();
+  }, 450);
+}
+
+document.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
+  const on = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', on);
+  on ? types.add(b.dataset.type) : types.delete(b.dataset.type);
+  render(); updateBusy();
+}));
+document.querySelectorAll('[data-cam]').forEach((b) => b.addEventListener('click', () =>
+  map.flyTo({ ...CAMERAS[b.dataset.cam], padding: pad(), duration: reduceMotion ? 0 : 2600, essential: false })));
+$('day').addEventListener('input', () => { setPlaying(false); render(); });
+$('span').addEventListener('change', render);
+$('play').addEventListener('click', () => setPlaying(!timer));
+$('busy').addEventListener('click', () => {
+  const days = busyDays();
+  const current = $('span').value === '1' ? addDays(today, Number($('day').value)) : addDays(today, -1);
+  const next = days.find((d) => d > current) ?? days[0];
+  setPlaying(false);
+  $('span').value = '1';
+  $('day').value = Math.round((Date.parse(next) - Date.parse(today)) / 864e5);
+  render();
+});
+
+fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((data) => {
+  today = new Date().toLocaleDateString('en-CA');
+  events = data.events.filter((e) => e.date >= today);
+  last = events.at(-1)?.date ?? today;
+  $('day').max = Math.max(0, Math.round((Date.parse(last) - Date.parse(today)) / 864e5));
+  render(); updateBusy();
+  if (!events.length) note('No events loaded yet. They appear after the first data refresh.');
+}).catch(() => note('Could not load events. Try reloading the page.'));
+
+function note(msg) { const el = document.createElement('p'); el.className = 'glass note'; el.textContent = msg; document.body.append(el); }
+map.on('error', (e) => console.warn('map:', e.error?.message));
+</script>
+</body>
+</html>
