@@ -27,6 +27,11 @@
   .chip::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; background: var(--c); }
   select { flex: 1; min-width: 140px; background: #151926; color: var(--text); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font: inherit; }
   .chip:focus-visible, select:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  .teams { margin-top: 8px; }
+  .team { font: inherit; font-size: 12px; color: var(--text); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 5px 10px 5px 6px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .team::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: linear-gradient(135deg, var(--a) 50%, var(--b) 50%); box-shadow: 0 0 0 1px rgba(255,255,255,.35); }
+  .team[aria-pressed="true"] { border-color: var(--b); background: color-mix(in srgb, var(--a) 35%, transparent); box-shadow: 0 0 14px -2px var(--b); }
+  .team:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
   .updated { margin: 12px 0 0; font-size: 12px; color: var(--muted); }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
@@ -68,13 +73,16 @@
     <label class="sr" for="month">Month</label>
     <select id="month"><option value="">All of 2026–27</option></select>
   </div>
+  <div class="row teams" id="teams" role="group" aria-label="Teams"></div>
   <p class="updated" id="updated"></p>
 </section>
 <p class="empty" id="empty" hidden></p>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
-<script>
+<script type="module">
+import { teamOf, teamsIn } from './teams.mjs';
+
 const map = L.map('map', { zoomControl: false }).setView([39.0997, -94.5786], 10);
 L.control.zoom({ position: 'bottomright' }).addTo(map);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -92,9 +100,10 @@ function pin(music, sports, cluster) {
   const n = music + sports;
   const size = Math.round(Math.min(64, 26 + Math.log2(n) * 7));
   const kind = !sports ? 'music' : !music ? 'sports' : 'mixed';
+  const colors = team ? `;--fill:linear-gradient(135deg, ${team.colors[0]} 50%, ${team.colors[1]} 50%);--glow:${team.colors[1]};color:#fff;text-shadow:0 1px 2px #000` : '';
   return L.divIcon({
     className: '', iconSize: [size, size],
-    html: `<div class="pin ${kind}${cluster ? ' cluster' : ''}${n >= 20 ? ' big' : ''}" style="--p:${(music / n) * 100}%">${n}</div>`,
+    html: `<div class="pin ${kind}${cluster ? ' cluster' : ''}${n >= 20 ? ' big' : ''}" style="--p:${(music / n) * 100}%${colors}">${n}</div>`,
   });
 }
 
@@ -107,12 +116,13 @@ const layer = L.markerClusterGroup({
 }).addTo(map);
 
 let events = [];
+let team = null; // selected team, or null for everything
 const types = new Set(['music', 'sports']);
 const monthSel = document.getElementById('month');
 
 function render() {
   const month = monthSel.value;
-  const shown = events.filter((e) => types.has(e.type) && (!month || e.date.startsWith(month)));
+  const shown = events.filter((e) => types.has(e.type) && (!month || e.date.startsWith(month)) && (!team || teamOf(e) === team));
   const venues = Map.groupBy(shown, (e) => `${e.lat.toFixed(4)},${e.lon.toFixed(4)}`);
   map.closePopup();
   layer.clearLayers();
@@ -125,7 +135,24 @@ function render() {
     return L.marker([list[0].lat, list[0].lon], { icon: pin(mix.music, mix.sports), mix, title: list[0].venue, alt: list[0].venue })
       .bindPopup(`<div class="pop"><h2>${esc(list[0].venue)}</h2><div class="count">${list.length} event${list.length > 1 ? 's' : ''}</div><ul>${rows}</ul></div>`);
   }));
-  document.getElementById('stats').textContent = `${shown.length.toLocaleString()} events at ${venues.size} venues`;
+  document.getElementById('stats').textContent = `${team ? team.name + ': ' : ''}${shown.length.toLocaleString()} event${shown.length === 1 ? '' : 's'} at ${venues.size} venue${venues.size === 1 ? '' : 's'}`;
+}
+
+// One button per team with events; a second click on the same team shows everything again.
+function teamButtons() {
+  const row = document.getElementById('teams');
+  row.replaceChildren(...teamsIn(events).map((t) => {
+    const b = document.createElement('button');
+    b.className = 'team'; b.textContent = t.name; b.setAttribute('aria-pressed', 'false');
+    b.style.setProperty('--a', t.colors[0]); b.style.setProperty('--b', t.colors[1]);
+    b.addEventListener('click', () => {
+      team = team === t ? null : t;
+      row.querySelectorAll('.team').forEach((x) => x.setAttribute('aria-pressed', x === b && !!team));
+      render();
+      if (layer.getLayers().length) map.flyToBounds(layer.getBounds(), { paddingTopLeft: [24, 300], paddingBottomRight: [24, 24], maxZoom: team ? 14 : 12 });
+    });
+    return b;
+  }));
 }
 
 document.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
@@ -141,9 +168,10 @@ fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new E
   for (const m of [...new Set(events.map((e) => e.date.slice(0, 7)))]) monthSel.add(new Option(fmtMonth(m), m));
   if (data.updated) document.getElementById('updated').textContent = `Updated ${new Date(data.updated).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}`;
   if (!events.length) showEmpty('No events loaded yet. They appear after the first data refresh.');
+  teamButtons();
   render();
   // Frame every venue once on load; top padding keeps pins out from under the filter panel.
-  if (events.length) map.fitBounds(layer.getBounds(), { paddingTopLeft: [24, 260], paddingBottomRight: [24, 24], maxZoom: 12 });
+  if (events.length) map.fitBounds(layer.getBounds(), { paddingTopLeft: [24, 300], paddingBottomRight: [24, 24], maxZoom: 12 });
 }).catch(() => showEmpty('Could not load events. Try reloading the page.'));
 
 function showEmpty(msg) { const el = document.getElementById('empty'); el.textContent = msg; el.hidden = false; }

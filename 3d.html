@@ -28,6 +28,9 @@
   .chip[aria-pressed="true"] { color: var(--text); border-color: var(--c); box-shadow: 0 0 12px -2px var(--c); }
   .chip::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; background: var(--c); }
   .cams button { font-size: 12px; padding: 5px 10px; }
+  .team { font-size: 12px; background: transparent; padding: 5px 10px 5px 6px; display: inline-flex; align-items: center; gap: 6px; }
+  .team::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: linear-gradient(135deg, var(--a) 50%, var(--b) 50%); box-shadow: 0 0 0 1px rgba(255,255,255,.35); }
+  .team[aria-pressed="true"] { border-color: var(--b); background: color-mix(in srgb, var(--a) 35%, transparent); box-shadow: 0 0 14px -2px var(--b); }
   .legend { margin: 10px 0 0; font-size: 12px; color: var(--muted); }
   .legend b { color: var(--overlap); font-weight: 600; }
   .when { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 6px; font-weight: 600; }
@@ -66,6 +69,7 @@
     <button data-cam="truman">Truman Sports Complex</button>
     <button data-cam="lawrence">Lawrence</button>
   </div>
+  <div class="row" id="teams" role="group" aria-label="Teams"></div>
   <p class="legend">Column height: approx. venue capacity. <b>Gold arcs</b>: events at two venues starting within 3 hours of each other.</p>
 </section>
 
@@ -90,6 +94,14 @@
 <script src="https://cdn.jsdelivr.net/npm/deck.gl@9.3.12/dist.min.js"></script>
 <script type="module">
 import { overlaps, capacity } from './overlaps.mjs';
+import { teamOf, teamsIn } from './teams.mjs';
+
+// Team color for a column; navy-type colors are lightened so they show up on the dark map.
+const columnColor = (hex) => {
+  const rgb = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  const dark = 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2] < 60;
+  return rgb.map((c) => Math.round(dark ? c + (255 - c) * 0.4 : c));
+};
 
 const COLORS = { music: [255, 79, 163], sports: [46, 230, 214], mixed: [167, 139, 250] };
 // Square root keeps a 1,500-seat arena visible next to 76,000-seat Arrowhead.
@@ -125,7 +137,10 @@ const overlay = new deck.MapboxOverlay({ interleaved: true, layers: [], getToolt
 map.addControl(overlay);
 
 let events = [], today, last;
+let team = null; // selected team, or null for everything
 const types = new Set(['music', 'sports']);
+// With a team picked: its games, plus whatever overlaps them, so the arcs answer "what else is on that day?"
+const teamPairs = (list) => overlaps(list).filter(([a, b]) => !team || teamOf(a) === team || teamOf(b) === team);
 
 function windowDates() {
   const span = Number($('span').value);
@@ -135,19 +150,21 @@ function windowDates() {
 
 function render() {
   const { start, end, span } = windowDates();
-  const shown = events.filter((e) => types.has(e.type) && e.date >= start && e.date <= end);
+  const inWindow = events.filter((e) => types.has(e.type) && e.date >= start && e.date <= end);
+  const pairs = teamPairs(inWindow);
+  const shown = team ? [...new Set([...inWindow.filter((e) => teamOf(e) === team), ...pairs.flat()])] : inWindow;
   const venues = [...Map.groupBy(shown, (e) => `${e.lat},${e.lon}`).values()].map((list) => {
     const music = list.filter((e) => e.type === 'music').length;
     const kind = music === list.length ? 'music' : music ? 'mixed' : 'sports';
-    return { position: [list[0].lon, list[0].lat], venue: list[0].venue, capacity: capacity(list[0].venue), kind, events: list };
+    const color = team && list.some((e) => teamOf(e) === team) ? columnColor(team.colors[0]) : COLORS[kind];
+    return { position: [list[0].lon, list[0].lat], venue: list[0].venue, capacity: capacity(list[0].venue), color, events: list };
   });
-  const pairs = overlaps(shown);
   current = { venues, pairs, start, end };
   draw();
 
   $('range').textContent = !span ? `Everything: ${fmtDay(start, true)} – ${fmtDay(end, true)}` : span === 1 ? fmtDay(start, true) : `${fmtDay(start)} – ${fmtDay(end, true)}`;
   $('count').textContent = `${shown.length} events`;
-  $('stats').textContent = `${shown.length.toLocaleString()} events at ${venues.length} venues · ${pairs.length} overlap${pairs.length === 1 ? '' : 's'}`;
+  $('stats').textContent = `${team ? team.name + ': ' : ''}${shown.length.toLocaleString()} event${shown.length === 1 ? '' : 's'} at ${venues.length} venue${venues.length === 1 ? '' : 's'} · ${pairs.length} overlap${pairs.length === 1 ? '' : 's'}`;
   $('day').disabled = !span;
 }
 
@@ -161,8 +178,8 @@ function draw() {
     new deck.ColumnLayer({
       id: 'venues', data: current.venues, getPosition: (v) => v.position, getElevation: (v) => height(v.capacity), elevationScale: k,
       radius, diskResolution: 32, extruded: true, pickable: true, autoHighlight: true, highlightColor: [255, 255, 255, 90],
-      getFillColor: (v) => [...COLORS[v.kind], 225], material: { ambient: 0.55, diffuse: 0.6, shininess: 40 },
-      transitions: reduceMotion ? {} : { getElevation: 500 }, updateTriggers: { getFillColor: [current.start, current.end] },
+      getFillColor: (v) => [...v.color, 225], material: { ambient: 0.55, diffuse: 0.6, shininess: 40 },
+      transitions: reduceMotion ? {} : { getElevation: 500 }, updateTriggers: { getFillColor: [current.start, current.end, team?.id] },
     }),
     new deck.ArcLayer({
       id: 'overlaps', data: current.pairs, pickable: true, getWidth: 5, getHeight: 0.6, greatCircle: false,
@@ -188,7 +205,32 @@ function tooltip({ object, layer }) {
 
 // Busy days: dates with at least one overlap, for the shown event types.
 function busyDays() {
-  return [...new Set(overlaps(events.filter((e) => types.has(e.type))).map(([a]) => a.date))].sort();
+  return [...new Set(teamPairs(events.filter((e) => types.has(e.type))).map(([a]) => a.date))].sort();
+}
+
+// One button per team with events. Picking a team shows its whole season and flies to its home venue(s);
+// picking it again goes back to everything.
+function teamButtons() {
+  const row = $('teams');
+  row.replaceChildren(...teamsIn(events).map((t) => {
+    const b = document.createElement('button');
+    b.className = 'team'; b.textContent = t.name; b.setAttribute('aria-pressed', 'false');
+    b.style.setProperty('--a', t.colors[0]); b.style.setProperty('--b', t.colors[1]);
+    b.addEventListener('click', () => {
+      team = team === t ? null : t;
+      row.querySelectorAll('.team').forEach((x) => x.setAttribute('aria-pressed', x === b && !!team));
+      setPlaying(false);
+      if (team) $('span').value = '0';
+      render(); updateBusy();
+      const spots = [...new Map(events.filter((e) => teamOf(e) === team).map((e) => [`${e.lat},${e.lon}`, [e.lon, e.lat]])).values()];
+      const duration = reduceMotion ? 0 : 2600;
+      if (!team || !spots.length) map.flyTo({ ...CAMERAS.metro, padding: pad(), duration });
+      else if (spots.length === 1) map.flyTo({ center: spots[0], zoom: 14.4, pitch: 60, bearing: -30, padding: pad(), duration });
+      else map.fitBounds(spots.reduce((bb, p) => bb.extend(p), new maplibregl.LngLatBounds(spots[0], spots[0])),
+        { padding: { ...pad(), left: 80, right: 80 }, maxZoom: 13.5, pitch: 55, duration });
+    });
+    return b;
+  }));
 }
 function updateBusy() {
   const n = busyDays().length;
@@ -236,6 +278,7 @@ fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new E
   events = data.events.filter((e) => e.date >= today);
   last = events.at(-1)?.date ?? today;
   $('day').max = Math.max(0, Math.round((Date.parse(last) - Date.parse(today)) / 864e5));
+  teamButtons(); map.setPadding(pad()); // the team row makes the panel taller
   render(); updateBusy();
   if (!events.length) note('No events loaded yet. They appear after the first data refresh.');
 }).catch(() => note('Could not load events. Try reloading the page.'));
