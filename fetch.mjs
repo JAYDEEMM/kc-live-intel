@@ -12,7 +12,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function get(url) {
   for (let attempt = 0; ; attempt++) {
-    const res = await fetch(url, { headers: { 'User-Agent': 'KCLiveMap/1.0 (+https://github.com/JAYDEEMM/portfolio)' } });
+    const res = await fetch(url, { headers: { 'User-Agent': 'KCLiveIntel/1.0 (+https://github.com/JAYDEEMM/kc-live-intel)' } });
     if (res.status === 429 && attempt < 3) { await sleep(2000 * (attempt + 1)); continue; }
     if (!res.ok) throw new Error(`HTTP ${res.status} from ${url.split('?')[0]}`); // never log the key
     return res;

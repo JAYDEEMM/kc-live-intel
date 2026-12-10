@@ -1,11 +1,11 @@
-# Cloudflare Worker for the KC Live Map chat bar. Deploy: see README.md in this folder.
+# Cloudflare Worker for the KC Live Intel chat bar. Deploy: see README.md in this folder.
 name = "kc-live-chat"
 main = "worker.mjs"
 compatibility_date = "2026-12-01"
 
 [vars]
 GEMINI_MODEL = "gemini-3.5-flash-lite"
-EVENTS_URL = "https://jaydeemm.github.io/portfolio/tools/kc-events/events.json"
+EVENTS_URL = "https://jaydeemm.github.io/kc-live-intel/events.json"
 # Only these pages may call the Worker (browsers enforce it; the rate limit covers scripts).
 ALLOWED_ORIGINS = "https://jaydeemm.github.io, http://localhost:8765"
 

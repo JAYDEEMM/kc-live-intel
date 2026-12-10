@@ -1,4 +1,6 @@
-# KC Live Map
+# KC Live Intel
+
+**Live:** [2D map](https://jaydeemm.github.io/kc-live-intel/) · [3D view](https://jaydeemm.github.io/kc-live-intel/3d.html)
 
 An interactive map of every concert and sporting event in the Kansas City area (50-mile radius) from today through the end of 2027.
 
@@ -9,7 +11,7 @@ An interactive map of every concert and sporting event in the Kansas City area (
 
 ## 3D view
 
-[`3d.html`](3d.html) shows the same events in 3D ([live](https://jaydeemm.github.io/portfolio/tools/kc-events/3d.html)):
+[`3d.html`](3d.html) shows the same events in 3D ([live](https://jaydeemm.github.io/kc-live-intel/3d.html)):
 
 - A column rises from each venue with events in the chosen window. Height follows the venue's approximate capacity (square-root scaled, so a 1,500-seat arena stays visible next to Arrowhead).
 - A timeline at the bottom picks a 1-day, 7-day or 30-day window. Press play to step through the year day by day.

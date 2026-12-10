@@ -1,4 +1,4 @@
-# KC Live Map chat Worker
+# KC Live Intel chat Worker
 
 A [Cloudflare Worker](https://developers.cloudflare.com/workers/) behind the "Ask" bar on both maps. The page sends a question; the Worker loads the live `events.json`, asks Gemini to answer from that list only, and returns plain text. The Gemini API key lives only in the Worker as a secret, never in the public page.
 
@@ -22,4 +22,4 @@ Then put the printed address in `CHAT_URL` (currently https://kc-live-chat.kcliv
 
 ## Test
 
-`node --test` in `tools/kc-events` runs the Worker's tests with Gemini stubbed, so no key is needed.
+`node --test` in the repo root runs the Worker's tests with Gemini stubbed, so no key is needed.

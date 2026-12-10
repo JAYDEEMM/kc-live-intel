@@ -1,4 +1,4 @@
-// Cloudflare Worker: answers questions about KC Live Map events with Gemini, keeping the API key off the public page.
+// Cloudflare Worker: answers questions about KC Live Intel events with Gemini, keeping the API key off the public page.
 // The page sends only { question }; the Worker loads the live events.json itself, so visitors can't stuff the prompt.
 // Secrets/vars (see wrangler.toml): GEMINI_API_KEY (secret), GEMINI_MODEL, EVENTS_URL, ALLOWED_ORIGINS; LIMITER (rate limit).
 
