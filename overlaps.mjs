@@ -3,15 +3,17 @@
 const minutes = (t) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3, 5));
 const place = (e) => `${e.lat},${e.lon}`;
 
-// Pairs of events at different venues on the same day whose start times are within `hours` of each other.
-// Events without a start time are skipped: we can't say they overlap.
-export function overlaps(events, hours = 3) {
+// Pairs of events at different venues on the same day whose start times are within `hours` of each other,
+// where at least one venue holds `bigCrowd` or more: two club shows on one night isn't news, a club show
+// during a Royals game is. Events without a start time are skipped: we can't say they overlap.
+export function overlaps(events, hours = 3, bigCrowd = 5000) {
   const pairs = [];
   for (const day of Map.groupBy(events.filter((e) => e.time), (e) => e.date).values()) {
     for (let i = 0; i < day.length; i++) {
       for (let j = i + 1; j < day.length; j++) {
         const [a, b] = [day[i], day[j]];
-        if (place(a) !== place(b) && Math.abs(minutes(a.time) - minutes(b.time)) < hours * 60) pairs.push([a, b]);
+        if (place(a) !== place(b) && Math.abs(minutes(a.time) - minutes(b.time)) < hours * 60
+          && Math.max(capacity(a.venue), capacity(b.venue)) >= bigCrowd) pairs.push([a, b]);
       }
     }
   }

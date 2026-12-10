@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-10T20:45:46.113Z",
+ "updated": "2026-12-10T20:59:44.356Z",
  "events": [
-  {
-   "id": "bottleneck-2250-2026-12-10",
-   "title": "Johnny & Public’s Biblical Adventure",
-   "type": "music",
-   "date": "2026-12-10",
-   "time": null,
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/johnny-publics-biblical-adventure/"
-  },
   {
    "id": "vkc-118553-2026-12-10",
    "title": "Holiday Choirs",
@@ -19,7 +8,7 @@
    "date": "2026-12-10",
    "time": null,
    "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
    "lon": -94.582573
   },
@@ -30,7 +19,7 @@
    "date": "2026-12-10",
    "time": null,
    "venue": "Music Hall",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/phantom-of-the-opera/",
    "lat": 39.0979635,
    "lon": -94.5863847
   },
@@ -46,37 +35,15 @@
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401906970/n-dakota-st-kansas"
   },
   {
-   "id": "bottleneck-2234-2026-12-11",
-   "title": "Wonderscope",
+   "id": "bottleneck-2250-2026-12-10",
+   "title": "Johnny & Public’s Biblical Adventure",
    "type": "music",
-   "date": "2026-12-11",
-   "time": null,
+   "date": "2026-12-10",
+   "time": "21:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/wonderscope/"
-  },
-  {
-   "id": "vkc-121907-2026-12-11",
-   "title": "A Celtic Christmas featuring On the Lash",
-   "type": "music",
-   "date": "2026-12-11",
-   "time": null,
-   "venue": "Drexel Hall / Kansas City Irish Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.0679499,
-   "lon": -94.586294
-  },
-  {
-   "id": "vkc-109233-2026-12-11",
-   "title": "Cody Fry Christmas with The Kansas City Symphony",
-   "type": "music",
-   "date": "2026-12-11",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
+   "url": "https://thebottlenecklive.com/event/johnny-publics-biblical-adventure/"
   },
   {
    "id": "vkc-118581-2026-12-11",
@@ -85,7 +52,7 @@
    "date": "2026-12-11",
    "time": null,
    "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
    "lon": -94.582573
   },
@@ -94,11 +61,33 @@
    "title": "Holiday Live Music: Dickens Carolers",
    "type": "music",
    "date": "2026-12-11",
-   "time": null,
+   "time": "18:00",
    "venue": "J. Rieger & Co. Distillery",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/holiday-live-music-dickens-carolers/",
    "lat": 39.119557,
    "lon": -94.548831
+  },
+  {
+   "id": "vkc-121907-2026-12-11",
+   "title": "A Celtic Christmas featuring On the Lash",
+   "type": "music",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "venue": "Drexel Hall / Kansas City Irish Center",
+   "url": "https://www.visitkc.com/events/a-celtic-christmas-featuring-on-the-lash/",
+   "lat": 39.0679499,
+   "lon": -94.586294
+  },
+  {
+   "id": "bottleneck-2234-2026-12-11",
+   "title": "Wonderscope",
+   "type": "music",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/wonderscope/"
   },
   {
    "id": "folly-9015-2026-12-11",
@@ -112,26 +101,15 @@
    "url": "https://follytheater.org/event/christmas-with-zuzu/"
   },
   {
-   "id": "bottleneck-2213-2026-12-12",
-   "title": "The Third Annual Dead Bettys Holiday Spectacular",
+   "id": "vkc-109233-2026-12-11",
+   "title": "Cody Fry Christmas with The Kansas City Symphony",
    "type": "music",
-   "date": "2026-12-12",
-   "time": null,
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/the-third-annual-dead-bettys-holiday-spectacular/"
-  },
-  {
-   "id": "vkc-99978-2026-12-12",
-   "title": "Free Open Jam Hosted by Billy Ebeling",
-   "type": "music",
-   "date": "2026-12-12",
-   "time": null,
-   "venue": "Knuckleheads",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.120526,
-   "lon": -94.54854
+   "date": "2026-12-11",
+   "time": "20:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/cody-fry-christmas-with-the-kansas-city-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "vkc-118583-2026-12-12",
@@ -140,18 +118,29 @@
    "date": "2026-12-12",
    "time": null,
    "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
    "lon": -94.582573
+  },
+  {
+   "id": "vkc-99978-2026-12-12",
+   "title": "Free Open Jam Hosted by Billy Ebeling",
+   "type": "music",
+   "date": "2026-12-12",
+   "time": "12:30",
+   "venue": "Knuckleheads",
+   "url": "https://www.visitkc.com/events/free-open-jam-hosted-by-billy-ebeling/",
+   "lat": 39.120526,
+   "lon": -94.54854
   },
   {
    "id": "vkc-117125-2026-12-12",
    "title": "The Grammy-winning Kansas City Chorale presents: A Chorale Family Christmas",
    "type": "music",
    "date": "2026-12-12",
-   "time": null,
+   "time": "14:00",
    "venue": "Unity Temple on the Plaza",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-a-chorale-family-christmas/",
    "lat": 39.0421855,
    "lon": -94.595077
   },
@@ -160,11 +149,22 @@
    "title": "Holiday Harmonies 2026",
    "type": "music",
    "date": "2026-12-12",
-   "time": "14:30",
+   "time": "19:00",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
    "url": "https://follytheater.org/event/holiday-harmonies-2026/"
+  },
+  {
+   "id": "bottleneck-2213-2026-12-12",
+   "title": "The Third Annual Dead Bettys Holiday Spectacular",
+   "type": "music",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/the-third-annual-dead-bettys-holiday-spectacular/"
   },
   {
    "id": "vkc-118585-2026-12-13",
@@ -173,7 +173,7 @@
    "date": "2026-12-13",
    "time": null,
    "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
    "lon": -94.582573
   },
@@ -206,7 +206,7 @@
    "date": "2026-12-14",
    "time": null,
    "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
    "lon": -94.582573
   },
@@ -217,20 +217,9 @@
    "date": "2026-12-15",
    "time": null,
    "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
    "lon": -94.582573
-  },
-  {
-   "id": "vkc-117128-2026-12-15",
-   "title": "The Grammy-winning Kansas City Chorale presents: Holiday Pops!",
-   "type": "music",
-   "date": "2026-12-15",
-   "time": null,
-   "venue": "1900 Building",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.0344466,
-   "lon": -94.6079701
   },
   {
    "id": "folly-8488-2026-12-15",
@@ -244,15 +233,15 @@
    "url": "https://follytheater.org/event/bachs-musical-offering/"
   },
   {
-   "id": "bottleneck-2268-2026-12-16",
-   "title": "The Elephant in the Room III: Big Bitches & a Christmas Tree",
+   "id": "vkc-117128-2026-12-15",
+   "title": "The Grammy-winning Kansas City Chorale presents: Holiday Pops!",
    "type": "music",
-   "date": "2026-12-16",
-   "time": null,
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/the-elephant-in-the-room-iii-big-bitches-a-christmas-tree/"
+   "date": "2026-12-15",
+   "time": "19:30",
+   "venue": "1900 Building",
+   "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-holiday-pops/",
+   "lat": 39.0344466,
+   "lon": -94.6079701
   },
   {
    "id": "vkc-118591-2026-12-16",
@@ -261,7 +250,7 @@
    "date": "2026-12-16",
    "time": null,
    "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
    "lon": -94.582573
   },
@@ -277,26 +266,15 @@
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401906972/lindenwood-kansas"
   },
   {
-   "id": "bottleneck-2192-2026-12-17",
-   "title": "Bayati",
+   "id": "bottleneck-2268-2026-12-16",
+   "title": "The Elephant in the Room III: Big Bitches & a Christmas Tree",
    "type": "music",
-   "date": "2026-12-17",
-   "time": null,
+   "date": "2026-12-16",
+   "time": "21:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/bayati/"
-  },
-  {
-   "id": "vkc-109236-2026-12-17",
-   "title": "Christmas Festival with The Kansas City Symphony",
-   "type": "music",
-   "date": "2026-12-17",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
+   "url": "https://thebottlenecklive.com/event/the-elephant-in-the-room-iii-big-bitches-a-christmas-tree/"
   },
   {
    "id": "vkc-118593-2026-12-17",
@@ -305,20 +283,20 @@
    "date": "2026-12-17",
    "time": null,
    "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
    "lon": -94.582573
   },
   {
-   "id": "vkc-122301-2026-12-17",
-   "title": "Sarah Williams Duo – Christmas Special",
+   "id": "vkc-109236-2026-12-17",
+   "title": "Christmas Festival with The Kansas City Symphony",
    "type": "music",
    "date": "2026-12-17",
-   "time": null,
-   "venue": "Audrey’s Wine + Bourbon Lounge",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 38.9925936,
-   "lon": -94.5947244
+   "time": "19:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/christmas-festival-with-the-kansas-city-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "folly-2203-2026-12-17",
@@ -332,48 +310,26 @@
    "url": "https://follytheater.org/event/hallmarkish/"
   },
   {
-   "id": "granada-1351-2026-12-18",
-   "title": "Rock the Halls",
+   "id": "bottleneck-2192-2026-12-17",
+   "title": "Bayati",
    "type": "music",
-   "date": "2026-12-18",
-   "time": null,
-   "venue": "The Granada",
-   "lat": 38.9617,
-   "lon": -95.2361,
-   "url": "https://thegranada.com/event/rock-the-halls/"
-  },
-  {
-   "id": "bottleneck-2144-2026-12-18",
-   "title": "PlayDead – Grateful Holiday Jam",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": null,
+   "date": "2026-12-17",
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/playdead-grateful-holiday-jam/"
+   "url": "https://thebottlenecklive.com/event/bayati/"
   },
   {
-   "id": "vkc-121571-2026-12-18",
-   "title": "Artist Performing Live: KATE COSENTINO | Spirit and Song",
+   "id": "vkc-122301-2026-12-17",
+   "title": "Sarah Williams Duo – Christmas Special",
    "type": "music",
-   "date": "2026-12-18",
-   "time": null,
-   "venue": "Zhou B Art Center Kansas City",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.0909943,
-   "lon": -94.5607455
-  },
-  {
-   "id": "vkc-109239-2026-12-18",
-   "title": "Christmas Festival with The Kansas City Symphony",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
+   "date": "2026-12-17",
+   "time": "20:00",
+   "venue": "Audrey’s Wine + Bourbon Lounge",
+   "url": "https://www.visitkc.com/events/sarah-williams-duo-christmas-special/",
+   "lat": 38.9925936,
+   "lon": -94.5947244
   },
   {
    "id": "vkc-118595-2026-12-18",
@@ -382,31 +338,42 @@
    "date": "2026-12-18",
    "time": null,
    "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
    "lon": -94.582573
+  },
+  {
+   "id": "vkc-121571-2026-12-18",
+   "title": "Artist Performing Live: KATE COSENTINO | Spirit and Song",
+   "type": "music",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "venue": "Zhou B Art Center Kansas City",
+   "url": "https://www.visitkc.com/events/artist-performing-live-kate-cosentino-spirit-and-song/",
+   "lat": 39.0909943,
+   "lon": -94.5607455
   },
   {
    "id": "vkc-120072-2026-12-18",
    "title": "Jazz Night at Bourgmont Winery",
    "type": "music",
    "date": "2026-12-18",
-   "time": null,
+   "time": "18:30",
    "venue": "Bourgmont Winery",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/jazz-night-at-bourgmont-winery/",
    "lat": 38.7588341,
    "lon": -94.7179041
   },
   {
-   "id": "vkc-111453-2026-12-18",
-   "title": "SIDEQUEST",
+   "id": "granada-1351-2026-12-18",
+   "title": "Rock the Halls",
    "type": "music",
    "date": "2026-12-18",
-   "time": null,
-   "venue": "Mosaic Ultra Lounge",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.09781,
-   "lon": -94.582172
+   "time": "19:00",
+   "venue": "The Granada",
+   "lat": 38.9617,
+   "lon": -95.2361,
+   "url": "https://thegranada.com/event/rock-the-halls/"
   },
   {
    "id": "folly-9455-2026-12-18",
@@ -420,59 +387,48 @@
    "url": "https://follytheater.org/event/chorus-kansas-city-the-gifts-we-cannot-unwrap/"
   },
   {
-   "id": "granada-1348-2026-12-19",
-   "title": "An Evening With Heavy Petty",
+   "id": "vkc-109239-2026-12-18",
+   "title": "Christmas Festival with The Kansas City Symphony",
    "type": "music",
-   "date": "2026-12-19",
-   "time": null,
-   "venue": "The Granada",
-   "lat": 38.9617,
-   "lon": -95.2361,
-   "url": "https://thegranada.com/event/an-evening-with-heavy-petty/"
+   "date": "2026-12-18",
+   "time": "19:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/christmas-festival-with-the-kansas-city-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
-   "id": "bottleneck-2246-2026-12-19",
-   "title": "Driftmist V: Blackacidriftmist",
+   "id": "bottleneck-2144-2026-12-18",
+   "title": "PlayDead – Grateful Holiday Jam",
    "type": "music",
-   "date": "2026-12-19",
-   "time": null,
+   "date": "2026-12-18",
+   "time": "20:30",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/driftmist-v-blackacidriftmist/"
+   "url": "https://thebottlenecklive.com/event/playdead-grateful-holiday-jam/"
   },
   {
-   "id": "vkc-109241-2026-12-19",
-   "title": "Christmas Festival with The Kansas City Symphony",
+   "id": "vkc-111453-2026-12-18",
+   "title": "SIDEQUEST",
    "type": "music",
-   "date": "2026-12-19",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
+   "date": "2026-12-18",
+   "time": "22:00",
+   "venue": "Mosaic Ultra Lounge",
+   "url": "https://www.visitkc.com/events/sidequest/",
+   "lat": 39.09781,
+   "lon": -94.582172
   },
   {
    "id": "vkc-100038-2026-12-19",
    "title": "Free Open Jam Hosted by Billy Ebeling",
    "type": "music",
    "date": "2026-12-19",
-   "time": null,
+   "time": "12:30",
    "venue": "Knuckleheads",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/free-open-jam-hosted-by-billy-ebeling/",
    "lat": 39.12054,
    "lon": -94.5486505
-  },
-  {
-   "id": "vkc-121276-2026-12-19",
-   "title": "Holiday Live Music: Poco Rezound!",
-   "type": "music",
-   "date": "2026-12-19",
-   "time": null,
-   "venue": "J. Rieger & Co. Distillery",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.119557,
-   "lon": -94.548831
   },
   {
    "id": "espn-401921015",
@@ -486,6 +442,28 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921015/lindenwood-kansas-city"
   },
   {
+   "id": "vkc-121276-2026-12-19",
+   "title": "Holiday Live Music: Poco Rezound!",
+   "type": "music",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "venue": "J. Rieger & Co. Distillery",
+   "url": "https://www.visitkc.com/events/holiday-live-music-poco-rezound/",
+   "lat": 39.119557,
+   "lon": -94.548831
+  },
+  {
+   "id": "granada-1348-2026-12-19",
+   "title": "An Evening With Heavy Petty",
+   "type": "music",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "venue": "The Granada",
+   "lat": 38.9617,
+   "lon": -95.2361,
+   "url": "https://thegranada.com/event/an-evening-with-heavy-petty/"
+  },
+  {
    "id": "folly-9353-2026-12-19",
    "title": "The Swingles: Together for the Holidays",
    "type": "music",
@@ -497,15 +475,26 @@
    "url": "https://follytheater.org/event/the-swingles-together-for-the-holidays/"
   },
   {
-   "id": "vkc-109243-2026-12-20",
+   "id": "vkc-109241-2026-12-19",
    "title": "Christmas Festival with The Kansas City Symphony",
    "type": "music",
-   "date": "2026-12-20",
-   "time": null,
+   "date": "2026-12-19",
+   "time": "19:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/christmas-festival-with-the-kansas-city-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
+  },
+  {
+   "id": "bottleneck-2246-2026-12-19",
+   "title": "Driftmist V: Blackacidriftmist",
+   "type": "music",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/driftmist-v-blackacidriftmist/"
   },
   {
    "id": "espn-401922860",
@@ -517,6 +506,17 @@
    "lat": 38.9544,
    "lon": -95.2525,
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922860/oklahoma-st-kansas"
+  },
+  {
+   "id": "vkc-109243-2026-12-20",
+   "title": "Christmas Festival with The Kansas City Symphony",
+   "type": "music",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/christmas-festival-with-the-kansas-city-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "espn-401921016",
@@ -541,17 +541,6 @@
    "url": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs"
   },
   {
-   "id": "vkc-121928-2026-12-22",
-   "title": "Nathan Corsi: Live Music Tuesdays at Sail Away Wine",
-   "type": "music",
-   "date": "2026-12-22",
-   "time": null,
-   "venue": "Sail Away Wine",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.141859,
-   "lon": -94.576882
-  },
-  {
    "id": "espn-401909794",
    "title": "Indiana State Sycamores at Kansas Jayhawks",
    "type": "sports",
@@ -563,15 +552,15 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909794/indiana-st-kansas"
   },
   {
-   "id": "vkc-109245-2026-12-23",
-   "title": "The Polar Express in Concert with The Kansas City Symphony",
+   "id": "vkc-121928-2026-12-22",
+   "title": "Nathan Corsi: Live Music Tuesdays at Sail Away Wine",
    "type": "music",
-   "date": "2026-12-23",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
+   "date": "2026-12-22",
+   "time": "17:30",
+   "venue": "Sail Away Wine",
+   "url": "https://www.visitkc.com/events/nathan-corsi-live-music-tuesdays-at-sail-away-wine/",
+   "lat": 39.141859,
+   "lon": -94.576882
   },
   {
    "id": "folly-8828-2026-12-23",
@@ -585,13 +574,24 @@
    "url": "https://follytheater.org/event/handels-messiah-by-candlelight/"
   },
   {
+   "id": "vkc-109245-2026-12-23",
+   "title": "The Polar Express in Concert with The Kansas City Symphony",
+   "type": "music",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-polar-express-in-concert-with-the-kansas-city-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
    "id": "vkc-109248-2026-12-24",
    "title": "The Polar Express in Concert with The Kansas City Symphony",
    "type": "music",
    "date": "2026-12-24",
-   "time": null,
+   "time": "19:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-polar-express-in-concert-with-the-kansas-city-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -600,9 +600,9 @@
    "title": "Free Open Jam Hosted by Billy Ebeling",
    "type": "music",
    "date": "2026-12-26",
-   "time": null,
+   "time": "12:30",
    "venue": "Knuckleheads",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/free-open-jam-hosted-by-billy-ebeling/",
    "lat": 39.12054,
    "lon": -94.5486505
   },
@@ -622,9 +622,9 @@
    "title": "Colby Gile: Live Music Tuesdays at Sail Away Wine",
    "type": "music",
    "date": "2026-12-29",
-   "time": null,
+   "time": "17:30",
    "venue": "Sail Away Wine",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/colby-gile-live-music-tuesdays-at-sail-away-wine/",
    "lat": 39.141859,
    "lon": -94.576882
   },
@@ -651,17 +651,6 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921017/lincoln-mo-kansas-city"
   },
   {
-   "id": "granada-1340-2026-12-31",
-   "title": "Split Lip Rayfield",
-   "type": "music",
-   "date": "2026-12-31",
-   "time": null,
-   "venue": "The Granada",
-   "lat": 38.9617,
-   "lon": -95.2361,
-   "url": "https://thegranada.com/event/split-lip-rayfield/"
-  },
-  {
    "id": "bottleneck-2200-2026-12-31",
    "title": "New Year’s Eve with Neon Dance Party",
    "type": "music",
@@ -671,6 +660,17 @@
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/new-years-eve-with-neon-dance-party/"
+  },
+  {
+   "id": "granada-1340-2026-12-31",
+   "title": "Split Lip Rayfield",
+   "type": "music",
+   "date": "2026-12-31",
+   "time": "20:30",
+   "venue": "The Granada",
+   "lat": 38.9617,
+   "lon": -95.2361,
+   "url": "https://thegranada.com/event/split-lip-rayfield/"
   },
   {
    "id": "espn-401922776",
@@ -721,7 +721,7 @@
    "title": "Queens of Country",
    "type": "music",
    "date": "2027-01-08",
-   "time": null,
+   "time": "20:00",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -732,9 +732,9 @@
    "title": "The Kansas City Symphony Presents: Tchaikovsky’s Fifth Symphony",
    "type": "music",
    "date": "2027-01-08",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tchaikovskys-fifth-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -748,17 +748,6 @@
    "lat": 39.0489,
    "lon": -94.4839,
    "url": "https://www.espn.com/nfl/game/_/gameId/401873178/raiders-chiefs"
-  },
-  {
-   "id": "vkc-115452-2027-01-09",
-   "title": "The Kansas City Symphony Presents: Tchaikovsky’s Fifth Symphony",
-   "type": "music",
-   "date": "2027-01-09",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
   },
   {
    "id": "espn-401905702",
@@ -783,13 +772,24 @@
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922890/baylor-kansas"
   },
   {
+   "id": "vkc-115452-2027-01-09",
+   "title": "The Kansas City Symphony Presents: Tchaikovsky’s Fifth Symphony",
+   "type": "music",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tchaikovskys-fifth-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
    "id": "vkc-115454-2027-01-10",
    "title": "The Kansas City Symphony Presents: Tchaikovsky’s Fifth Symphony",
    "type": "music",
    "date": "2027-01-10",
-   "time": null,
+   "time": "14:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tchaikovskys-fifth-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -809,9 +809,9 @@
    "title": "The Kansas City Symphony Presents: On Stage with Blake Pouliot",
    "type": "music",
    "date": "2027-01-14",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-on-stage-with-blake-pouliot/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -820,42 +820,9 @@
    "title": "The Kansas City Symphony Presents: Dvořák’s Eighth and Mozart with Blake Pouliot",
    "type": "music",
    "date": "2027-01-15",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
-   "id": "granada-1358-2027-01-16",
-   "title": "Latino Landia – Pa’La Calle",
-   "type": "music",
-   "date": "2027-01-16",
-   "time": null,
-   "venue": "The Granada",
-   "lat": 38.9617,
-   "lon": -95.2361,
-   "url": "https://thegranada.com/event/latino-landia-pala-calle/"
-  },
-  {
-   "id": "bottleneck-2226-2027-01-16",
-   "title": "Jacki Becker: Fuck Cancer Benefit Show – Night 1",
-   "type": "music",
-   "date": "2027-01-16",
-   "time": null,
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/jacki-becker-fuck-cancer-benefit-show-night-1/"
-  },
-  {
-   "id": "vkc-115462-2027-01-16",
-   "title": "The Kansas City Symphony Presents: Dvořák’s Eighth and Mozart with Blake Pouliot",
-   "type": "music",
-   "date": "2027-01-16",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-dvoraks-eighth-and-mozart-with-blake-pouliot/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -871,26 +838,59 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922802/ucf-kansas"
   },
   {
-   "id": "bottleneck-2229-2027-01-17",
-   "title": "Jacki Becker: Fuck Cancer Benefit Show – Night 2",
+   "id": "bottleneck-2226-2027-01-16",
+   "title": "Jacki Becker: Fuck Cancer Benefit Show – Night 1",
    "type": "music",
-   "date": "2027-01-17",
-   "time": null,
+   "date": "2027-01-16",
+   "time": "17:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/jacki-becker-fuck-cancer-benefit-show-night-2/"
+   "url": "https://thebottlenecklive.com/event/jacki-becker-fuck-cancer-benefit-show-night-1/"
+  },
+  {
+   "id": "vkc-115462-2027-01-16",
+   "title": "The Kansas City Symphony Presents: Dvořák’s Eighth and Mozart with Blake Pouliot",
+   "type": "music",
+   "date": "2027-01-16",
+   "time": "20:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-dvoraks-eighth-and-mozart-with-blake-pouliot/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
+   "id": "granada-1358-2027-01-16",
+   "title": "Latino Landia – Pa’La Calle",
+   "type": "music",
+   "date": "2027-01-16",
+   "time": "21:00",
+   "venue": "The Granada",
+   "lat": 38.9617,
+   "lon": -95.2361,
+   "url": "https://thegranada.com/event/latino-landia-pala-calle/"
   },
   {
    "id": "vkc-115464-2027-01-17",
    "title": "The Kansas City Symphony Presents: Dvořák’s Eighth and Mozart with Blake Pouliot",
    "type": "music",
    "date": "2027-01-17",
-   "time": null,
+   "time": "14:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-dvoraks-eighth-and-mozart-with-blake-pouliot/",
    "lat": 39.092579,
    "lon": -94.585626
+  },
+  {
+   "id": "bottleneck-2229-2027-01-17",
+   "title": "Jacki Becker: Fuck Cancer Benefit Show – Night 2",
+   "type": "music",
+   "date": "2027-01-17",
+   "time": "17:00",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/jacki-becker-fuck-cancer-benefit-show-night-2/"
   },
   {
    "id": "espn-401922915",
@@ -904,17 +904,6 @@
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922915/iowa-state-kansas"
   },
   {
-   "id": "bottleneck-2135-2027-01-21",
-   "title": "Lotus",
-   "type": "music",
-   "date": "2027-01-21",
-   "time": null,
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/lotus/"
-  },
-  {
    "id": "espn-401905714",
    "title": "Omaha Mavericks at Kansas City Roos",
    "type": "sports",
@@ -926,37 +915,15 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905714/omaha-kansas-city"
   },
   {
-   "id": "bottleneck-2219-2027-01-22",
-   "title": "William Elliott Whitmore & Will Hoge",
+   "id": "bottleneck-2135-2027-01-21",
+   "title": "Lotus",
    "type": "music",
-   "date": "2027-01-22",
-   "time": null,
+   "date": "2027-01-21",
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/william-elliott-whitmore-will-hoge/"
-  },
-  {
-   "id": "vkc-122767-2027-01-22",
-   "title": "Classical Celebration: Mozart and Haydn with The Kansas City Symphony",
-   "type": "music",
-   "date": "2027-01-22",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
-   "id": "vkc-121832-2027-01-22",
-   "title": "J. WORRA",
-   "type": "music",
-   "date": "2027-01-22",
-   "time": null,
-   "venue": "Mosaic Ultra Lounge",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.09781,
-   "lon": -94.582172
+   "url": "https://thebottlenecklive.com/event/lotus/"
   },
   {
    "id": "folly-10000089-2027-01-22",
@@ -970,37 +937,37 @@
    "url": "https://follytheater.org/event/aha-cabaret-thanks-well-call-you/2027-01-22/"
   },
   {
-   "id": "granada-1355-2027-01-23",
-   "title": "I Heart R&B",
+   "id": "bottleneck-2219-2027-01-22",
+   "title": "William Elliott Whitmore & Will Hoge",
    "type": "music",
-   "date": "2027-01-23",
-   "time": null,
-   "venue": "The Granada",
-   "lat": 38.9617,
-   "lon": -95.2361,
-   "url": "https://thegranada.com/event/i-heart-rb/"
-  },
-  {
-   "id": "bottleneck-2107-2027-01-23",
-   "title": "Jon Spencer",
-   "type": "music",
-   "date": "2027-01-23",
-   "time": null,
+   "date": "2027-01-22",
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/jon-spencer/"
+   "url": "https://thebottlenecklive.com/event/william-elliott-whitmore-will-hoge/"
   },
   {
-   "id": "vkc-122770-2027-01-23",
+   "id": "vkc-122767-2027-01-22",
    "title": "Classical Celebration: Mozart and Haydn with The Kansas City Symphony",
    "type": "music",
-   "date": "2027-01-23",
-   "time": null,
+   "date": "2027-01-22",
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/classical-celebration-mozart-and-haydn-with-the-kansas-city-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
+  },
+  {
+   "id": "vkc-121832-2027-01-22",
+   "title": "J. WORRA",
+   "type": "music",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "venue": "Mosaic Ultra Lounge",
+   "url": "https://www.visitkc.com/events/j-worra/",
+   "lat": 39.09781,
+   "lon": -94.582172
   },
   {
    "id": "folly-10000090-2027-01-23",
@@ -1036,15 +1003,37 @@
    "url": "https://follytheater.org/event/aha-cabaret-thanks-well-call-you/2027-01-23/2/"
   },
   {
-   "id": "vkc-122772-2027-01-24",
+   "id": "bottleneck-2107-2027-01-23",
+   "title": "Jon Spencer",
+   "type": "music",
+   "date": "2027-01-23",
+   "time": "20:00",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/jon-spencer/"
+  },
+  {
+   "id": "vkc-122770-2027-01-23",
    "title": "Classical Celebration: Mozart and Haydn with The Kansas City Symphony",
    "type": "music",
-   "date": "2027-01-24",
-   "time": null,
+   "date": "2027-01-23",
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/classical-celebration-mozart-and-haydn-with-the-kansas-city-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
+  },
+  {
+   "id": "granada-1355-2027-01-23",
+   "title": "I Heart R&B",
+   "type": "music",
+   "date": "2027-01-23",
+   "time": "21:00",
+   "venue": "The Granada",
+   "lat": 38.9617,
+   "lon": -95.2361,
+   "url": "https://thegranada.com/event/i-heart-rb/"
   },
   {
    "id": "vkc-99226-2027-01-24",
@@ -1053,9 +1042,20 @@
    "date": "2027-01-24",
    "time": null,
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/skerryvore/",
    "lat": 38.9252624,
    "lon": -94.7279145
+  },
+  {
+   "id": "vkc-122772-2027-01-24",
+   "title": "Classical Celebration: Mozart and Haydn with The Kansas City Symphony",
+   "type": "music",
+   "date": "2027-01-24",
+   "time": "14:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/classical-celebration-mozart-and-haydn-with-the-kansas-city-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "folly-10000092-2027-01-24",
@@ -1080,35 +1080,35 @@
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922925/arizona-st-kansas"
   },
   {
+   "id": "vkc-115466-2027-01-28",
+   "title": "The Kansas City Symphony Presents: Harry Potter and the Prisoner of Azkaban in Concert",
+   "type": "music",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-harry-potter-and-the-prisoner-of-azkaban-in-concert/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
    "id": "granada-1337-2027-01-28",
    "title": "Casey Donahew",
    "type": "music",
    "date": "2027-01-28",
-   "time": null,
+   "time": "20:00",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
    "url": "https://thegranada.com/event/casey-donahew/"
   },
   {
-   "id": "vkc-115466-2027-01-28",
-   "title": "The Kansas City Symphony Presents: Harry Potter and the Prisoner of Azkaban in Concert",
-   "type": "music",
-   "date": "2027-01-28",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
    "id": "vkc-115469-2027-01-29",
    "title": "The Kansas City Symphony Presents: Harry Potter and the Prisoner of Azkaban in Concert",
    "type": "music",
    "date": "2027-01-29",
-   "time": null,
+   "time": "19:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-harry-potter-and-the-prisoner-of-azkaban-in-concert/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -1124,24 +1124,13 @@
    "url": "https://follytheater.org/event/julian-lage/"
   },
   {
-   "id": "bottleneck-2158-2027-01-30",
-   "title": "Crimewave: A Darkwave Party",
-   "type": "music",
-   "date": "2027-01-30",
-   "time": null,
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/crimewave-a-darkwave-party-2/"
-  },
-  {
    "id": "vkc-99229-2027-01-30",
    "title": "Gravity",
    "type": "music",
    "date": "2027-01-30",
    "time": null,
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/gravity/",
    "lat": 38.9252624,
    "lon": -94.7279145
   },
@@ -1152,31 +1141,9 @@
    "date": "2027-01-30",
    "time": null,
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/mtc-kids-jam-allegra-levy/",
    "lat": 38.9252624,
    "lon": -94.7279145
-  },
-  {
-   "id": "vkc-115471-2027-01-30",
-   "title": "The Kansas City Symphony Presents: Harry Potter and the Prisoner of Azkaban in Concert",
-   "type": "music",
-   "date": "2027-01-30",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
-   "id": "vkc-115473-2027-01-30",
-   "title": "The Kansas City Symphony Presents: Harry Potter and the Prisoner of Azkaban in Concert",
-   "type": "music",
-   "date": "2027-01-30",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
   },
   {
    "id": "espn-401922699",
@@ -1188,6 +1155,28 @@
    "lat": 38.9544,
    "lon": -95.2525,
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922699/oklahoma-st-kansas"
+  },
+  {
+   "id": "vkc-115471-2027-01-30",
+   "title": "The Kansas City Symphony Presents: Harry Potter and the Prisoner of Azkaban in Concert",
+   "type": "music",
+   "date": "2027-01-30",
+   "time": "14:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-harry-potter-and-the-prisoner-of-azkaban-in-concert/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
+   "id": "vkc-115473-2027-01-30",
+   "title": "The Kansas City Symphony Presents: Harry Potter and the Prisoner of Azkaban in Concert",
+   "type": "music",
+   "date": "2027-01-30",
+   "time": "14:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-harry-potter-and-the-prisoner-of-azkaban-in-concert/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "espn-401905723",
@@ -1212,13 +1201,24 @@
    "url": "https://follytheater.org/event/art-of-the-piano-sir-stephen-hough/"
   },
   {
+   "id": "bottleneck-2158-2027-01-30",
+   "title": "Crimewave: A Darkwave Party",
+   "type": "music",
+   "date": "2027-01-30",
+   "time": "21:00",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/crimewave-a-darkwave-party-2/"
+  },
+  {
    "id": "vkc-99232-2027-01-31",
    "title": "Cantus ‘Simple Gifts’",
    "type": "music",
    "date": "2027-01-31",
    "time": null,
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/cantus-simple-gifts/",
    "lat": 38.9252624,
    "lon": -94.7279145
   },
@@ -1238,7 +1238,7 @@
    "title": "Randy Rogers Band",
    "type": "music",
    "date": "2027-02-03",
-   "time": null,
+   "time": "20:00",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1249,22 +1249,11 @@
    "title": "Alastair Greene",
    "type": "music",
    "date": "2027-02-04",
-   "time": null,
+   "time": "19:30",
    "venue": "Knuckleheads",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/alastair-greene/",
    "lat": 39.12054,
    "lon": -94.5486505
-  },
-  {
-   "id": "vkc-115475-2027-02-05",
-   "title": "The Kansas City Symphony Presents Beethoven & Beyond: Piano Concerto No. 4",
-   "type": "music",
-   "date": "2027-02-05",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
   },
   {
    "id": "folly-2029-2027-02-05",
@@ -1278,15 +1267,15 @@
    "url": "https://follytheater.org/event/michael-cavanaugh/"
   },
   {
-   "id": "vkc-117522-2027-02-06",
-   "title": "Classic Albums Live: The Eagles – Hotel California",
+   "id": "vkc-115475-2027-02-05",
+   "title": "The Kansas City Symphony Presents Beethoven & Beyond: Piano Concerto No. 4",
    "type": "music",
-   "date": "2027-02-06",
-   "time": null,
-   "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.093669,
-   "lon": -94.588689
+   "date": "2027-02-05",
+   "time": "20:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-beethoven-beyond-piano-concerto-no-4/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "vkc-99235-2027-02-06",
@@ -1295,20 +1284,9 @@
    "date": "2027-02-06",
    "time": null,
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/cultural-crossroads-dvorak-in-america/",
    "lat": 38.9252624,
    "lon": -94.7279145
-  },
-  {
-   "id": "vkc-115478-2027-02-06",
-   "title": "The Kansas City Symphony Presents Beethoven & Beyond: Piano Concerto No. 4",
-   "type": "music",
-   "date": "2027-02-06",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
   },
   {
    "id": "espn-401922712",
@@ -1333,13 +1311,35 @@
    "url": "https://follytheater.org/event/espressivo-piano-quartet/"
   },
   {
+   "id": "vkc-117522-2027-02-06",
+   "title": "Classic Albums Live: The Eagles – Hotel California",
+   "type": "music",
+   "date": "2027-02-06",
+   "time": "19:30",
+   "venue": "Kauffman Center for the Performing Arts",
+   "url": "https://www.visitkc.com/events/classic-albums-live-the-eagles-hotel-california/",
+   "lat": 39.093669,
+   "lon": -94.588689
+  },
+  {
+   "id": "vkc-115478-2027-02-06",
+   "title": "The Kansas City Symphony Presents Beethoven & Beyond: Piano Concerto No. 4",
+   "type": "music",
+   "date": "2027-02-06",
+   "time": "20:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-beethoven-beyond-piano-concerto-no-4/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
    "id": "vkc-115480-2027-02-07",
    "title": "The Kansas City Symphony Presents Beethoven & Beyond: Piano Concerto No. 4",
    "type": "music",
    "date": "2027-02-07",
-   "time": null,
+   "time": "14:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-beethoven-beyond-piano-concerto-no-4/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -1348,9 +1348,9 @@
    "title": "The Legend of Korra in Concert",
    "type": "music",
    "date": "2027-02-07",
-   "time": null,
+   "time": "19:00",
    "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-legend-of-korra-in-concert/",
    "lat": 39.093669,
    "lon": -94.588689
   },
@@ -1370,9 +1370,9 @@
    "title": "The Kansas City Symphony Presents Baroque at 7:00: Matthias Conducts Bach and Vivaldi",
    "type": "music",
    "date": "2027-02-10",
-   "time": null,
+   "time": "19:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-baroque-at-700-matthias-conducts-bach-and-vivaldi/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -1403,7 +1403,7 @@
    "title": "A Tribute to Lilith Fair",
    "type": "music",
    "date": "2027-02-12",
-   "time": null,
+   "time": "18:00",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1414,7 +1414,7 @@
    "title": "Kansas Free for Arts’ Turnpike Revue Regional Band Showcase",
    "type": "music",
    "date": "2027-02-12",
-   "time": null,
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1425,22 +1425,11 @@
    "title": "The Kansas City Symphony Presents Clouds In My Coffee: The Music of Joni Mitchell, Carole King and Carly Simon",
    "type": "music",
    "date": "2027-02-12",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-clouds-in-my-coffee-the-music-of-joni-mitchell-carole-king-and-carly-simon/",
    "lat": 39.092579,
    "lon": -94.585626
-  },
-  {
-   "id": "granada-1366-2027-02-13",
-   "title": "Dumb Nathan Fielder Rave",
-   "type": "music",
-   "date": "2027-02-13",
-   "time": null,
-   "venue": "The Granada",
-   "lat": 38.9617,
-   "lon": -95.2361,
-   "url": "https://thegranada.com/event/dumb-nathan-fielder-rave/"
   },
   {
    "id": "vkc-99238-2027-02-13",
@@ -1449,20 +1438,9 @@
    "date": "2027-02-13",
    "time": null,
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/rising-tide-the-crossroads-project/",
    "lat": 38.9252624,
    "lon": -94.7279145
-  },
-  {
-   "id": "vkc-115488-2027-02-13",
-   "title": "The Kansas City Symphony Presents Clouds In My Coffee: The Music of Joni Mitchell, Carole King and Carly Simon",
-   "type": "music",
-   "date": "2027-02-13",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
   },
   {
    "id": "espn-401905736",
@@ -1487,13 +1465,35 @@
    "url": "https://follytheater.org/event/ambrose-akinmusire/"
   },
   {
+   "id": "vkc-115488-2027-02-13",
+   "title": "The Kansas City Symphony Presents Clouds In My Coffee: The Music of Joni Mitchell, Carole King and Carly Simon",
+   "type": "music",
+   "date": "2027-02-13",
+   "time": "20:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-clouds-in-my-coffee-the-music-of-joni-mitchell-carole-king-and-carly-simon/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
+   "id": "granada-1366-2027-02-13",
+   "title": "Dumb Nathan Fielder Rave",
+   "type": "music",
+   "date": "2027-02-13",
+   "time": "21:30",
+   "venue": "The Granada",
+   "lat": 38.9617,
+   "lon": -95.2361,
+   "url": "https://thegranada.com/event/dumb-nathan-fielder-rave/"
+  },
+  {
    "id": "vkc-115490-2027-02-14",
    "title": "The Kansas City Symphony Presents Clouds In My Coffee: The Music of Joni Mitchell, Carole King and Carly Simon",
    "type": "music",
    "date": "2027-02-14",
-   "time": null,
+   "time": "14:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-clouds-in-my-coffee-the-music-of-joni-mitchell-carole-king-and-carly-simon/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -1502,7 +1502,7 @@
    "title": "The Back Alley – Back At Home Tour 2027",
    "type": "music",
    "date": "2027-02-15",
-   "time": null,
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1531,11 +1531,22 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922732/baylor-kansas"
   },
   {
+   "id": "vkc-99241-2027-02-19",
+   "title": "Marvel Studios’ ‘Black Panther in Concert’ The North American Tour",
+   "type": "music",
+   "date": "2027-02-19",
+   "time": null,
+   "venue": "Midwest Trust Center",
+   "url": "https://www.visitkc.com/events/marvel-studios-black-panther-in-concert-the-north-american-tour/",
+   "lat": 38.9252624,
+   "lon": -94.7279145
+  },
+  {
    "id": "bottleneck-2253-2027-02-19",
    "title": "Maylene & The Sons Of Disaster x He Is Legend",
    "type": "music",
    "date": "2027-02-19",
-   "time": null,
+   "time": "18:30",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1546,44 +1557,33 @@
    "title": "Andrew McMahon with the Kansas City Symphony",
    "type": "music",
    "date": "2027-02-19",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/andrew-mcmahon-with-the-kansas-city-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
-  },
-  {
-   "id": "vkc-99241-2027-02-19",
-   "title": "Marvel Studios’ ‘Black Panther in Concert’ The North American Tour",
-   "type": "music",
-   "date": "2027-02-19",
-   "time": null,
-   "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 38.9252624,
-   "lon": -94.7279145
-  },
-  {
-   "id": "bottleneck-2189-2027-02-21",
-   "title": "Jonathan Richman – LIVE! ON STAGE",
-   "type": "music",
-   "date": "2027-02-21",
-   "time": null,
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/jonathan-richman-live-on-stage/"
   },
   {
    "id": "vkc-115495-2027-02-21",
    "title": "The Kansas City Symphony Presents Peter and the Wolf",
    "type": "music",
    "date": "2027-02-21",
-   "time": null,
+   "time": "16:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-peter-and-the-wolf/",
    "lat": 39.092579,
    "lon": -94.585626
+  },
+  {
+   "id": "bottleneck-2189-2027-02-21",
+   "title": "Jonathan Richman – LIVE! ON STAGE",
+   "type": "music",
+   "date": "2027-02-21",
+   "time": "20:00",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/jonathan-richman-live-on-stage/"
   },
   {
    "id": "vkc-99888-2027-02-27",
@@ -1592,7 +1592,7 @@
    "date": "2027-02-27",
    "time": null,
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/chicken-wire-empire/",
    "lat": 38.9252624,
    "lon": -94.7279145
   },
@@ -1641,70 +1641,48 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920527/iowa-state-kansas"
   },
   {
+   "id": "vkc-109253-2027-03-02",
+   "title": "Samara Joy",
+   "type": "music",
+   "date": "2027-03-02",
+   "time": "19:00",
+   "venue": "Kauffman Center for the Performing Arts",
+   "url": "https://www.visitkc.com/events/samara-joy/",
+   "lat": 39.093669,
+   "lon": -94.588689
+  },
+  {
    "id": "bottleneck-2165-2027-03-02",
    "title": "Noah Gundersen – Rites of Spring Tour",
    "type": "music",
    "date": "2027-03-02",
-   "time": null,
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/noah-gundersen-rites-of-spring-tour/"
   },
   {
-   "id": "vkc-109253-2027-03-02",
-   "title": "Samara Joy",
-   "type": "music",
-   "date": "2027-03-02",
-   "time": null,
-   "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.093669,
-   "lon": -94.588689
-  },
-  {
    "id": "vkc-115498-2027-03-04",
    "title": "The Kansas City Symphony Presents: On Stage with Emanuel Ax",
    "type": "music",
    "date": "2027-03-04",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-on-stage-with-emanuel-ax/",
    "lat": 39.092579,
    "lon": -94.585626
-  },
-  {
-   "id": "granada-1378-2027-03-05",
-   "title": "Nirvana Grunge Night with Seven Circle Sunrise",
-   "type": "music",
-   "date": "2027-03-05",
-   "time": null,
-   "venue": "The Granada",
-   "lat": 38.9617,
-   "lon": -95.2361,
-   "url": "https://thegranada.com/event/nirvana-grunge-night-with-seven-circle-sunrise/"
   },
   {
    "id": "bottleneck-2195-2027-03-05",
    "title": "Capstan",
    "type": "music",
    "date": "2027-03-05",
-   "time": null,
+   "time": "19:30",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/capstan/"
-  },
-  {
-   "id": "vkc-115501-2027-03-05",
-   "title": "The Kansas City Symphony Presents: Emanuel Ax Plays Mozart",
-   "type": "music",
-   "date": "2027-03-05",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
   },
   {
    "id": "folly-9736-2027-03-05",
@@ -1718,35 +1696,24 @@
    "url": "https://follytheater.org/event/ailey-ii/"
   },
   {
-   "id": "granada-1307-2027-03-06",
-   "title": "MICO – IN:BETWEEN TOUR",
+   "id": "granada-1378-2027-03-05",
+   "title": "Nirvana Grunge Night with Seven Circle Sunrise",
    "type": "music",
-   "date": "2027-03-06",
-   "time": null,
+   "date": "2027-03-05",
+   "time": "20:00",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
-   "url": "https://thegranada.com/event/mico-inbetween-tour/"
+   "url": "https://thegranada.com/event/nirvana-grunge-night-with-seven-circle-sunrise/"
   },
   {
-   "id": "vkc-99896-2027-03-06",
-   "title": "MTC Kids Jam – Kadesh Flow, Dinosaur O’Dell, and the Jazz Astronauts",
-   "type": "music",
-   "date": "2027-03-06",
-   "time": null,
-   "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 38.9252624,
-   "lon": -94.7279145
-  },
-  {
-   "id": "vkc-115504-2027-03-06",
+   "id": "vkc-115501-2027-03-05",
    "title": "The Kansas City Symphony Presents: Emanuel Ax Plays Mozart",
    "type": "music",
-   "date": "2027-03-06",
-   "time": null,
+   "date": "2027-03-05",
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-emanuel-ax-plays-mozart/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -1757,18 +1724,40 @@
    "date": "2027-03-06",
    "time": null,
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/winterlude-jazz-festival-featuring-mardi-gras-mambo-the-dirty-dozen-brass-band-with-nathan-the-zydeco-cha-chas/",
    "lat": 38.9252624,
    "lon": -94.7279145
   },
   {
-   "id": "vkc-115506-2027-03-07",
+   "id": "vkc-99896-2027-03-06",
+   "title": "MTC Kids Jam – Kadesh Flow, Dinosaur O’Dell, and the Jazz Astronauts",
+   "type": "music",
+   "date": "2027-03-06",
+   "time": "11:00",
+   "venue": "Midwest Trust Center",
+   "url": "https://www.visitkc.com/events/mtc-kids-jam-kadesh-flow-dinosaur-odell-and-the-jazz-astronauts/",
+   "lat": 38.9252624,
+   "lon": -94.7279145
+  },
+  {
+   "id": "granada-1307-2027-03-06",
+   "title": "MICO – IN:BETWEEN TOUR",
+   "type": "music",
+   "date": "2027-03-06",
+   "time": "20:00",
+   "venue": "The Granada",
+   "lat": 38.9617,
+   "lon": -95.2361,
+   "url": "https://thegranada.com/event/mico-inbetween-tour/"
+  },
+  {
+   "id": "vkc-115504-2027-03-06",
    "title": "The Kansas City Symphony Presents: Emanuel Ax Plays Mozart",
    "type": "music",
-   "date": "2027-03-07",
-   "time": null,
+   "date": "2027-03-06",
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-emanuel-ax-plays-mozart/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -1779,9 +1768,20 @@
    "date": "2027-03-07",
    "time": null,
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/winterlude-jazz-festival-featuring-mardi-gras-mambo-the-dirty-dozen-brass-band-with-nathan-the-zydeco-cha-chas/",
    "lat": 38.9252624,
    "lon": -94.7279145
+  },
+  {
+   "id": "vkc-115506-2027-03-07",
+   "title": "The Kansas City Symphony Presents: Emanuel Ax Plays Mozart",
+   "type": "music",
+   "date": "2027-03-07",
+   "time": "14:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-emanuel-ax-plays-mozart/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "folly-1384-2027-03-07",
@@ -1799,7 +1799,7 @@
    "title": "The Strike",
    "type": "music",
    "date": "2027-03-09",
-   "time": null,
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1810,42 +1810,53 @@
    "title": "Pink Martini",
    "type": "music",
    "date": "2027-03-10",
-   "time": null,
+   "time": "19:00",
    "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/pink-martini/",
    "lat": 39.093669,
    "lon": -94.588689
-  },
-  {
-   "id": "granada-1345-2027-03-12",
-   "title": "Zoso",
-   "type": "music",
-   "date": "2027-03-12",
-   "time": null,
-   "venue": "The Granada",
-   "lat": 38.9617,
-   "lon": -95.2361,
-   "url": "https://thegranada.com/event/zoso/"
   },
   {
    "id": "vkc-117130-2027-03-12",
    "title": "The Grammy-winning Kansas City Chorale presents: Architects of Sound",
    "type": "music",
    "date": "2027-03-12",
-   "time": null,
+   "time": "19:30",
    "venue": "Asbury United Methodist Church",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-architects-of-sound/",
    "lat": 38.993459,
    "lon": -94.6473151
+  },
+  {
+   "id": "granada-1345-2027-03-12",
+   "title": "Zoso",
+   "type": "music",
+   "date": "2027-03-12",
+   "time": "20:00",
+   "venue": "The Granada",
+   "lat": 38.9617,
+   "lon": -95.2361,
+   "url": "https://thegranada.com/event/zoso/"
   },
   {
    "id": "vkc-115508-2027-03-12",
    "title": "The Kansas City Symphony Presents Tropical Rock for Five O’Clock Somewhere: Jimmy Buffet and Friends",
    "type": "music",
    "date": "2027-03-12",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tropical-rock-for-five-oclock-somewhere-jimmy-buffet-and-friends/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
+   "id": "vkc-115511-2027-03-13",
+   "title": "The Kansas City Symphony Presents Tropical Rock for Five O’Clock Somewhere: Jimmy Buffet and Friends",
+   "type": "music",
+   "date": "2027-03-13",
+   "time": "20:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tropical-rock-for-five-oclock-somewhere-jimmy-buffet-and-friends/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -1854,31 +1865,20 @@
    "title": "2000’s Rave",
    "type": "music",
    "date": "2027-03-13",
-   "time": null,
+   "time": "21:30",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
    "url": "https://thegranada.com/event/2000s-rave-3/"
   },
   {
-   "id": "vkc-115511-2027-03-13",
-   "title": "The Kansas City Symphony Presents Tropical Rock for Five O’Clock Somewhere: Jimmy Buffet and Friends",
-   "type": "music",
-   "date": "2027-03-13",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
    "id": "vkc-115513-2027-03-14",
    "title": "The Kansas City Symphony Presents Tropical Rock for Five O’Clock Somewhere: Jimmy Buffet and Friends",
    "type": "music",
    "date": "2027-03-14",
-   "time": null,
+   "time": "14:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tropical-rock-for-five-oclock-somewhere-jimmy-buffet-and-friends/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -1887,7 +1887,7 @@
    "title": "Johnnie Guilbert",
    "type": "music",
    "date": "2027-03-16",
-   "time": null,
+   "time": "19:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1898,9 +1898,9 @@
    "title": "Skyfall in Concert with The Kansas City Symphony",
    "type": "music",
    "date": "2027-03-19",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/skyfall-in-concert-with-the-kansas-city-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -1909,42 +1909,42 @@
    "title": "Power Trip",
    "type": "music",
    "date": "2027-03-20",
-   "time": null,
+   "time": "19:00",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
    "url": "https://thegranada.com/event/power-trip/"
   },
   {
+   "id": "vkc-115518-2027-03-20",
+   "title": "Skyfall in Concert with The Kansas City Symphony",
+   "type": "music",
+   "date": "2027-03-20",
+   "time": "19:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/skyfall-in-concert-with-the-kansas-city-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
    "id": "bottleneck-2243-2027-03-20",
    "title": "Willi Carlisle – Golden Dragon Buffett Tour",
    "type": "music",
    "date": "2027-03-20",
-   "time": null,
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/willi-carlisle-golden-dragon-buffett-tour/"
   },
   {
-   "id": "vkc-115518-2027-03-20",
-   "title": "Skyfall in Concert with The Kansas City Symphony",
-   "type": "music",
-   "date": "2027-03-20",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
    "id": "vkc-115520-2027-03-21",
    "title": "Skyfall in Concert with The Kansas City Symphony",
    "type": "music",
    "date": "2027-03-21",
-   "time": null,
+   "time": "14:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/skyfall-in-concert-with-the-kansas-city-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -1953,7 +1953,7 @@
    "title": "Haywire",
    "type": "music",
    "date": "2027-03-22",
-   "time": null,
+   "time": "19:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1964,7 +1964,7 @@
    "title": "Ninth Key",
    "type": "music",
    "date": "2027-03-23",
-   "time": null,
+   "time": "19:30",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1993,17 +1993,6 @@
    "url": "https://thebottlenecklive.com/event/hurray-for-the-riff-raff-utopian-impulse-tour/"
   },
   {
-   "id": "vkc-117381-2027-03-27",
-   "title": "The Grammy-winning Kansas City Chorale presents: Spring Song",
-   "type": "music",
-   "date": "2027-03-27",
-   "time": null,
-   "venue": "Nelson-Atkins Museum of Art",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.0449506,
-   "lon": -94.5809284
-  },
-  {
    "id": "mlb-853556",
    "title": "Minnesota Twins at Kansas City Royals",
    "type": "sports",
@@ -2013,6 +2002,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853556"
+  },
+  {
+   "id": "vkc-117381-2027-03-27",
+   "title": "The Grammy-winning Kansas City Chorale presents: Spring Song",
+   "type": "music",
+   "date": "2027-03-27",
+   "time": "18:00",
+   "venue": "Nelson-Atkins Museum of Art",
+   "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-spring-song/",
+   "lat": 39.0449506,
+   "lon": -94.5809284
   },
   {
    "id": "folly-1382-2027-03-27",
@@ -2041,7 +2041,7 @@
    "title": "Gorilla Biscuits & Terror",
    "type": "music",
    "date": "2027-03-29",
-   "time": null,
+   "time": "18:30",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -2085,9 +2085,9 @@
    "title": "The Kansas City Symphony Presents Brahms’ Second Symphony",
    "type": "music",
    "date": "2027-04-02",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-brahms-second-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -2096,9 +2096,9 @@
    "title": "‘Burn the Floor presents Maks & Peta Live!’",
    "type": "music",
    "date": "2027-04-03",
-   "time": null,
+   "time": "19:30",
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/burn-the-floor-presents-maks-peta-live/",
    "lat": 38.9252624,
    "lon": -94.7279145
   },
@@ -2107,31 +2107,9 @@
    "title": "The Kansas City Symphony Presents Brahms’ Second Symphony",
    "type": "music",
    "date": "2027-04-03",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
-   "id": "bottleneck-2148-2027-04-04",
-   "title": "Jack & Jack",
-   "type": "music",
-   "date": "2027-04-04",
-   "time": null,
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/jack-jack-2/"
-  },
-  {
-   "id": "vkc-122784-2027-04-04",
-   "title": "ProAm with The Kansas City Symphony",
-   "type": "music",
-   "date": "2027-04-04",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-brahms-second-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -2140,20 +2118,42 @@
    "title": "The Kansas City Symphony Presents Brahms’ Second Symphony",
    "type": "music",
    "date": "2027-04-04",
-   "time": null,
+   "time": "14:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-brahms-second-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
+  },
+  {
+   "id": "vkc-122784-2027-04-04",
+   "title": "ProAm with The Kansas City Symphony",
+   "type": "music",
+   "date": "2027-04-04",
+   "time": "19:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/proam-with-the-kansas-city-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
+   "id": "bottleneck-2148-2027-04-04",
+   "title": "Jack & Jack",
+   "type": "music",
+   "date": "2027-04-04",
+   "time": "20:00",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/jack-jack-2/"
   },
   {
    "id": "vkc-109259-2027-04-05",
    "title": "Neil deGrasse Tyson – Astronomy Bizarre",
    "type": "music",
    "date": "2027-04-05",
-   "time": null,
+   "time": "19:30",
    "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/neil-degrasse-tyson-astronomy-bizarre/",
    "lat": 39.093669,
    "lon": -94.588689
   },
@@ -2162,22 +2162,11 @@
    "title": "Celebrating Meat Loaf: BAT 50 The Neverland Express + Andrew Polec",
    "type": "music",
    "date": "2027-04-08",
-   "time": null,
+   "time": "19:30",
    "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/celebrating-meat-loaf-bat-50-the-neverland-express-andrew-polec/",
    "lat": 39.093669,
    "lon": -94.588689
-  },
-  {
-   "id": "vkc-115529-2027-04-09",
-   "title": "The Kansas City Symphony Presents Wagner’s Valkyrie",
-   "type": "music",
-   "date": "2027-04-09",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
   },
   {
    "id": "mlb-853546",
@@ -2191,26 +2180,26 @@
    "url": "https://www.mlb.com/gameday/853546"
   },
   {
+   "id": "vkc-115529-2027-04-09",
+   "title": "The Kansas City Symphony Presents Wagner’s Valkyrie",
+   "type": "music",
+   "date": "2027-04-09",
+   "time": "20:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-wagners-valkyrie/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
    "id": "vkc-99918-2027-04-10",
    "title": "‘The Electric Light Orchestra Experience featuring Evil Woman The American ELO’",
    "type": "music",
    "date": "2027-04-10",
    "time": null,
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-electric-light-orchestra-experience-featuring-evil-woman-the-american-elo/",
    "lat": 38.9252624,
    "lon": -94.7279145
-  },
-  {
-   "id": "vkc-115532-2027-04-10",
-   "title": "The Kansas City Symphony Presents Wagner’s Valkyrie",
-   "type": "music",
-   "date": "2027-04-10",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
   },
   {
    "id": "mlb-853547",
@@ -2224,13 +2213,13 @@
    "url": "https://www.mlb.com/gameday/853547"
   },
   {
-   "id": "vkc-115534-2027-04-11",
+   "id": "vkc-115532-2027-04-10",
    "title": "The Kansas City Symphony Presents Wagner’s Valkyrie",
    "type": "music",
-   "date": "2027-04-11",
-   "time": null,
+   "date": "2027-04-10",
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-wagners-valkyrie/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -2246,15 +2235,15 @@
    "url": "https://www.mlb.com/gameday/853549"
   },
   {
-   "id": "granada-1375-2027-04-13",
-   "title": "Bôa – US Tour",
+   "id": "vkc-115534-2027-04-11",
+   "title": "The Kansas City Symphony Presents Wagner’s Valkyrie",
    "type": "music",
-   "date": "2027-04-13",
-   "time": null,
-   "venue": "The Granada",
-   "lat": 38.9617,
-   "lon": -95.2361,
-   "url": "https://thegranada.com/event/boa-us-tour/"
+   "date": "2027-04-11",
+   "time": "14:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-wagners-valkyrie/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "mlb-853552",
@@ -2279,6 +2268,17 @@
    "url": "https://follytheater.org/event/robert-cray/"
   },
   {
+   "id": "granada-1375-2027-04-13",
+   "title": "Bôa – US Tour",
+   "type": "music",
+   "date": "2027-04-13",
+   "time": "20:00",
+   "venue": "The Granada",
+   "lat": 38.9617,
+   "lon": -95.2361,
+   "url": "https://thegranada.com/event/boa-us-tour/"
+  },
+  {
    "id": "mlb-853553",
    "title": "Athletics at Kansas City Royals",
    "type": "sports",
@@ -2290,17 +2290,6 @@
    "url": "https://www.mlb.com/gameday/853553"
   },
   {
-   "id": "vkc-122787-2027-04-15",
-   "title": "Sutton Foster with The Kansas City Symphony",
-   "type": "music",
-   "date": "2027-04-15",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
    "id": "mlb-853554",
    "title": "Athletics at Kansas City Royals",
    "type": "sports",
@@ -2310,6 +2299,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853554"
+  },
+  {
+   "id": "vkc-122787-2027-04-15",
+   "title": "Sutton Foster with The Kansas City Symphony",
+   "type": "music",
+   "date": "2027-04-15",
+   "time": "19:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/sutton-foster-with-the-kansas-city-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "bottleneck-2238-2027-04-16",
@@ -2329,7 +2329,7 @@
    "date": "2027-04-16",
    "time": null,
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-voice-of-whitney-a-symphonic-celebration-with-the-kansas-city-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -2343,17 +2343,6 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853550"
-  },
-  {
-   "id": "vkc-99921-2027-04-17",
-   "title": "Rodney Marsalis with Bach Aria Soloists: ‘From Bach to Bernstein’",
-   "type": "music",
-   "date": "2027-04-17",
-   "time": null,
-   "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 38.9252624,
-   "lon": -94.7279145
   },
   {
    "id": "mlb-853535",
@@ -2376,6 +2365,17 @@
    "lat": 39.0997,
    "lon": -94.5867,
    "url": "https://follytheater.org/event/singin-the-blues/"
+  },
+  {
+   "id": "vkc-99921-2027-04-17",
+   "title": "Rodney Marsalis with Bach Aria Soloists: ‘From Bach to Bernstein’",
+   "type": "music",
+   "date": "2027-04-17",
+   "time": "19:30",
+   "venue": "Midwest Trust Center",
+   "url": "https://www.visitkc.com/events/rodney-marsalis-with-bach-aria-soloists-from-bach-to-bernstein/",
+   "lat": 38.9252624,
+   "lon": -94.7279145
   },
   {
    "id": "folly-9369-2027-04-18",
@@ -2404,7 +2404,7 @@
    "title": "Drakulas",
    "type": "music",
    "date": "2027-04-20",
-   "time": null,
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2415,7 +2415,7 @@
    "title": "Shadow of Intent – Reclaimer 10th Anniversary North American Tour",
    "type": "music",
    "date": "2027-04-21",
-   "time": null,
+   "time": "18:30",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -2426,22 +2426,11 @@
    "title": "Midwest Doom Coalition Presents: Stoner Doom Festival III – Night 1",
    "type": "music",
    "date": "2027-04-23",
-   "time": null,
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/midwest-doom-coalition-presents-stoner-doom-festival-iii-night-1/"
-  },
-  {
-   "id": "bottleneck-2171-2027-04-24",
-   "title": "Midwest Doom Coalition Presents: Stoner Doom Festival III – Night 2",
-   "type": "music",
-   "date": "2027-04-24",
-   "time": null,
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/midwest-doom-coalition-presents-stoner-doom-festival-iii-night-2/"
   },
   {
    "id": "folly-1385-2027-04-24",
@@ -2455,15 +2444,15 @@
    "url": "https://follytheater.org/event/branford-marsalis-dianne-reeves/"
   },
   {
-   "id": "vkc-122369-2027-04-26",
-   "title": "Def Leppard and Goo Goo Dolls with special guests The Struts",
+   "id": "bottleneck-2171-2027-04-24",
+   "title": "Midwest Doom Coalition Presents: Stoner Doom Festival III – Night 2",
    "type": "music",
-   "date": "2027-04-26",
-   "time": null,
-   "venue": "T-Mobile Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.097171,
-   "lon": -94.581025
+   "date": "2027-04-24",
+   "time": "20:00",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/midwest-doom-coalition-presents-stoner-doom-festival-iii-night-2/"
   },
   {
    "id": "mlb-853534",
@@ -2477,6 +2466,17 @@
    "url": "https://www.mlb.com/gameday/853534"
   },
   {
+   "id": "vkc-122369-2027-04-26",
+   "title": "Def Leppard and Goo Goo Dolls with special guests The Struts",
+   "type": "music",
+   "date": "2027-04-26",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "url": "https://www.visitkc.com/events/def-leppard-and-goo-goo-dolls-with-special-guests-the-struts/",
+   "lat": 39.097171,
+   "lon": -94.581025
+  },
+  {
    "id": "mlb-853536",
    "title": "New York Yankees at Kansas City Royals",
    "type": "sports",
@@ -2486,17 +2486,6 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853536"
-  },
-  {
-   "id": "vkc-121228-2027-04-28",
-   "title": "The Dead South – Silence, Please Tour",
-   "type": "music",
-   "date": "2027-04-28",
-   "time": null,
-   "venue": "Grinders KC Event Venue",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.091535,
-   "lon": -94.578236
   },
   {
    "id": "mlb-853537",
@@ -2510,11 +2499,22 @@
    "url": "https://www.mlb.com/gameday/853537"
   },
   {
+   "id": "vkc-121228-2027-04-28",
+   "title": "The Dead South – Silence, Please Tour",
+   "type": "music",
+   "date": "2027-04-28",
+   "time": "19:00",
+   "venue": "Grinders KC Event Venue",
+   "url": "https://www.visitkc.com/events/the-dead-south-silence-please-tour/",
+   "lat": 39.091535,
+   "lon": -94.578236
+  },
+  {
    "id": "bottleneck-2204-2027-05-01",
    "title": "Rio Romeo – Personal Slot Machine Tour",
    "type": "music",
    "date": "2027-05-01",
-   "time": null,
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2525,9 +2525,9 @@
    "title": "Beethoven x Beyoncé with the Kansas City Symphony",
    "type": "music",
    "date": "2027-05-01",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/beethoven-x-beyonce-with-the-kansas-city-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -2543,17 +2543,6 @@
    "url": "https://www.mlb.com/gameday/853538"
   },
   {
-   "id": "bottleneck-2104-2027-05-04",
-   "title": "Mei Semones",
-   "type": "music",
-   "date": "2027-05-04",
-   "time": null,
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/mei-semones/"
-  },
-  {
    "id": "mlb-853539",
    "title": "Cincinnati Reds at Kansas City Royals",
    "type": "sports",
@@ -2563,6 +2552,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853539"
+  },
+  {
+   "id": "bottleneck-2104-2027-05-04",
+   "title": "Mei Semones",
+   "type": "music",
+   "date": "2027-05-04",
+   "time": "20:00",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/mei-semones/"
   },
   {
    "id": "mlb-853543",
@@ -2580,22 +2580,11 @@
    "title": "Marc Scibilia – Buffalo Summer World Tour 2027",
    "type": "music",
    "date": "2027-05-06",
-   "time": null,
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/marc-scibilia-buffalo-summer-world-tour-2027/"
-  },
-  {
-   "id": "vkc-119743-2027-05-07",
-   "title": "The Kansas City Symphony Presents: Songs of the Sea",
-   "type": "music",
-   "date": "2027-05-07",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
   },
   {
    "id": "mlb-853541",
@@ -2620,13 +2609,24 @@
    "url": "https://follytheater.org/event/an-evening-with-audra-mcdonald/"
   },
   {
+   "id": "vkc-119743-2027-05-07",
+   "title": "The Kansas City Symphony Presents: Songs of the Sea",
+   "type": "music",
+   "date": "2027-05-07",
+   "time": "20:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-songs-of-the-sea/",
+   "lat": 39.092579,
+   "lon": -94.585626
+  },
+  {
    "id": "vkc-99924-2027-05-08",
    "title": "MTC Kids Jam – 23 Skidoo & the Secret Agency",
    "type": "music",
    "date": "2027-05-08",
-   "time": null,
+   "time": "11:00",
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/mtc-kids-jam-23-skidoo-the-secret-agency/",
    "lat": 38.9252624,
    "lon": -94.7279145
   },
@@ -2659,7 +2659,7 @@
    "date": "2027-05-14",
    "time": null,
    "venue": "Kauffman Stadium",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/foo-fighters/",
    "lat": 39.0517,
    "lon": -94.4803
   },
@@ -2668,9 +2668,9 @@
    "title": "The Kansas City Symphony Presents: Schubert’s Ninth",
    "type": "music",
    "date": "2027-05-14",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-schuberts-ninth/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -2679,9 +2679,9 @@
    "title": "Fanoos Ensemble",
    "type": "music",
    "date": "2027-05-16",
-   "time": null,
+   "time": "14:00",
    "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/fanoos-ensemble/",
    "lat": 38.9252624,
    "lon": -94.7279145
   },
@@ -2697,17 +2697,6 @@
    "url": "https://www.mlb.com/gameday/853544"
   },
   {
-   "id": "vkc-120030-2027-05-19",
-   "title": "The Kansas City Symphony Presents: Baroque at 7:00, Brandenburg Finale",
-   "type": "music",
-   "date": "2027-05-19",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
    "id": "mlb-853545",
    "title": "Washington Nationals at Kansas City Royals",
    "type": "sports",
@@ -2717,6 +2706,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853545"
+  },
+  {
+   "id": "vkc-120030-2027-05-19",
+   "title": "The Kansas City Symphony Presents: Baroque at 7:00, Brandenburg Finale",
+   "type": "music",
+   "date": "2027-05-19",
+   "time": "19:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-baroque-at-700-brandenburg-finale/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "mlb-853524",
@@ -2730,28 +2730,6 @@
    "url": "https://www.mlb.com/gameday/853524"
   },
   {
-   "id": "vkc-119749-2027-05-21",
-   "title": "Bugs Bunny at The Symphony",
-   "type": "music",
-   "date": "2027-05-21",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
-   "id": "vkc-117384-2027-05-21",
-   "title": "The Grammy-winning Kansas City Chorale presents: The Lost Birds",
-   "type": "music",
-   "date": "2027-05-21",
-   "time": null,
-   "venue": "Village Presbyterian Church",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.0082082,
-   "lon": -94.630023
-  },
-  {
    "id": "mlb-853522",
    "title": "Atlanta Braves at Kansas City Royals",
    "type": "sports",
@@ -2763,15 +2741,26 @@
    "url": "https://www.mlb.com/gameday/853522"
   },
   {
-   "id": "vkc-99933-2027-05-22",
-   "title": "Kaira Ba",
+   "id": "vkc-117384-2027-05-21",
+   "title": "The Grammy-winning Kansas City Chorale presents: The Lost Birds",
    "type": "music",
-   "date": "2027-05-22",
-   "time": null,
-   "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 38.9252624,
-   "lon": -94.7279145
+   "date": "2027-05-21",
+   "time": "19:30",
+   "venue": "Village Presbyterian Church",
+   "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-the-lost-birds/",
+   "lat": 39.0082082,
+   "lon": -94.630023
+  },
+  {
+   "id": "vkc-119749-2027-05-21",
+   "title": "Bugs Bunny at The Symphony",
+   "type": "music",
+   "date": "2027-05-21",
+   "time": "20:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/bugs-bunny-at-the-symphony/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "mlb-853527",
@@ -2783,6 +2772,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853527"
+  },
+  {
+   "id": "vkc-99933-2027-05-22",
+   "title": "Kaira Ba",
+   "type": "music",
+   "date": "2027-05-22",
+   "time": "19:30",
+   "venue": "Midwest Trust Center",
+   "url": "https://www.visitkc.com/events/kaira-ba/",
+   "lat": 38.9252624,
+   "lon": -94.7279145
   },
   {
    "id": "mlb-853532",
@@ -2800,9 +2800,9 @@
    "title": "Dungeons & Dragons: Honor Among Thieves in Concert with the Kansas City Symphony",
    "type": "music",
    "date": "2027-05-27",
-   "time": null,
+   "time": "19:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/dungeons-dragons-honor-among-thieves-in-concert-with-the-kansas-city-symphony/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -2811,20 +2811,9 @@
    "title": "The Kansas City Symphony Presents: On Stage with Joyce DiDonato",
    "type": "music",
    "date": "2027-06-03",
-   "time": null,
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
-   "lat": 39.092579,
-   "lon": -94.585626
-  },
-  {
-   "id": "vkc-120036-2027-06-04",
-   "title": "The Kansas City Symphony Presents: Mahler’s Symphony No. 1",
-   "type": "music",
-   "date": "2027-06-04",
-   "time": null,
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-on-stage-with-joyce-didonato/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -2840,13 +2829,13 @@
    "url": "https://www.mlb.com/gameday/853529"
   },
   {
-   "id": "vkc-120039-2027-06-05",
+   "id": "vkc-120036-2027-06-04",
    "title": "The Kansas City Symphony Presents: Mahler’s Symphony No. 1",
    "type": "music",
-   "date": "2027-06-05",
-   "time": null,
+   "date": "2027-06-04",
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-mahlers-symphony-no-1/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -2862,13 +2851,13 @@
    "url": "https://www.mlb.com/gameday/853526"
   },
   {
-   "id": "vkc-120041-2027-06-06",
+   "id": "vkc-120039-2027-06-05",
    "title": "The Kansas City Symphony Presents: Mahler’s Symphony No. 1",
    "type": "music",
-   "date": "2027-06-06",
-   "time": null,
+   "date": "2027-06-05",
+   "time": "20:00",
    "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-mahlers-symphony-no-1/",
    "lat": 39.092579,
    "lon": -94.585626
   },
@@ -2882,6 +2871,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853525"
+  },
+  {
+   "id": "vkc-120041-2027-06-06",
+   "title": "The Kansas City Symphony Presents: Mahler’s Symphony No. 1",
+   "type": "music",
+   "date": "2027-06-06",
+   "time": "14:00",
+   "venue": "Kansas City Symphony",
+   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-mahlers-symphony-no-1/",
+   "lat": 39.092579,
+   "lon": -94.585626
   },
   {
    "id": "mlb-853523",
@@ -2921,7 +2921,7 @@
    "title": "Vlad Holiday",
    "type": "music",
    "date": "2027-06-10",
-   "time": null,
+   "time": "20:00",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -3075,9 +3075,9 @@
    "title": "Russell Dickerson at Starlight",
    "type": "music",
    "date": "2027-07-16",
-   "time": null,
+   "time": "19:00",
    "venue": "Starlight Theatre",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/russell-dickerson-at-starlight/",
    "lat": 39.006964,
    "lon": -94.531507
   },
@@ -3286,7 +3286,7 @@
    "date": "2027-08-26",
    "time": null,
    "venue": "Kauffman Stadium",
-   "url": "https://www.visitkc.com/events/type/concerts/",
+   "url": "https://www.visitkc.com/events/forrest-frank/",
    "lat": 39.0517,
    "lon": -94.4803
   },

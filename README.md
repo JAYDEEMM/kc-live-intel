@@ -12,7 +12,7 @@ An interactive map of every concert and sporting event in the Kansas City area (
 
 - A column rises from each venue with events in the chosen window. Height follows the venue's approximate capacity (square-root scaled, so a 1,500-seat arena stays visible next to Arrowhead).
 - A timeline at the bottom picks a 1-day, 7-day or 30-day window. Press play to step through the year day by day.
-- Gold arcs connect venues whose events start within 3 hours of each other on the same day. "Next busy day" jumps to the next date with an overlap.
+- Gold arcs connect venues whose events start within 3 hours of each other on the same day, when at least one venue holds 5,000 or more (stadiums, arenas, Allen Fieldhouse, Starlight). Two club shows on one night aren't flagged. "Next busy day" jumps to the next date with an overlap.
 - Camera buttons fly to the metro area, downtown and Power & Light, the Truman Sports Complex and Lawrence, with real 3D buildings from OpenStreetMap.
 
 Capacities are public figures kept in [`overlaps.mjs`](overlaps.mjs). Arcs mark scheduling overlaps only; they aren't a traffic forecast.

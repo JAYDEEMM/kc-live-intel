@@ -10,14 +10,15 @@ const END = new Date('2028-01-01T06:00:00Z'); // midnight Dec 31 2027, Central t
 const OUT = new URL('./events.json', import.meta.url);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function getJSON(url) {
+async function get(url) {
   for (let attempt = 0; ; attempt++) {
     const res = await fetch(url, { headers: { 'User-Agent': 'KCLiveMap/1.0 (+https://github.com/JAYDEEMM/portfolio)' } });
     if (res.status === 429 && attempt < 3) { await sleep(2000 * (attempt + 1)); continue; }
     if (!res.ok) throw new Error(`HTTP ${res.status} from ${url.split('?')[0]}`); // never log the key
-    return res.json();
+    return res;
   }
 }
+const getJSON = async (url) => (await get(url)).json();
 
 const coords = (lat, lon) => {
   lat = Number(lat); lon = Number(lon);
@@ -109,13 +110,19 @@ const VENUE_FEEDS = [
 ];
 
 const canceled = (title) => /\bcancel+ed\b/i.test(title);
+// "8pm", "7:30 p.m." -> "20:00", "19:30"
+const clock24 = (h, m, ap) => `${String((Number(h) % 12) + (/p/i.test(ap) ? 12 : 0)).padStart(2, '0')}:${m ?? '00'}`;
+// The Granada and Bottleneck mark shows all-day and put the time in the text: "Doors at 6pm Show at 7pm".
+const SHOW_AT = /\bshow\s*(?:starts\s*)?(?:at|@|:)?\s*(\d{1,2})(?::(\d\d))?\s*([ap])\.?m\b/i;
 const NOT_MUSIC = /dance|kids|theat|comedy|film/; // Events Calendar category slugs to skip
 
 export function fromTribe(e, feed) {
   const [date, clock] = (e.start_date ?? '').split(' ');
   if (!/^\d{4}-\d\d-\d\d$/.test(date) || canceled(e.title ?? '')) return null;
   if ((e.categories ?? []).some((c) => NOT_MUSIC.test(c.slug))) return null;
-  const time = e.all_day || !clock || clock.startsWith('00:00') ? null : clock.slice(0, 5); // midnight = no time given
+  const said = unescape((e.description ?? '').replace(/<[^>]+>/g, ' ')).match(SHOW_AT);
+  const time = said ? clock24(...said.slice(1))
+    : e.all_day || !clock || clock.startsWith('00:00') ? null : clock.slice(0, 5); // midnight = no time given
   return { id: `${feed.id}-${e.id}-${date}`, title: unescape(e.title), type: 'music', date, time,
     venue: feed.venue, lat: feed.lat, lon: feed.lon, url: e.url?.startsWith('https://') ? e.url : null };
 }
@@ -153,7 +160,7 @@ export function fromVisitKc(pages) {
       const text = p.content?.split(/<[^>]+>/).map((t) => unescape(t).trim()).filter(Boolean) ?? [];
       // Card text runs: short date, category, title, venue.
       const [, , title, listed] = text;
-      const url = p.content?.match(/href="(https:\/\/www\.visitkc\.com\/events\/[^"]+)"/)?.[1] ?? null;
+      const url = p.content?.match(/href="(https:\/\/www\.visitkc\.com\/events\/(?!type\/)[^"]+)"/)?.[1] ?? null; // first link is the category
       if (!date || !id || !title || !listed || canceled(title)) continue;
       const alias = VKC_VENUES[listed];
       const venue = alias?.venue ?? listed;
@@ -165,7 +172,39 @@ export function fromVisitKc(pages) {
   return cards.map(({ pin, ...e }) => ({ ...e, ...(pin ?? at.get(e.venue)) })).filter((e) => e.lat);
 }
 
-async function visitKc() {
+// A Visit KC show page: repeating shows list every date as "December 18, 2026 @7:00pm"; single shows carry
+// the time in the page's schema.org startDate. Returns date -> "HH:MM", with '*' for the startDate fallback.
+export function visitKcPageTimes(page) {
+  const times = {};
+  const text = unescape(page.replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+  for (const [, mon, d, y, h, m, ap] of text.matchAll(/\b([A-Z][a-z]+) (\d{1,2}), (\d{4}) @\s*(\d{1,2})(?::(\d\d))?\s*([ap])\.?m\b/g)) {
+    if (MONTHS.includes(mon)) times[`${y}-${String(MONTHS.indexOf(mon) + 1).padStart(2, '0')}-${d.padStart(2, '0')}`] = clock24(h, m, ap);
+  }
+  const start = page.match(/"startDate"\s*:\s*"\d{4}-\d\d-\d\dT(\d\d:\d\d)/)?.[1];
+  if (start && start !== '00:00') times['*'] = start;
+  return times;
+}
+
+// Fills in show times from each show's page, at Visit KC's requested pace. Times found on earlier runs are reused,
+// so after the first run only new shows cost a request.
+async function visitKcTimes(events, previous) {
+  const known = new Map(previous.filter((e) => e.time).map((e) => [e.id, e.time]));
+  const pages = new Map();
+  for (const e of events) {
+    e.time = known.get(e.id) ?? null;
+    if (!e.time && e.url) pages.set(e.url, [...(pages.get(e.url) ?? []), e]);
+  }
+  for (const [url, list] of pages) {
+    await sleep(5000);
+    try {
+      const times = visitKcPageTimes(await (await get(url)).text());
+      for (const e of list) e.time = times[e.date] ?? times['*'] ?? null;
+    } catch (err) { console.warn(`Visit KC show page failed (${err.message}), leaving its time blank`); }
+  }
+  return events;
+}
+
+async function visitKc(previous) {
   const pages = [];
   for (let pg = 1; ; pg++) {
     const j = await getJSON(`https://www.visitkc.com/wp-json/vkc/v1/events?category=concerts&pg=${pg}`);
@@ -174,7 +213,7 @@ async function visitKc() {
     if (pg >= total || !(j.posts ?? []).length) break;
     await sleep(5000); // Visit KC's robots.txt asks for 5 seconds between requests
   }
-  return fromVisitKc(pages);
+  return visitKcTimes(fromVisitKc(pages), previous);
 }
 
 // Website sources can break without warning. When one fails, keep its events from the last good run
@@ -250,7 +289,7 @@ async function main() {
   const previous = await readFile(OUT, 'utf8').then((s) => JSON.parse(s).events).catch(() => []);
   const venues = [];
   for (const feed of VENUE_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => venueFeed(feed, today), previous));
-  const vkc = await soft('Visit KC', 'vkc-', visitKc, previous);
+  const vkc = await soft('Visit KC', 'vkc-', () => visitKc(previous), previous);
   // Venue feeds before Visit KC: they carry show times, Visit KC doesn't.
   const events = merge(tm, sg, sports, venues, vkc).filter((e) => e.date >= today && e.date <= '2027-12-31');
   await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), events }, null, 1) + '\n');

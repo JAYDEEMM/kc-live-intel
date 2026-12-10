@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromVisitKc, central, merge } from './fetch.mjs';
+import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromVisitKc, visitKcPageTimes, central, merge } from './fetch.mjs';
 
 const tmEvent = {
   id: 'A1', name: 'Chiefs vs Broncos', url: 'https://tm.example/A1',
@@ -82,7 +82,7 @@ test('venue feed (Events Calendar): unescapes titles, treats midnight as no time
 });
 
 const card = (id, title, venue) => ({ type: 'event',
-  content: `<div id="post-${id}" class="post-${id} event"><a href="https://www.visitkc.com/events/x-${id}/"><span>Dec 11</span><span>Concerts</span><h3>${title}</h3><p>${venue}</p></a></div>` });
+  content: `<div id="post-${id}" class="post-${id} event"><a href="https://www.visitkc.com/events/type/concerts/"></a><a href="https://www.visitkc.com/events/x-${id}/"><span>Dec 11</span><span>Concerts</span><h3>${title}</h3><p>${venue}</p></a></div>` });
 test('Visit KC: dates from headers, coords from markers or another card at the venue, team names mapped to the stadium', () => {
   const pages = [{
     posts: [{ type: 'header', date: 'Friday, December 11, 2026' }, card(1, 'Holiday Choirs', 'Crown Center'), card(2, 'Carols &amp; Cocoa', 'Crown Center'),
@@ -96,4 +96,17 @@ test('Visit KC: dates from headers, coords from markers or another card at the v
     ['vkc-3-2027-05-14', 'Foo Fighters', '2027-05-14', 'Kauffman Stadium', 39.0517], // team name -> stadium
   ]); // card 4 has no coordinates anywhere, so it's dropped
   assert.equal(out[0].url, 'https://www.visitkc.com/events/x-1/');
+});
+
+test('show times: "Show at 7:30pm" in venue feed text, and Visit KC show pages', () => {
+  const e = fromTribe({ id: 11, title: 'Band', start_date: '2027-03-01 00:00:00', all_day: true,
+    description: '<p>Doors at 6:30pm</p><p>Show at 7:30 p.m.</p>' }, granada);
+  assert.equal(e.time, '19:30');
+  assert.equal(fromTribe({ id: 12, title: 'Band', start_date: '2027-03-01 00:00:00', all_day: true, description: 'Doors at 7pm' }, granada).time, null);
+  assert.equal(fromTribe({ id: 13, title: 'Band', start_date: '2027-03-01 00:00:00', description: 'Show at 12pm' }, granada).time, '12:00');
+
+  const repeating = '<script type="application/ld+json">{"startDate": "2026-12-17T19:00:00"}</script>'
+    + '<div>December 18, 2026</div><span>@7:00pm</span><div>December 19, 2026</div><span>@2:00pm</span>';
+  assert.deepEqual(visitKcPageTimes(repeating), { '2026-12-18': '19:00', '2026-12-19': '14:00', '*': '19:00' });
+  assert.deepEqual(visitKcPageTimes('{"startDate": "2026-11-27T00:00:00"}'), {}); // midnight = no time
 });
