@@ -114,16 +114,34 @@ const canceled = (title) => /\bcancel+ed\b/i.test(title);
 const clock24 = (h, m, ap) => `${String((Number(h) % 12) + (/p/i.test(ap) ? 12 : 0)).padStart(2, '0')}:${m ?? '00'}`;
 // The Granada and Bottleneck mark shows all-day and put the time in the text: "Doors at 6pm Show at 7pm".
 const SHOW_AT = /\bshow\s*(?:starts\s*)?(?:at|@|:)?\s*(\d{1,2})(?::(\d\d))?\s*([ap])\.?m\b/i;
+
+// Ticket prices are free text in every source; keep short ones that look like prices, else none.
+export const cleanPrice = (s) => {
+  const p = unescape(String(s ?? '')).replace(/\s*[-–]\s*/g, '–').replace(/\s+/g, ' ').trim();
+  if (/^free$/i.test(p)) return 'Free';
+  return p.length <= 40 && /\$\d|\bfree\b/i.test(p) ? p : null;
+};
+// "Advance Tickets: $30 // Day of Show: $35" -> "$30–$35"; "$10 cover at the door" -> "$10".
+// Only amounts next to ticket words count, so "$1 per ticket goes to charity" style asides are ignored.
+export function priceFromText(text) {
+  const amounts = [...text.matchAll(/(?:tickets?|day of show|door|cover|admission)\s*:?\s*\$(\d+(?:\.\d\d)?)|\$(\d+(?:\.\d\d)?)\s*(?:cover|at the door|adv|advance|dos)\b/gi)]
+    .map((m) => Number(m[1] ?? m[2]));
+  if (!amounts.length) return /\bfree (?:show|admission|entry)\b/i.test(text) ? 'Free' : null;
+  const [lo, hi] = [Math.min(...amounts), Math.max(...amounts)];
+  return lo === hi ? `$${lo}` : `$${lo}–$${hi}`;
+}
 const NOT_MUSIC = /dance|kids|theat|comedy|film/; // Events Calendar category slugs to skip
 
 export function fromTribe(e, feed) {
   const [date, clock] = (e.start_date ?? '').split(' ');
   if (!/^\d{4}-\d\d-\d\d$/.test(date) || canceled(e.title ?? '')) return null;
   if ((e.categories ?? []).some((c) => NOT_MUSIC.test(c.slug))) return null;
-  const said = unescape((e.description ?? '').replace(/<[^>]+>/g, ' ')).match(SHOW_AT);
+  const text = unescape((e.description ?? '').replace(/<[^>]+>/g, ' '));
+  const said = text.match(SHOW_AT);
   const time = said ? clock24(...said.slice(1))
     : e.all_day || !clock || clock.startsWith('00:00') ? null : clock.slice(0, 5); // midnight = no time given
-  return { id: `${feed.id}-${e.id}-${date}`, title: unescape(e.title), type: 'music', date, time,
+  const price = cleanPrice(e.cost) ?? priceFromText(text);
+  return { id: `${feed.id}-${e.id}-${date}`, title: unescape(e.title), type: 'music', date, time, price,
     venue: feed.venue, lat: feed.lat, lon: feed.lon, url: e.url?.startsWith('https://') ? e.url : null };
 }
 
@@ -185,21 +203,30 @@ export function visitKcPageTimes(page) {
   return times;
 }
 
-// Fills in show times from each show's page, at Visit KC's requested pace. Times found on earlier runs are reused,
-// so after the first run only new shows cost a request.
-async function visitKcTimes(events, previous) {
-  const known = new Map(previous.filter((e) => e.time).map((e) => [e.id, e.time]));
+// The page's admission field, e.g. "$81" or "$33-73", from its analytics data.
+export const visitKcPagePrice = (page) => {
+  const raw = page.match(/"crm_event_admission"\s*:\s*"((?:[^"\\]|\\.)*)"/)?.[1];
+  try { return raw ? cleanPrice(JSON.parse(`"${raw}"`)) : null; } catch { return null; }
+};
+
+// Fills in show times and prices from each show's page, at Visit KC's requested pace. Pages read on earlier
+// runs are reused (marked by a time and a price field), so after the first run only new shows cost a request.
+async function visitKcDetails(events, previous) {
+  const known = new Map(previous.filter((e) => e.time && 'price' in e).map((e) => [e.id, e]));
   const pages = new Map();
   for (const e of events) {
-    e.time = known.get(e.id) ?? null;
-    if (!e.time && e.url) pages.set(e.url, [...(pages.get(e.url) ?? []), e]);
+    const k = known.get(e.id);
+    Object.assign(e, { time: k?.time ?? null, price: cleanPrice(k?.price) });
+    if (!k && e.url) pages.set(e.url, [...(pages.get(e.url) ?? []), e]);
   }
   for (const [url, list] of pages) {
     await sleep(5000);
     try {
-      const times = visitKcPageTimes(await (await get(url)).text());
-      for (const e of list) e.time = times[e.date] ?? times['*'] ?? null;
-    } catch (err) { console.warn(`Visit KC show page failed (${err.message}), leaving its time blank`); }
+      const page = await (await get(url)).text();
+      const times = visitKcPageTimes(page);
+      const price = visitKcPagePrice(page);
+      for (const e of list) Object.assign(e, { time: times[e.date] ?? times['*'] ?? null, price });
+    } catch (err) { console.warn(`Visit KC show page failed (${err.message}), leaving its time and price blank`); }
   }
   return events;
 }
@@ -213,7 +240,7 @@ async function visitKc(previous) {
     if (pg >= total || !(j.posts ?? []).length) break;
     await sleep(5000); // Visit KC's robots.txt asks for 5 seconds between requests
   }
-  return visitKcTimes(fromVisitKc(pages), previous);
+  return visitKcDetails(fromVisitKc(pages), previous);
 }
 
 // Website sources can break without warning. When one fails, keep its events from the last good run

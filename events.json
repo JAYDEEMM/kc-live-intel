@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:11:58.892Z",
+ "updated": "2026-12-10T21:27:44.126Z",
  "events": [
   {
    "id": "vkc-118553-2026-12-10",
@@ -10,7 +10,8 @@
    "venue": "Crown Center",
    "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
-   "lon": -94.582573
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "vkc-110393-2026-12-10",
@@ -21,7 +22,8 @@
    "venue": "Music Hall",
    "url": "https://www.visitkc.com/events/phantom-of-the-opera/",
    "lat": 39.0979635,
-   "lon": -94.5863847
+   "lon": -94.5863847,
+   "price": null
   },
   {
    "id": "espn-401906970",
@@ -40,6 +42,7 @@
    "type": "music",
    "date": "2026-12-10",
    "time": "21:00",
+   "price": "$8",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -54,7 +57,8 @@
    "venue": "Crown Center",
    "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
-   "lon": -94.582573
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "vkc-121273-2026-12-11",
@@ -65,7 +69,8 @@
    "venue": "J. Rieger & Co. Distillery",
    "url": "https://www.visitkc.com/events/holiday-live-music-dickens-carolers/",
    "lat": 39.119557,
-   "lon": -94.548831
+   "lon": -94.548831,
+   "price": "Free"
   },
   {
    "id": "vkc-121907-2026-12-11",
@@ -76,7 +81,8 @@
    "venue": "Drexel Hall / Kansas City Irish Center",
    "url": "https://www.visitkc.com/events/a-celtic-christmas-featuring-on-the-lash/",
    "lat": 39.0679499,
-   "lon": -94.586294
+   "lon": -94.586294,
+   "price": "$20"
   },
   {
    "id": "bottleneck-2234-2026-12-11",
@@ -84,6 +90,7 @@
    "type": "music",
    "date": "2026-12-11",
    "time": "20:00",
+   "price": "$10",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -95,6 +102,7 @@
    "type": "music",
    "date": "2026-12-11",
    "time": "20:00",
+   "price": "$15–$30",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -109,7 +117,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/cody-fry-christmas-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$81"
   },
   {
    "id": "vkc-118583-2026-12-12",
@@ -120,7 +129,8 @@
    "venue": "Crown Center",
    "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
-   "lon": -94.582573
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "vkc-99978-2026-12-12",
@@ -131,7 +141,8 @@
    "venue": "Knuckleheads",
    "url": "https://www.visitkc.com/events/free-open-jam-hosted-by-billy-ebeling/",
    "lat": 39.120526,
-   "lon": -94.54854
+   "lon": -94.54854,
+   "price": "Free"
   },
   {
    "id": "vkc-117125-2026-12-12",
@@ -142,7 +153,8 @@
    "venue": "Unity Temple on the Plaza",
    "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-a-chorale-family-christmas/",
    "lat": 39.0421855,
-   "lon": -94.595077
+   "lon": -94.595077,
+   "price": "$5"
   },
   {
    "id": "folly-3937-2026-12-12",
@@ -150,6 +162,7 @@
    "type": "music",
    "date": "2026-12-12",
    "time": "19:00",
+   "price": "$14–$29",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -161,6 +174,7 @@
    "type": "music",
    "date": "2026-12-12",
    "time": "19:30",
+   "price": "$15",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -175,7 +189,8 @@
    "venue": "Crown Center",
    "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
-   "lon": -94.582573
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "folly-9299-2026-12-13",
@@ -183,6 +198,7 @@
    "type": "music",
    "date": "2026-12-13",
    "time": "13:00",
+   "price": "$33.50–$73.50",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -208,7 +224,8 @@
    "venue": "Crown Center",
    "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
-   "lon": -94.582573
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "vkc-118589-2026-12-15",
@@ -219,7 +236,8 @@
    "venue": "Crown Center",
    "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
-   "lon": -94.582573
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "folly-8488-2026-12-15",
@@ -227,6 +245,7 @@
    "type": "music",
    "date": "2026-12-15",
    "time": "19:00",
+   "price": null,
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -241,7 +260,8 @@
    "venue": "1900 Building",
    "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-holiday-pops/",
    "lat": 39.0344466,
-   "lon": -94.6079701
+   "lon": -94.6079701,
+   "price": "$30"
   },
   {
    "id": "vkc-118591-2026-12-16",
@@ -252,7 +272,8 @@
    "venue": "Crown Center",
    "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
-   "lon": -94.582573
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "espn-401906972",
@@ -271,6 +292,7 @@
    "type": "music",
    "date": "2026-12-16",
    "time": "21:00",
+   "price": "$8",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -285,7 +307,8 @@
    "venue": "Crown Center",
    "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
-   "lon": -94.582573
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "vkc-109236-2026-12-17",
@@ -296,7 +319,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/christmas-festival-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$45"
   },
   {
    "id": "folly-2203-2026-12-17",
@@ -304,6 +328,7 @@
    "type": "music",
    "date": "2026-12-17",
    "time": "19:30",
+   "price": "$39.50–$74.50",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -315,6 +340,7 @@
    "type": "music",
    "date": "2026-12-17",
    "time": "20:00",
+   "price": "$20",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -329,7 +355,8 @@
    "venue": "Audrey’s Wine + Bourbon Lounge",
    "url": "https://www.visitkc.com/events/sarah-williams-duo-christmas-special/",
    "lat": 38.9925936,
-   "lon": -94.5947244
+   "lon": -94.5947244,
+   "price": null
   },
   {
    "id": "vkc-118595-2026-12-18",
@@ -340,7 +367,8 @@
    "venue": "Crown Center",
    "url": "https://www.visitkc.com/events/holiday-choirs/",
    "lat": 39.08243,
-   "lon": -94.582573
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "vkc-121571-2026-12-18",
@@ -351,7 +379,8 @@
    "venue": "Zhou B Art Center Kansas City",
    "url": "https://www.visitkc.com/events/artist-performing-live-kate-cosentino-spirit-and-song/",
    "lat": 39.0909943,
-   "lon": -94.5607455
+   "lon": -94.5607455,
+   "price": "$10–$20 (5$ off if you bring a friend)"
   },
   {
    "id": "vkc-120072-2026-12-18",
@@ -362,7 +391,8 @@
    "venue": "Bourgmont Winery",
    "url": "https://www.visitkc.com/events/jazz-night-at-bourgmont-winery/",
    "lat": 38.7588341,
-   "lon": -94.7179041
+   "lon": -94.7179041,
+   "price": "Free"
   },
   {
    "id": "granada-1351-2026-12-18",
@@ -370,6 +400,7 @@
    "type": "music",
    "date": "2026-12-18",
    "time": "19:00",
+   "price": "$10",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -381,6 +412,7 @@
    "type": "music",
    "date": "2026-12-18",
    "time": "19:00",
+   "price": "$10–$40",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -395,7 +427,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/christmas-festival-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$45"
   },
   {
    "id": "bottleneck-2144-2026-12-18",
@@ -403,6 +436,7 @@
    "type": "music",
    "date": "2026-12-18",
    "time": "20:30",
+   "price": "$15–$20",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -417,7 +451,8 @@
    "venue": "Mosaic Ultra Lounge",
    "url": "https://www.visitkc.com/events/sidequest/",
    "lat": 39.09781,
-   "lon": -94.582172
+   "lon": -94.582172,
+   "price": null
   },
   {
    "id": "vkc-100038-2026-12-19",
@@ -428,7 +463,8 @@
    "venue": "Knuckleheads",
    "url": "https://www.visitkc.com/events/free-open-jam-hosted-by-billy-ebeling/",
    "lat": 39.12054,
-   "lon": -94.5486505
+   "lon": -94.5486505,
+   "price": "Free"
   },
   {
    "id": "espn-401921015",
@@ -450,7 +486,8 @@
    "venue": "J. Rieger & Co. Distillery",
    "url": "https://www.visitkc.com/events/holiday-live-music-poco-rezound/",
    "lat": 39.119557,
-   "lon": -94.548831
+   "lon": -94.548831,
+   "price": "Free"
   },
   {
    "id": "granada-1348-2026-12-19",
@@ -458,6 +495,7 @@
    "type": "music",
    "date": "2026-12-19",
    "time": "19:00",
+   "price": "$15",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -469,6 +507,7 @@
    "type": "music",
    "date": "2026-12-19",
    "time": "19:00",
+   "price": "$15–$95",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -483,7 +522,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/christmas-festival-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$45"
   },
   {
    "id": "bottleneck-2246-2026-12-19",
@@ -491,6 +531,7 @@
    "type": "music",
    "date": "2026-12-19",
    "time": "20:00",
+   "price": "$10",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -516,7 +557,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/christmas-festival-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$45"
   },
   {
    "id": "espn-401921016",
@@ -560,7 +602,8 @@
    "venue": "Sail Away Wine",
    "url": "https://www.visitkc.com/events/nathan-corsi-live-music-tuesdays-at-sail-away-wine/",
    "lat": 39.141859,
-   "lon": -94.576882
+   "lon": -94.576882,
+   "price": null
   },
   {
    "id": "folly-8828-2026-12-23",
@@ -568,6 +611,7 @@
    "type": "music",
    "date": "2026-12-23",
    "time": "19:00",
+   "price": "$40–$80",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -582,7 +626,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-polar-express-in-concert-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$75"
   },
   {
    "id": "vkc-109248-2026-12-24",
@@ -593,7 +638,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-polar-express-in-concert-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$75"
   },
   {
    "id": "vkc-100040-2026-12-26",
@@ -604,7 +650,8 @@
    "venue": "Knuckleheads",
    "url": "https://www.visitkc.com/events/free-open-jam-hosted-by-billy-ebeling/",
    "lat": 39.12054,
-   "lon": -94.5486505
+   "lon": -94.5486505,
+   "price": "Free"
   },
   {
    "id": "espn-401873153",
@@ -626,7 +673,8 @@
    "venue": "Sail Away Wine",
    "url": "https://www.visitkc.com/events/colby-gile-live-music-tuesdays-at-sail-away-wine/",
    "lat": 39.141859,
-   "lon": -94.576882
+   "lon": -94.576882,
+   "price": null
   },
   {
    "id": "espn-401909795",
@@ -656,6 +704,7 @@
    "type": "music",
    "date": "2026-12-31",
    "time": null,
+   "price": "$20",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -667,6 +716,7 @@
    "type": "music",
    "date": "2026-12-31",
    "time": "20:30",
+   "price": "$30–$35",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -722,6 +772,7 @@
    "type": "music",
    "date": "2027-01-08",
    "time": "20:00",
+   "price": "$15",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -736,7 +787,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tchaikovskys-fifth-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "espn-401873178",
@@ -780,7 +832,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tchaikovskys-fifth-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-115454-2027-01-10",
@@ -791,7 +844,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tchaikovskys-fifth-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "espn-401922799",
@@ -813,7 +867,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-on-stage-with-blake-pouliot/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$111"
   },
   {
    "id": "vkc-115459-2027-01-15",
@@ -824,7 +879,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-dvoraks-eighth-and-mozart-with-blake-pouliot/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "espn-401922802",
@@ -843,6 +899,7 @@
    "type": "music",
    "date": "2027-01-16",
    "time": "17:00",
+   "price": "$5–$20",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -857,7 +914,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-dvoraks-eighth-and-mozart-with-blake-pouliot/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "granada-1358-2027-01-16",
@@ -865,6 +923,7 @@
    "type": "music",
    "date": "2027-01-16",
    "time": "21:00",
+   "price": "$15–$25",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -879,7 +938,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-dvoraks-eighth-and-mozart-with-blake-pouliot/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "bottleneck-2229-2027-01-17",
@@ -887,6 +947,7 @@
    "type": "music",
    "date": "2027-01-17",
    "time": "17:00",
+   "price": "$5–$15",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -920,6 +981,7 @@
    "type": "music",
    "date": "2027-01-21",
    "time": "20:00",
+   "price": "$30–$35",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -931,6 +993,7 @@
    "type": "music",
    "date": "2027-01-22",
    "time": "19:30",
+   "price": "$45–$110",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -942,6 +1005,7 @@
    "type": "music",
    "date": "2027-01-22",
    "time": "20:00",
+   "price": "$22–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -956,7 +1020,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/classical-celebration-mozart-and-haydn-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-121832-2027-01-22",
@@ -967,7 +1032,8 @@
    "venue": "Mosaic Ultra Lounge",
    "url": "https://www.visitkc.com/events/j-worra/",
    "lat": 39.09781,
-   "lon": -94.582172
+   "lon": -94.582172,
+   "price": null
   },
   {
    "id": "folly-10000090-2027-01-23",
@@ -975,6 +1041,7 @@
    "type": "music",
    "date": "2027-01-23",
    "time": "15:30",
+   "price": "$45–$110",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -997,6 +1064,7 @@
    "type": "music",
    "date": "2027-01-23",
    "time": "19:30",
+   "price": "$45–$110",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1008,6 +1076,7 @@
    "type": "music",
    "date": "2027-01-23",
    "time": "20:00",
+   "price": "$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1022,7 +1091,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/classical-celebration-mozart-and-haydn-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "granada-1355-2027-01-23",
@@ -1030,6 +1100,7 @@
    "type": "music",
    "date": "2027-01-23",
    "time": "21:00",
+   "price": "$15–$20",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1044,7 +1115,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/skerryvore/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–45"
   },
   {
    "id": "vkc-122772-2027-01-24",
@@ -1055,7 +1127,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/classical-celebration-mozart-and-haydn-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "folly-10000092-2027-01-24",
@@ -1063,6 +1136,7 @@
    "type": "music",
    "date": "2027-01-24",
    "time": "15:30",
+   "price": "$45–$110",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1088,7 +1162,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-harry-potter-and-the-prisoner-of-azkaban-in-concert/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$61 and up"
   },
   {
    "id": "granada-1337-2027-01-28",
@@ -1096,6 +1171,7 @@
    "type": "music",
    "date": "2027-01-28",
    "time": "20:00",
+   "price": "$35–$40",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1110,7 +1186,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-harry-potter-and-the-prisoner-of-azkaban-in-concert/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$61 and up"
   },
   {
    "id": "folly-1390-2027-01-29",
@@ -1118,6 +1195,7 @@
    "type": "music",
    "date": "2027-01-29",
    "time": "19:30",
+   "price": "$29.50–$69.50",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1132,7 +1210,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/gravity/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–47"
   },
   {
    "id": "vkc-99879-2027-01-30",
@@ -1143,7 +1222,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/mtc-kids-jam-allegra-levy/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "Free"
   },
   {
    "id": "espn-401922699",
@@ -1165,7 +1245,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-harry-potter-and-the-prisoner-of-azkaban-in-concert/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$61 and up"
   },
   {
    "id": "vkc-115473-2027-01-30",
@@ -1176,7 +1257,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-harry-potter-and-the-prisoner-of-azkaban-in-concert/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$61 and up"
   },
   {
    "id": "espn-401905723",
@@ -1195,6 +1277,7 @@
    "type": "music",
    "date": "2027-01-30",
    "time": "19:00",
+   "price": null,
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1206,6 +1289,7 @@
    "type": "music",
    "date": "2027-01-30",
    "time": "21:00",
+   "price": "$20–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1220,7 +1304,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/cantus-simple-gifts/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–47"
   },
   {
    "id": "espn-401922938",
@@ -1239,6 +1324,7 @@
    "type": "music",
    "date": "2027-02-03",
    "time": "20:00",
+   "price": "$30–$35",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1253,7 +1339,8 @@
    "venue": "Knuckleheads",
    "url": "https://www.visitkc.com/events/alastair-greene/",
    "lat": 39.12054,
-   "lon": -94.5486505
+   "lon": -94.5486505,
+   "price": "$20"
   },
   {
    "id": "folly-2029-2027-02-05",
@@ -1261,6 +1348,7 @@
    "type": "music",
    "date": "2027-02-05",
    "time": "19:30",
+   "price": "$45–$75",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1275,7 +1363,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-beethoven-beyond-piano-concerto-no-4/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-99235-2027-02-06",
@@ -1286,7 +1375,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/cultural-crossroads-dvorak-in-america/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–45"
   },
   {
    "id": "espn-401922712",
@@ -1305,6 +1395,7 @@
    "type": "music",
    "date": "2027-02-06",
    "time": "19:00",
+   "price": null,
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1319,7 +1410,8 @@
    "venue": "Kauffman Center for the Performing Arts",
    "url": "https://www.visitkc.com/events/classic-albums-live-the-eagles-hotel-california/",
    "lat": 39.093669,
-   "lon": -94.588689
+   "lon": -94.588689,
+   "price": null
   },
   {
    "id": "vkc-115478-2027-02-06",
@@ -1330,7 +1422,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-beethoven-beyond-piano-concerto-no-4/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-115480-2027-02-07",
@@ -1341,7 +1434,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-beethoven-beyond-piano-concerto-no-4/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-109250-2027-02-07",
@@ -1352,7 +1446,8 @@
    "venue": "Kauffman Center for the Performing Arts",
    "url": "https://www.visitkc.com/events/the-legend-of-korra-in-concert/",
    "lat": 39.093669,
-   "lon": -94.588689
+   "lon": -94.588689,
+   "price": null
   },
   {
    "id": "espn-401922714",
@@ -1374,7 +1469,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-baroque-at-700-matthias-conducts-bach-and-vivaldi/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$45 and up"
   },
   {
    "id": "espn-401922961",
@@ -1404,6 +1500,7 @@
    "type": "music",
    "date": "2027-02-12",
    "time": "18:00",
+   "price": null,
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1415,6 +1512,7 @@
    "type": "music",
    "date": "2027-02-12",
    "time": "20:00",
+   "price": "$10–$12",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1429,7 +1527,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-clouds-in-my-coffee-the-music-of-joni-mitchell-carole-king-and-carly-simon/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$50 and up"
   },
   {
    "id": "vkc-99238-2027-02-13",
@@ -1440,7 +1539,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/rising-tide-the-crossroads-project/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–45"
   },
   {
    "id": "espn-401905736",
@@ -1459,6 +1559,7 @@
    "type": "music",
    "date": "2027-02-13",
    "time": "19:30",
+   "price": "$29.50–$69.50",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1473,7 +1574,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-clouds-in-my-coffee-the-music-of-joni-mitchell-carole-king-and-carly-simon/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$50 and up"
   },
   {
    "id": "granada-1366-2027-02-13",
@@ -1481,6 +1583,7 @@
    "type": "music",
    "date": "2027-02-13",
    "time": "21:30",
+   "price": "$26",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1495,7 +1598,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-clouds-in-my-coffee-the-music-of-joni-mitchell-carole-king-and-carly-simon/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$50 and up"
   },
   {
    "id": "bottleneck-2162-2027-02-15",
@@ -1503,6 +1607,7 @@
    "type": "music",
    "date": "2027-02-15",
    "time": "20:00",
+   "price": "$20–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1539,7 +1644,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/marvel-studios-black-panther-in-concert-the-north-american-tour/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–60"
   },
   {
    "id": "bottleneck-2253-2027-02-19",
@@ -1547,6 +1653,7 @@
    "type": "music",
    "date": "2027-02-19",
    "time": "18:30",
+   "price": "$25–$30",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1561,7 +1668,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/andrew-mcmahon-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$45 and up"
   },
   {
    "id": "vkc-115495-2027-02-21",
@@ -1572,7 +1680,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-peter-and-the-wolf/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$45 and up"
   },
   {
    "id": "bottleneck-2189-2027-02-21",
@@ -1580,6 +1689,7 @@
    "type": "music",
    "date": "2027-02-21",
    "time": "20:00",
+   "price": "$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1594,7 +1704,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/chicken-wire-empire/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–45"
   },
   {
    "id": "espn-401922753",
@@ -1613,6 +1724,7 @@
    "type": "music",
    "date": "2027-02-27",
    "time": "19:00",
+   "price": "$42.5–$67",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1649,7 +1761,8 @@
    "venue": "Kauffman Center for the Performing Arts",
    "url": "https://www.visitkc.com/events/samara-joy/",
    "lat": 39.093669,
-   "lon": -94.588689
+   "lon": -94.588689,
+   "price": null
   },
   {
    "id": "bottleneck-2165-2027-03-02",
@@ -1657,6 +1770,7 @@
    "type": "music",
    "date": "2027-03-02",
    "time": "20:00",
+   "price": "$25–$30",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1671,7 +1785,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-on-stage-with-emanuel-ax/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$111"
   },
   {
    "id": "bottleneck-2195-2027-03-05",
@@ -1679,6 +1794,7 @@
    "type": "music",
    "date": "2027-03-05",
    "time": "19:30",
+   "price": "$25–$30",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1690,6 +1806,7 @@
    "type": "music",
    "date": "2027-03-05",
    "time": "19:30",
+   "price": "$35–$75",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1701,6 +1818,7 @@
    "type": "music",
    "date": "2027-03-05",
    "time": "20:00",
+   "price": "$25",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1715,7 +1833,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-emanuel-ax-plays-mozart/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-99891-2027-03-06",
@@ -1726,7 +1845,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/winterlude-jazz-festival-featuring-mardi-gras-mambo-the-dirty-dozen-brass-band-with-nathan-the-zydeco-cha-chas/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–80"
   },
   {
    "id": "vkc-99896-2027-03-06",
@@ -1737,7 +1857,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/mtc-kids-jam-kadesh-flow-dinosaur-odell-and-the-jazz-astronauts/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "Free"
   },
   {
    "id": "granada-1307-2027-03-06",
@@ -1745,6 +1866,7 @@
    "type": "music",
    "date": "2027-03-06",
    "time": "20:00",
+   "price": "$27.5–$30",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1759,7 +1881,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-emanuel-ax-plays-mozart/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-99894-2027-03-07",
@@ -1770,7 +1893,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/winterlude-jazz-festival-featuring-mardi-gras-mambo-the-dirty-dozen-brass-band-with-nathan-the-zydeco-cha-chas/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–80"
   },
   {
    "id": "vkc-115506-2027-03-07",
@@ -1781,7 +1905,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-emanuel-ax-plays-mozart/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "folly-1384-2027-03-07",
@@ -1789,6 +1914,7 @@
    "type": "music",
    "date": "2027-03-07",
    "time": "18:30",
+   "price": "$29.5–$69.5",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1800,6 +1926,7 @@
    "type": "music",
    "date": "2027-03-09",
    "time": "20:00",
+   "price": "$25–$30",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1814,7 +1941,8 @@
    "venue": "Kauffman Center for the Performing Arts",
    "url": "https://www.visitkc.com/events/pink-martini/",
    "lat": 39.093669,
-   "lon": -94.588689
+   "lon": -94.588689,
+   "price": null
   },
   {
    "id": "vkc-117130-2027-03-12",
@@ -1825,7 +1953,8 @@
    "venue": "Asbury United Methodist Church",
    "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-architects-of-sound/",
    "lat": 38.993459,
-   "lon": -94.6473151
+   "lon": -94.6473151,
+   "price": "$30"
   },
   {
    "id": "granada-1345-2027-03-12",
@@ -1833,6 +1962,7 @@
    "type": "music",
    "date": "2027-03-12",
    "time": "20:00",
+   "price": "$25–$30",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1847,7 +1977,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tropical-rock-for-five-oclock-somewhere-jimmy-buffet-and-friends/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$50 and up"
   },
   {
    "id": "vkc-115511-2027-03-13",
@@ -1858,7 +1989,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tropical-rock-for-five-oclock-somewhere-jimmy-buffet-and-friends/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$50 and up"
   },
   {
    "id": "granada-1388-2027-03-13",
@@ -1866,6 +1998,7 @@
    "type": "music",
    "date": "2027-03-13",
    "time": "21:30",
+   "price": "$18–$22",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1880,7 +2013,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-tropical-rock-for-five-oclock-somewhere-jimmy-buffet-and-friends/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$50 and up"
   },
   {
    "id": "bottleneck-2207-2027-03-16",
@@ -1888,6 +2022,7 @@
    "type": "music",
    "date": "2027-03-16",
    "time": "19:00",
+   "price": "$22.5–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1902,7 +2037,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/skyfall-in-concert-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$65 and up"
   },
   {
    "id": "granada-1381-2027-03-20",
@@ -1910,6 +2046,7 @@
    "type": "music",
    "date": "2027-03-20",
    "time": "19:00",
+   "price": "$35–$40",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -1924,7 +2061,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/skyfall-in-concert-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$65 and up"
   },
   {
    "id": "bottleneck-2243-2027-03-20",
@@ -1932,6 +2070,7 @@
    "type": "music",
    "date": "2027-03-20",
    "time": "20:00",
+   "price": "$22–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1946,7 +2085,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/skyfall-in-concert-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$65 and up"
   },
   {
    "id": "bottleneck-2152-2027-03-22",
@@ -1954,6 +2094,7 @@
    "type": "music",
    "date": "2027-03-22",
    "time": "19:00",
+   "price": "$16.89–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1965,6 +2106,7 @@
    "type": "music",
    "date": "2027-03-23",
    "time": "19:30",
+   "price": "$20–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -1987,6 +2129,7 @@
    "type": "music",
    "date": "2027-03-27",
    "time": null,
+   "price": "$26",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2012,7 +2155,8 @@
    "venue": "Nelson-Atkins Museum of Art",
    "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-spring-song/",
    "lat": 39.0449506,
-   "lon": -94.5809284
+   "lon": -94.5809284,
+   "price": "$30"
   },
   {
    "id": "folly-1382-2027-03-27",
@@ -2020,6 +2164,7 @@
    "type": "music",
    "date": "2027-03-27",
    "time": "19:30",
+   "price": "$29.5–$69.5",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -2042,6 +2187,7 @@
    "type": "music",
    "date": "2027-03-29",
    "time": "18:30",
+   "price": "$32–$40",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -2089,7 +2235,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-brahms-second-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-99915-2027-04-03",
@@ -2100,7 +2247,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/burn-the-floor-presents-maks-peta-live/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–60"
   },
   {
    "id": "vkc-115525-2027-04-03",
@@ -2111,7 +2259,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-brahms-second-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-115527-2027-04-04",
@@ -2122,7 +2271,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-brahms-second-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-122784-2027-04-04",
@@ -2133,7 +2283,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/proam-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$16"
   },
   {
    "id": "bottleneck-2148-2027-04-04",
@@ -2141,6 +2292,7 @@
    "type": "music",
    "date": "2027-04-04",
    "time": "20:00",
+   "price": "$22–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2155,7 +2307,8 @@
    "venue": "Kauffman Center for the Performing Arts",
    "url": "https://www.visitkc.com/events/neil-degrasse-tyson-astronomy-bizarre/",
    "lat": 39.093669,
-   "lon": -94.588689
+   "lon": -94.588689,
+   "price": null
   },
   {
    "id": "vkc-117525-2027-04-08",
@@ -2166,7 +2319,8 @@
    "venue": "Kauffman Center for the Performing Arts",
    "url": "https://www.visitkc.com/events/celebrating-meat-loaf-bat-50-the-neverland-express-andrew-polec/",
    "lat": 39.093669,
-   "lon": -94.588689
+   "lon": -94.588689,
+   "price": null
   },
   {
    "id": "mlb-853546",
@@ -2188,7 +2342,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-wagners-valkyrie/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "vkc-99918-2027-04-10",
@@ -2199,7 +2354,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/the-electric-light-orchestra-experience-featuring-evil-woman-the-american-elo/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–47"
   },
   {
    "id": "mlb-853547",
@@ -2221,7 +2377,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-wagners-valkyrie/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "mlb-853549",
@@ -2243,7 +2400,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-wagners-valkyrie/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$35 and up"
   },
   {
    "id": "mlb-853552",
@@ -2262,6 +2420,7 @@
    "type": "music",
    "date": "2027-04-13",
    "time": "19:30",
+   "price": "$43.50–$73.50",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -2273,6 +2432,7 @@
    "type": "music",
    "date": "2027-04-13",
    "time": "20:00",
+   "price": "$30",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -2309,7 +2469,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/sutton-foster-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$70 and up"
   },
   {
    "id": "bottleneck-2238-2027-04-16",
@@ -2317,6 +2478,7 @@
    "type": "music",
    "date": "2027-04-16",
    "time": null,
+   "price": "$20–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2331,7 +2493,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-voice-of-whitney-a-symphonic-celebration-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": null
   },
   {
    "id": "mlb-853550",
@@ -2361,6 +2524,7 @@
    "type": "music",
    "date": "2027-04-17",
    "time": "19:00",
+   "price": "$28–$81",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -2375,7 +2539,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/rodney-marsalis-with-bach-aria-soloists-from-bach-to-bernstein/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–60"
   },
   {
    "id": "folly-9369-2027-04-18",
@@ -2383,6 +2548,7 @@
    "type": "music",
    "date": "2027-04-18",
    "time": "13:00",
+   "price": "$10",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -2405,6 +2571,7 @@
    "type": "music",
    "date": "2027-04-20",
    "time": "20:00",
+   "price": "$20–$22",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2416,6 +2583,7 @@
    "type": "music",
    "date": "2027-04-21",
    "time": "18:30",
+   "price": "$29.5–$35",
    "venue": "The Granada",
    "lat": 38.9617,
    "lon": -95.2361,
@@ -2427,6 +2595,7 @@
    "type": "music",
    "date": "2027-04-23",
    "time": "20:00",
+   "price": "$20–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2438,6 +2607,7 @@
    "type": "music",
    "date": "2027-04-24",
    "time": "19:30",
+   "price": "$53.50–$93.50",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -2449,6 +2619,7 @@
    "type": "music",
    "date": "2027-04-24",
    "time": "20:00",
+   "price": "$20–$25",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2474,7 +2645,8 @@
    "venue": "T-Mobile Center",
    "url": "https://www.visitkc.com/events/def-leppard-and-goo-goo-dolls-with-special-guests-the-struts/",
    "lat": 39.097171,
-   "lon": -94.581025
+   "lon": -94.581025,
+   "price": null
   },
   {
    "id": "mlb-853536",
@@ -2507,7 +2679,8 @@
    "venue": "Grinders KC Event Venue",
    "url": "https://www.visitkc.com/events/the-dead-south-silence-please-tour/",
    "lat": 39.091535,
-   "lon": -94.578236
+   "lon": -94.578236,
+   "price": null
   },
   {
    "id": "bottleneck-2204-2027-05-01",
@@ -2515,6 +2688,7 @@
    "type": "music",
    "date": "2027-05-01",
    "time": "20:00",
+   "price": "$23.5–$28",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2529,7 +2703,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/beethoven-x-beyonce-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": null
   },
   {
    "id": "mlb-853538",
@@ -2559,6 +2734,7 @@
    "type": "music",
    "date": "2027-05-04",
    "time": "20:00",
+   "price": "$25–$30",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2581,6 +2757,7 @@
    "type": "music",
    "date": "2027-05-06",
    "time": "20:00",
+   "price": "$25–$30",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -2603,6 +2780,7 @@
    "type": "music",
    "date": "2027-05-07",
    "time": "19:00",
+   "price": "$15–$95",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -2617,7 +2795,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-songs-of-the-sea/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": null
   },
   {
    "id": "vkc-99924-2027-05-08",
@@ -2628,7 +2807,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/mtc-kids-jam-23-skidoo-the-secret-agency/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "Free"
   },
   {
    "id": "mlb-853542",
@@ -2661,7 +2841,8 @@
    "venue": "Kauffman Stadium",
    "url": "https://www.visitkc.com/events/foo-fighters/",
    "lat": 39.0517,
-   "lon": -94.4803
+   "lon": -94.4803,
+   "price": null
   },
   {
    "id": "vkc-119746-2027-05-14",
@@ -2672,7 +2853,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-schuberts-ninth/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": null
   },
   {
    "id": "vkc-99930-2027-05-16",
@@ -2683,7 +2865,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/fanoos-ensemble/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–45"
   },
   {
    "id": "mlb-853544",
@@ -2716,7 +2899,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-baroque-at-700-brandenburg-finale/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": null
   },
   {
    "id": "mlb-853524",
@@ -2749,7 +2933,8 @@
    "venue": "Village Presbyterian Church",
    "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-the-lost-birds/",
    "lat": 39.0082082,
-   "lon": -94.630023
+   "lon": -94.630023,
+   "price": "$30"
   },
   {
    "id": "vkc-119749-2027-05-21",
@@ -2760,7 +2945,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/bugs-bunny-at-the-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": null
   },
   {
    "id": "mlb-853527",
@@ -2782,7 +2968,8 @@
    "venue": "Midwest Trust Center",
    "url": "https://www.visitkc.com/events/kaira-ba/",
    "lat": 38.9252624,
-   "lon": -94.7279145
+   "lon": -94.7279145,
+   "price": "$25–45"
   },
   {
    "id": "mlb-853532",
@@ -2804,7 +2991,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/dungeons-dragons-honor-among-thieves-in-concert-with-the-kansas-city-symphony/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": null
   },
   {
    "id": "vkc-120033-2027-06-03",
@@ -2815,7 +3003,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-on-stage-with-joyce-didonato/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": "$111"
   },
   {
    "id": "mlb-853529",
@@ -2837,7 +3026,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-mahlers-symphony-no-1/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": null
   },
   {
    "id": "mlb-853526",
@@ -2859,7 +3049,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-mahlers-symphony-no-1/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": null
   },
   {
    "id": "mlb-853525",
@@ -2881,7 +3072,8 @@
    "venue": "Kansas City Symphony",
    "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-mahlers-symphony-no-1/",
    "lat": 39.092579,
-   "lon": -94.585626
+   "lon": -94.585626,
+   "price": null
   },
   {
    "id": "mlb-853523",
@@ -2922,6 +3114,7 @@
    "type": "music",
    "date": "2027-06-10",
    "time": "20:00",
+   "price": "$18–$22",
    "venue": "The Bottleneck",
    "lat": 38.9692,
    "lon": -95.2338,
@@ -3079,7 +3272,8 @@
    "venue": "Starlight Theatre",
    "url": "https://www.visitkc.com/events/russell-dickerson-at-starlight/",
    "lat": 39.006964,
-   "lon": -94.531507
+   "lon": -94.531507,
+   "price": null
   },
   {
    "id": "mlb-853514",
@@ -3288,7 +3482,8 @@
    "venue": "Kauffman Stadium",
    "url": "https://www.visitkc.com/events/forrest-frank/",
    "lat": 39.0517,
-   "lon": -94.4803
+   "lon": -94.4803,
+   "price": null
   },
   {
    "id": "mlb-853481",

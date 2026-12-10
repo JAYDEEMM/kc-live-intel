@@ -55,7 +55,9 @@
   .pop ul { list-style: none; margin: 0; padding: 0; max-height: 260px; overflow-y: auto; }
   .pop li { display: grid; grid-template-columns: 74px 1fr; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); }
   .pop time { color: var(--muted); font-size: 12px; }
-  .pop a, .pop span.t { color: var(--text); text-decoration: none; border-left: 3px solid var(--c); padding-left: 8px; }
+  .pop li > div { border-left: 3px solid var(--c); padding-left: 8px; }
+  .pop a, .pop span.t { color: var(--text); text-decoration: none; }
+  .pop .price { display: block; margin-top: 2px; color: var(--muted); font-size: 12px; }
   .pop a:hover { text-decoration: underline; }
   .leaflet-control-attribution { background: rgba(11,13,20,.7) !important; color: var(--muted); }
   .leaflet-control-attribution a { color: var(--muted); }
@@ -132,7 +134,7 @@ function render() {
     const mix = { music: list.filter((e) => e.type === 'music').length, sports: list.filter((e) => e.type === 'sports').length };
     const rows = list.map((e) => {
       const name = e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : `<span class="t">${esc(e.title)}</span>`;
-      return `<li style="--c: var(--${e.type})"><time datetime="${esc(e.date)}">${fmtDay(e.date)}<br>${fmtTime(e.time)}</time>${name}</li>`;
+      return `<li style="--c: var(--${e.type})"><time datetime="${esc(e.date)}">${fmtDay(e.date)}<br>${fmtTime(e.time)}</time><div>${name}${e.price ? `<span class="price">Tickets ${esc(e.price)}</span>` : ''}</div></li>`;
     }).join('');
     return L.marker([list[0].lat, list[0].lon], { icon: pin(mix.music, mix.sports), mix, title: list[0].venue, alt: list[0].venue })
       .bindPopup(`<div class="pop"><h2>${esc(list[0].venue)}</h2><div class="count">${list.length} event${list.length > 1 ? 's' : ''}</div><ul>${rows}</ul></div>`);

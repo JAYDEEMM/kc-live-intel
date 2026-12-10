@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromVisitKc, visitKcPageTimes, central, merge } from './fetch.mjs';
+import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromVisitKc, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
 
 const tmEvent = {
   id: 'A1', name: 'Chiefs vs Broncos', url: 'https://tm.example/A1',
@@ -73,7 +73,7 @@ test('merge keeps both games of a doubleheader from one source', () => {
 const granada = { id: 'granada', venue: 'The Granada', lat: 38.9617, lon: -95.2361 };
 test('venue feed (Events Calendar): unescapes titles, treats midnight as no time, skips non-music and canceled', () => {
   const e = fromTribe({ id: 7, title: 'Rock &#038; Roll &#8211; Night', start_date: '2027-01-02 20:30:00', url: 'https://www.thegranada.com/e/7', categories: [] }, granada);
-  assert.deepEqual(e, { id: 'granada-7-2027-01-02', title: 'Rock & Roll – Night', type: 'music', date: '2027-01-02', time: '20:30',
+  assert.deepEqual(e, { id: 'granada-7-2027-01-02', title: 'Rock & Roll – Night', type: 'music', date: '2027-01-02', time: '20:30', price: null,
     venue: 'The Granada', lat: 38.9617, lon: -95.2361, url: 'https://www.thegranada.com/e/7' });
   assert.equal(fromTribe({ id: 8, title: 'Show', start_date: '2027-01-03 00:00:00', url: 'http://x' }, granada).time, null);
   assert.equal(fromTribe({ id: 8, title: 'Show', start_date: '2027-01-03 00:00:00', url: 'http://x' }, granada).url, null);
@@ -109,4 +109,16 @@ test('show times: "Show at 7:30pm" in venue feed text, and Visit KC show pages',
     + '<div>December 18, 2026</div><span>@7:00pm</span><div>December 19, 2026</div><span>@2:00pm</span>';
   assert.deepEqual(visitKcPageTimes(repeating), { '2026-12-18': '19:00', '2026-12-19': '14:00', '*': '19:00' });
   assert.deepEqual(visitKcPageTimes('{"startDate": "2026-11-27T00:00:00"}'), {}); // midnight = no time
+});
+
+test('ticket prices: venue feed cost field, description text, and Visit KC admission', () => {
+  assert.equal(fromTribe({ id: 14, title: 'Jazz', start_date: '2027-03-01 19:30:00', cost: '$33.50 - $73.50' }, granada).price, '$33.50–$73.50');
+  assert.equal(priceFromText('Doors at 7pm // Show at 8pm Advance Tickets: $30 // Day of Show: $35'), '$30–$35');
+  assert.equal(priceFromText('Show at 9pm $8 cover at the door'), '$8');
+  assert.equal(priceFromText('Advance Tickets: $15 // Day of Show: $15'), '$15');
+  assert.equal(priceFromText('Show at 8pm. $1 from every sale goes to charity.'), null); // not next to a ticket word
+  assert.equal(cleanPrice('Prices vary depending on seating section and date of performance'), null);
+  assert.equal(cleanPrice('FREE'), 'Free');
+  assert.equal(visitKcPagePrice('{"crm_event_times":"8pm","crm_event_admission":"$33-73","crm_event_hostname":""}'), '$33–73');
+  assert.equal(visitKcPagePrice('{"crm_event_admission":""}'), null);
 });

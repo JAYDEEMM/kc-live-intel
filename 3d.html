@@ -200,7 +200,7 @@ function tooltip({ object, layer }) {
     return { style, html: `<div class="tip"><h2>Same-day overlap</h2><p>${fmtDay(a.date, true)}</p><ul>${[a, b].map((e) =>
       `<li style="--c: var(--${e.type})"><time>${fmtTime(e.time)}</time> ${esc(e.title)}<br><small>${esc(e.venue)}</small></li>`).join('')}</ul></div>` };
   }
-  const list = object.events.slice(0, 6).map((e) => `<li style="--c: var(--${e.type})"><time>${fmtDay(e.date)} · ${fmtTime(e.time)}</time><br>${esc(e.title)}</li>`).join('');
+  const list = object.events.slice(0, 6).map((e) => `<li style="--c: var(--${e.type})"><time>${fmtDay(e.date)} · ${fmtTime(e.time)}${e.price ? ` · ${esc(e.price)}` : ''}</time><br>${esc(e.title)}</li>`).join('');
   const more = object.events.length > 6 ? `<p>+${object.events.length - 6} more</p>` : '';
   return { style, html: `<div class="tip"><h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window</p><ul>${list}</ul>${more}</div>` };
 }
