@@ -140,6 +140,8 @@ fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new E
   if (data.updated) document.getElementById('updated').textContent = `Updated ${new Date(data.updated).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}`;
   if (!events.length) showEmpty('No events loaded yet. They appear after the first data refresh.');
   render();
+  // Frame every venue once on load; top padding keeps pins out from under the filter panel.
+  if (events.length) map.fitBounds(layer.getBounds(), { paddingTopLeft: [24, 260], paddingBottomRight: [24, 24], maxZoom: 12 });
 }).catch(() => showEmpty('Could not load events. Try reloading the page.'));
 
 function showEmpty(msg) { const el = document.getElementById('empty'); el.textContent = msg; el.hidden = false; }
