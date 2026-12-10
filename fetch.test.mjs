@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, central, merge } from './fetch.mjs';
+import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromVisitKc, central, merge } from './fetch.mjs';
 
 const tmEvent = {
   id: 'A1', name: 'Chiefs vs Broncos', url: 'https://tm.example/A1',
@@ -68,4 +68,32 @@ test('keeps ESPN home games only, at the team venue', () => {
 
 test('merge keeps both games of a doubleheader from one source', () => {
   assert.equal(merge([fromMlb(mlbGame(1)), fromMlb(mlbGame(2))]).length, 2);
+});
+
+const granada = { id: 'granada', venue: 'The Granada', lat: 38.9617, lon: -95.2361 };
+test('venue feed (Events Calendar): unescapes titles, treats midnight as no time, skips non-music and canceled', () => {
+  const e = fromTribe({ id: 7, title: 'Rock &#038; Roll &#8211; Night', start_date: '2027-01-02 20:30:00', url: 'https://www.thegranada.com/e/7', categories: [] }, granada);
+  assert.deepEqual(e, { id: 'granada-7-2027-01-02', title: 'Rock & Roll – Night', type: 'music', date: '2027-01-02', time: '20:30',
+    venue: 'The Granada', lat: 38.9617, lon: -95.2361, url: 'https://www.thegranada.com/e/7' });
+  assert.equal(fromTribe({ id: 8, title: 'Show', start_date: '2027-01-03 00:00:00', url: 'http://x' }, granada).time, null);
+  assert.equal(fromTribe({ id: 8, title: 'Show', start_date: '2027-01-03 00:00:00', url: 'http://x' }, granada).url, null);
+  assert.equal(fromTribe({ id: 9, title: 'Pinocchio', start_date: '2027-02-20 19:00:00', categories: [{ slug: 'dance' }] }, granada), null);
+  assert.equal(fromTribe({ id: 10, title: 'Big Show – Canceled', start_date: '2027-02-21 19:00:00' }, granada), null);
+});
+
+const card = (id, title, venue) => ({ type: 'event',
+  content: `<div id="post-${id}" class="post-${id} event"><a href="https://www.visitkc.com/events/x-${id}/"><span>Dec 11</span><span>Concerts</span><h3>${title}</h3><p>${venue}</p></a></div>` });
+test('Visit KC: dates from headers, coords from markers or another card at the venue, team names mapped to the stadium', () => {
+  const pages = [{
+    posts: [{ type: 'header', date: 'Friday, December 11, 2026' }, card(1, 'Holiday Choirs', 'Crown Center'), card(2, 'Carols &amp; Cocoa', 'Crown Center'),
+      { type: 'header', date: 'Friday, May 14, 2027' }, card(3, 'Foo Fighters', 'Kansas City Royals'), card(4, 'Nowhere Show', 'Unknown Hall')],
+    markers: [{ postId: 1, lat: 39.0824, lng: -94.5826 }, { postId: 3, lat: 39.0510, lng: -94.4806 }],
+  }];
+  const out = fromVisitKc(pages);
+  assert.deepEqual(out.map((e) => [e.id, e.title, e.date, e.venue, e.lat]), [
+    ['vkc-1-2026-12-11', 'Holiday Choirs', '2026-12-11', 'Crown Center', 39.0824],
+    ['vkc-2-2026-12-11', 'Carols & Cocoa', '2026-12-11', 'Crown Center', 39.0824], // borrowed from card 1
+    ['vkc-3-2027-05-14', 'Foo Fighters', '2027-05-14', 'Kauffman Stadium', 39.0517], // team name -> stadium
+  ]); // card 4 has no coordinates anywhere, so it's dropped
+  assert.equal(out[0].url, 'https://www.visitkc.com/events/x-1/');
 });

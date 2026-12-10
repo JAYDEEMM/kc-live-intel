@@ -1,7 +1,7 @@
 // Pulls Kansas City-area music and sports events into events.json: Ticketmaster and SeatGeek when keys are set,
-// plus keyless pro and college schedules from MLB and ESPN.
+// keyless pro and college schedules from MLB and ESPN, and keyless concerts from Visit KC and venue websites.
 // Usage: [TICKETMASTER_KEY=...] [SEATGEEK_CLIENT_ID=...] node fetch.mjs
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
 const KC = { lat: 39.0997, lon: -94.5786 };
@@ -12,7 +12,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function getJSON(url) {
   for (let attempt = 0; ; attempt++) {
-    const res = await fetch(url);
+    const res = await fetch(url, { headers: { 'User-Agent': 'KCLiveMap/1.0 (+https://github.com/JAYDEEMM/portfolio)' } });
     if (res.status === 429 && attempt < 3) { await sleep(2000 * (attempt + 1)); continue; }
     if (!res.ok) throw new Error(`HTTP ${res.status} from ${url.split('?')[0]}`); // never log the key
     return res.json();
@@ -95,6 +95,98 @@ async function sportsSchedules() {
   return out.filter(Boolean);
 }
 
+// Keyless concerts. Titles from WordPress come HTML-escaped.
+const unescape = (s) => s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(n)).replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+  .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+// Venue websites running The Events Calendar for WordPress, which has a public JSON API.
+// shortcut: every show is typed 'music'; the Folly also hosts the odd comedy or dance night. Use the feed's categories if that matters.
+const VENUE_FEEDS = [
+  { id: 'granada', site: 'https://www.thegranada.com', venue: 'The Granada', lat: 38.9617, lon: -95.2361 },
+  { id: 'bottleneck', site: 'https://www.thebottlenecklive.com', venue: 'The Bottleneck', lat: 38.9692, lon: -95.2338 },
+  { id: 'folly', site: 'https://www.follytheater.org', venue: 'Folly Theater', lat: 39.0997, lon: -94.5867 },
+];
+
+const canceled = (title) => /\bcancel+ed\b/i.test(title);
+const NOT_MUSIC = /dance|kids|theat|comedy|film/; // Events Calendar category slugs to skip
+
+export function fromTribe(e, feed) {
+  const [date, clock] = (e.start_date ?? '').split(' ');
+  if (!/^\d{4}-\d\d-\d\d$/.test(date) || canceled(e.title ?? '')) return null;
+  if ((e.categories ?? []).some((c) => NOT_MUSIC.test(c.slug))) return null;
+  const time = e.all_day || !clock || clock.startsWith('00:00') ? null : clock.slice(0, 5); // midnight = no time given
+  return { id: `${feed.id}-${e.id}-${date}`, title: unescape(e.title), type: 'music', date, time,
+    venue: feed.venue, lat: feed.lat, lon: feed.lon, url: e.url?.startsWith('https://') ? e.url : null };
+}
+
+async function venueFeed(feed, today) {
+  const out = [];
+  let url = `${feed.site}/wp-json/tribe/events/v1/events?per_page=50&start_date=${today}&end_date=2027-12-31%2023:59:59`;
+  while (url) {
+    const j = await getJSON(url);
+    out.push(...(j.events ?? []).map((e) => fromTribe(e, feed)));
+    url = j.next_rest_url;
+  }
+  return out.filter(Boolean);
+}
+
+// Visit KC's concert listing. Each page is a run of date headers, each followed by event cards (HTML),
+// plus map markers with coordinates for most cards. Cards without a marker borrow coordinates from
+// another card at the same venue, otherwise they're dropped.
+// Visit KC sometimes lists the host team instead of the stadium; pin those on the stadium the sports data uses.
+const VKC_VENUES = { 'Kansas City Royals': KAUFFMAN };
+
+export function fromVisitKc(pages) {
+  const at = new Map(); // venue name -> coordinates
+  const cards = [];
+  for (const page of pages) {
+    const pins = new Map((page.markers ?? []).map((m) => [m.postId, coords(m.lat, m.lng)]));
+    let date = null;
+    for (const p of page.posts ?? []) {
+      if (p.type === 'header') {
+        const m = p.date?.match(/(\w+) (\d+), (\d{4})/);
+        date = m && MONTHS.includes(m[1]) ? `${m[3]}-${String(MONTHS.indexOf(m[1]) + 1).padStart(2, '0')}-${m[2].padStart(2, '0')}` : null;
+        continue;
+      }
+      const id = Number(p.content?.match(/\bpost-(\d+)/)?.[1]);
+      const text = p.content?.split(/<[^>]+>/).map((t) => unescape(t).trim()).filter(Boolean) ?? [];
+      // Card text runs: short date, category, title, venue.
+      const [, , title, listed] = text;
+      const url = p.content?.match(/href="(https:\/\/www\.visitkc\.com\/events\/[^"]+)"/)?.[1] ?? null;
+      if (!date || !id || !title || !listed || canceled(title)) continue;
+      const alias = VKC_VENUES[listed];
+      const venue = alias?.venue ?? listed;
+      const pin = alias ? { lat: alias.lat, lon: alias.lon } : pins.get(id);
+      if (pin) at.set(venue, pin);
+      cards.push({ id: `vkc-${id}-${date}`, title, type: 'music', date, time: null, venue, pin, url });
+    }
+  }
+  return cards.map(({ pin, ...e }) => ({ ...e, ...(pin ?? at.get(e.venue)) })).filter((e) => e.lat);
+}
+
+async function visitKc() {
+  const pages = [];
+  for (let pg = 1; ; pg++) {
+    const j = await getJSON(`https://www.visitkc.com/wp-json/vkc/v1/events?category=concerts&pg=${pg}`);
+    pages.push(j);
+    const total = Number(String(j.pagination?.page_of ?? '').split(' of ')[1]) || 1;
+    if (pg >= total || !(j.posts ?? []).length) break;
+    await sleep(5000); // Visit KC's robots.txt asks for 5 seconds between requests
+  }
+  return fromVisitKc(pages);
+}
+
+// Website sources can break without warning. When one fails, keep its events from the last good run
+// instead of failing the whole refresh (sports and the keyed APIs still fail hard, as before).
+async function soft(name, prefix, run, previous) {
+  try { return await run(); } catch (err) {
+    const kept = previous.filter((e) => e.id.startsWith(prefix));
+    console.warn(`${name} failed (${err.message}); keeping its ${kept.length} events from the last run`);
+    return kept;
+  }
+}
+
 // The same game or show often appears in more than one source. The first source listed wins.
 // shortcut: "same" = same day, same type, venues within ~300 m; two different shows at neighbouring venues on one night would merge. Upgrade to title matching if that shows up.
 export function merge(...sources) {
@@ -155,9 +247,14 @@ async function main() {
   const sg = SEATGEEK_CLIENT_ID ? await seatgeek(SEATGEEK_CLIENT_ID) : (console.warn('No SEATGEEK_CLIENT_ID, skipping SeatGeek'), []);
   const sports = await sportsSchedules();
   const today = central(new Date().toISOString()).date;
-  const events = merge(tm, sg, sports).filter((e) => e.date >= today && e.date <= '2027-12-31');
+  const previous = await readFile(OUT, 'utf8').then((s) => JSON.parse(s).events).catch(() => []);
+  const venues = [];
+  for (const feed of VENUE_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => venueFeed(feed, today), previous));
+  const vkc = await soft('Visit KC', 'vkc-', visitKc, previous);
+  // Venue feeds before Visit KC: they carry show times, Visit KC doesn't.
+  const events = merge(tm, sg, sports, venues, vkc).filter((e) => e.date >= today && e.date <= '2027-12-31');
   await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), events }, null, 1) + '\n');
-  console.log(`Ticketmaster ${tm.length}, SeatGeek ${sg.length}, MLB/ESPN ${sports.length}, saved ${events.length} after removing duplicates and past dates`);
+  console.log(`Ticketmaster ${tm.length}, SeatGeek ${sg.length}, MLB/ESPN ${sports.length}, venue sites ${venues.length}, Visit KC ${vkc.length}; saved ${events.length} after removing duplicates and past dates`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {

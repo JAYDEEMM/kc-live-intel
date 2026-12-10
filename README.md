@@ -22,18 +22,19 @@ Capacities are public figures kept in [`overlaps.mjs`](overlaps.mjs). Arcs mark 
 [`fetch.mjs`](fetch.mjs) combines:
 
 - **Pro and college sports, no key needed:** the Royals from MLB's public Stats API, plus the Chiefs, Sporting KC, KC Current, KU football and basketball, and UMKC basketball from ESPN's public schedule feeds. Home games only.
-- **Concerts and everything else:** the [Ticketmaster Discovery API](https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/) and the [SeatGeek API](https://developer.seatgeek.com/), when their keys are set.
+- **Concerts, no key needed:** the concert listings on [Visit KC](https://www.visitkc.com/events/) (the city's tourism site, strongest on symphony, jazz and theatre-hall shows), plus the public event feeds of [The Granada](https://www.thegranada.com), [The Bottleneck](https://www.thebottlenecklive.com) and the [Folly Theater](https://www.follytheater.org).
+- **Arena, amphitheater and everything else:** the [Ticketmaster Discovery API](https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/) and the [SeatGeek API](https://developer.seatgeek.com/), when their keys are set. Most big-venue shows only come from these.
 
-Games listed in more than one source are kept once, and the result goes to [`events.json`](events.json). A GitHub Action re-runs it every morning and redeploys the page, so new league schedules show up as they're released.
+Events listed in more than one source are kept once, and the result goes to [`events.json`](events.json). A GitHub Action re-runs it every morning and redeploys the page, so new schedules show up as they're released.
 
-ESPN's feeds are public but undocumented, so they can change without notice.
+ESPN's, Visit KC's and the venues' feeds are public but undocumented, so they can change without notice. If a website source fails, the refresh keeps that source's events from the last good run.
 
 ## Run it yourself
 
-Needs Node 22 or newer. Sports work with no keys; concerts need a Ticketmaster or SeatGeek key (both require an approved developer account).
+Needs Node 22 or newer. Sports and the keyless concert sources work as is; arena shows need a Ticketmaster or SeatGeek key (both require an approved developer account).
 
 ```bash
-node fetch.mjs                # add TICKETMASTER_KEY=... and/or SEATGEEK_CLIENT_ID=... in front for concerts
+node fetch.mjs                # add TICKETMASTER_KEY=... and/or SEATGEEK_CLIENT_ID=... in front for more concerts
 python3 -m http.server 8000   # then open http://localhost:8000 (2D) or /3d.html
 node --test                   # tests for parsing, de-duplication, overlaps and capacities
 ```

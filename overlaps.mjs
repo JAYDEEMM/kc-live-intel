@@ -24,5 +24,6 @@ const CAPACITY = [
   ['arrowhead', 76416], ['kauffman center', 1800], ['kauffman stadium', 37903], ["children's mercy park", 18467],
   ['cpkc stadium', 11500], ['booth', 47233], ['allen fieldhouse', 16300], ['swinney', 1500], ['t-mobile center', 18972],
   ['starlight', 7958], ['azura', 18000], ['cable dahmer', 5800], ['midland', 3000], ['uptown theater', 1700],
+  ['folly', 1078], ['granada', 900], ['bottleneck', 350], ['knuckleheads', 1000],
 ];
 export const capacity = (venue) => CAPACITY.find(([name]) => venue.toLowerCase().includes(name))?.[1] ?? 1500;
