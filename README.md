@@ -4,6 +4,7 @@ An interactive map of every concert and sporting event in the Kansas City area (
 
 - One glowing pin per venue: pink for concerts, teal for sports, split when a venue hosts both. Pin size grows with the number of events.
 - Click a pin to see the venue's events with dates, times and ticket links.
+- Ask questions in plain English ("concerts under $30 this weekend?") in the Ask bar, answered by Gemini from the event list through a small [Cloudflare Worker](chat-worker/) that keeps the API key private.
 - Filter by type and by month, or tap a team button (Chiefs, Royals, KU, UMKC and others, in team colors) to see just its home games. Buttons appear only for teams that have games in the data; team matching lives in [`teams.mjs`](teams.mjs).
 
 ## 3D view

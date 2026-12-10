@@ -97,6 +97,7 @@
 <script type="module">
 import { overlaps, capacity } from './overlaps.mjs';
 import { teamOf, teamsIn, teamButton } from './teams.mjs';
+import { mountChat } from './chat.mjs';
 
 // Team color for a column; navy-type colors are lightened so they show up on the dark map.
 const columnColor = (hex) => {
@@ -278,7 +279,7 @@ fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new E
   events = data.events.filter((e) => e.date >= today);
   last = events.at(-1)?.date ?? today;
   $('day').max = Math.max(0, Math.round((Date.parse(last) - Date.parse(today)) / 864e5));
-  teamButtons(); map.setPadding(pad()); // the team row makes the panel taller
+  teamButtons(); mountChat(document.querySelector('.top'), () => map.setPadding(pad())); map.setPadding(pad()); // the team row makes the panel taller
   render(); updateBusy();
   if (!events.length) note('No events loaded yet. They appear after the first data refresh.');
 }).catch(() => note('Could not load events. Try reloading the page.'));

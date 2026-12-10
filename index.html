@@ -86,6 +86,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
 <script type="module">
 import { teamOf, teamsIn, teamButton } from './teams.mjs';
+import { mountChat } from './chat.mjs';
 
 const map = L.map('map', { zoomControl: false }).setView([39.0997, -94.5786], 10);
 L.control.zoom({ position: 'bottomright' }).addTo(map);
@@ -171,6 +172,7 @@ fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new E
   if (data.updated) document.getElementById('updated').textContent = `Updated ${new Date(data.updated).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}`;
   if (!events.length) showEmpty('No events loaded yet. They appear after the first data refresh.');
   teamButtons();
+  mountChat(document.querySelector('.panel'));
   render();
   // Frame every venue once on load; top padding keeps pins out from under the filter panel.
   if (events.length) map.fitBounds(layer.getBounds(), { paddingTopLeft: [24, 300], paddingBottomRight: [24, 24], maxZoom: 12 });
