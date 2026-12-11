@@ -52,6 +52,10 @@
   .leaflet-container a.leaflet-popup-close-button { color: var(--muted); }
   .pop h2 { margin: 0 0 2px; font-size: 16px; }
   .pop .count { color: var(--muted); margin-bottom: 10px; }
+  .photo { margin: 0 0 10px; }
+  .photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: rgba(255,255,255,.06); }
+  .photo figcaption { margin-top: 3px; font-size: 11px; color: var(--muted); }
+  .photo figcaption a { color: inherit; }
   .pop ul { list-style: none; margin: 0; padding: 0; max-height: 260px; overflow-y: auto; }
   .pop li { display: grid; grid-template-columns: 74px 1fr; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); }
   .pop time { color: var(--muted); font-size: 12px; }
@@ -87,6 +91,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
 <script type="module">
 import { teamOf, teamsIn, teamButton } from './teams.mjs';
+import { venuePhoto } from './photos.mjs';
 import { mountChat } from './chat.mjs';
 
 const map = L.map('map', { zoomControl: false }).setView([39.0997, -94.5786], 10);
@@ -139,7 +144,7 @@ function render() {
       return `<li style="--c: var(--${e.type})"><time datetime="${esc(e.date)}">${fmtDay(e.date)}<br>${fmtTime(e.time)}</time><div>${name}${e.price ? `<span class="price">Tickets ${esc(e.price)}</span>` : ''}</div></li>`;
     }).join('');
     return L.marker([list[0].lat, list[0].lon], { icon: pin(mix.music, mix.sports), mix, title: list[0].venue, alt: list[0].venue })
-      .bindPopup(`<div class="pop"><h2>${esc(list[0].venue)}</h2><div class="count">${list.length} event${list.length > 1 ? 's' : ''} · <a class="sat" href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${list[0].lat},${list[0].lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a></div><ul>${rows}</ul></div>`);
+      .bindPopup(`<div class="pop"><h2>${esc(list[0].venue)}</h2><div class="count">${list.length} event${list.length > 1 ? 's' : ''} · <a class="sat" href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${list[0].lat},${list[0].lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a></div>${venuePhoto(list[0].venue)}<ul>${rows}</ul></div>`);
   }));
   document.getElementById('stats').textContent = `${team ? team.name + ': ' : ''}${shown.length.toLocaleString()} event${shown.length === 1 ? '' : 's'} at ${venues.size} venue${venues.size === 1 ? '' : 's'}`;
 }

@@ -51,6 +51,10 @@
     border: 1px solid rgba(255,255,255,.12); border-radius: 12px; padding: 12px 14px; font: 13px/1.4 system-ui, sans-serif; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
   #card[hidden] { display: none; }
   #card h2 { padding-right: 24px; }
+  .photo { margin: 0 0 10px; }
+  .photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: rgba(255,255,255,.06); }
+  .photo figcaption { margin-top: 3px; font-size: 11px; color: var(--muted); }
+  .photo figcaption a { color: inherit; }
   #card a { color: #eef0f7; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: 2px; }
   #card a:hover, #card a:focus-visible { text-decoration-color: currentColor; }
   #card .close { position: absolute; top: 6px; right: 8px; background: none; border: 0; color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; padding: 4px; }
@@ -107,6 +111,7 @@
 <script type="module">
 import { overlaps, capacity } from './overlaps.mjs';
 import { teamOf, teamsIn, teamButton } from './teams.mjs';
+import { venuePhoto } from './photos.mjs';
 import { mountChat } from './chat.mjs';
 
 // Team color for a column; navy-type colors are lightened so they show up on the dark map.
@@ -218,7 +223,7 @@ function cardHtml(object, layer, pinned) {
   const [lon, lat] = object.position;
   // Google's documented map link; it opens top-down, and Google offers no documented way to open the tilted 3D view.
   const look = pinned ? ` · <a href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${lat},${lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a>` : '';
-  return `<h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window${look}</p><ul>${list}</ul>${more}`;
+  return `<h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window${look}</p>${pinned ? venuePhoto(object.venue) : ''}<ul>${list}</ul>${more}`;
 }
 
 function tooltip({ object, layer }) {
