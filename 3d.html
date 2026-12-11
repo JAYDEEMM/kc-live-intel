@@ -47,6 +47,15 @@
   .tip li { margin: 3px 0; padding-left: 8px; border-left: 3px solid var(--c); list-style: none; }
   .tip ul { margin: 0; padding: 0; }
   .tip time { color: var(--muted); }
+  #card { position: fixed; z-index: 5; width: 320px; max-height: 60vh; overflow-y: auto; background: #141824; color: #eef0f7;
+    border: 1px solid rgba(255,255,255,.12); border-radius: 12px; padding: 12px 14px; font: 13px/1.4 system-ui, sans-serif; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
+  #card[hidden] { display: none; }
+  #card h2 { padding-right: 24px; }
+  #card a { color: #eef0f7; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: 2px; }
+  #card a:hover, #card a:focus-visible { text-decoration-color: currentColor; }
+  #card .close { position: absolute; top: 6px; right: 8px; background: none; border: 0; color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; padding: 4px; }
+  #card a:focus-visible, #card .close:focus-visible { outline: 2px solid #eef0f7; outline-offset: 2px; }
+  @media (max-width: 600px) { #card { left: 8px !important; right: 8px; top: auto !important; bottom: 175px; width: auto; max-height: 45vh; } }
   .note { position: fixed; z-index: 3; left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: calc(100% - 32px); padding: 14px 18px; }
   @media (max-width: 600px) {
     .top { padding: 12px 14px; } .legend { display: none; } h1 { font-size: 19px; }
@@ -75,6 +84,7 @@
   <p class="legend">Column height: approx. venue capacity. <b>Gold arcs</b>: events starting within 3 hours of each other, at least one at a 5,000+ seat venue.</p>
 </section>
 
+<div id="card" class="tip" role="region" aria-label="Venue details" hidden></div>
 <section class="glass bottom" aria-label="Timeline">
   <div class="when"><div id="range">…</div><span id="count"></span></div>
   <div class="row">
@@ -136,7 +146,7 @@ map.on('load', () => {
   if (map.getLayer('building')) map.setLayoutProperty('building', 'visibility', 'none');
 });
 
-const overlay = new deck.MapboxOverlay({ interleaved: true, layers: [], getTooltip: tooltip });
+const overlay = new deck.MapboxOverlay({ interleaved: true, layers: [], getTooltip: tooltip, onClick: (info) => pinCard(info) });
 map.addControl(overlay);
 
 let events = [], today, last;
@@ -152,6 +162,7 @@ function windowDates() {
 }
 
 function render() {
+  closeCard(); // its events may no longer be in the window
   const { start, end, span } = windowDates();
   const inWindow = events.filter((e) => types.has(e.type) && e.date >= start && e.date <= end);
   const pairs = teamPairs(inWindow);
@@ -193,18 +204,42 @@ function draw() {
 }
 map.on('zoom', draw);
 
-function tooltip({ object, layer }) {
-  if (!object) return null;
-  const style = { background: '#141824', color: '#eef0f7', border: '1px solid rgba(255,255,255,.12)', borderRadius: '12px', padding: '12px 14px', font: '13px/1.4 system-ui, sans-serif' };
+// Venue or overlap card. Hover shows a preview; a click pins it with every event linked to its own page.
+function cardHtml(object, layer, pinned) {
+  const name = (e) => pinned && e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title);
   if (layer.id === 'overlaps') {
     const [a, b] = object;
-    return { style, html: `<div class="tip"><h2>Same-day overlap</h2><p>${fmtDay(a.date, true)}</p><ul>${[a, b].map((e) =>
-      `<li style="--c: var(--${e.type})"><time>${fmtTime(e.time)}</time> ${esc(e.title)}<br><small>${esc(e.venue)}</small></li>`).join('')}</ul></div>` };
+    return `<h2>Same-day overlap</h2><p>${fmtDay(a.date, true)}</p><ul>${[a, b].map((e) =>
+      `<li style="--c: var(--${e.type})"><time>${fmtTime(e.time)}</time> ${name(e)}<br><small>${esc(e.venue)}</small></li>`).join('')}</ul>`;
   }
-  const list = object.events.slice(0, 6).map((e) => `<li style="--c: var(--${e.type})"><time>${fmtDay(e.date)} · ${fmtTime(e.time)}${e.price ? ` · ${esc(e.price)}` : ''}</time><br>${esc(e.title)}</li>`).join('');
-  const more = object.events.length > 6 ? `<p>+${object.events.length - 6} more</p>` : '';
-  return { style, html: `<div class="tip"><h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window</p><ul>${list}</ul>${more}</div>` };
+  const shown = pinned ? object.events : object.events.slice(0, 6);
+  const list = shown.map((e) => `<li style="--c: var(--${e.type})"><time>${fmtDay(e.date)} · ${fmtTime(e.time)}${e.price ? ` · ${esc(e.price)}` : ''}</time><br>${name(e)}</li>`).join('');
+  const more = shown.length < object.events.length ? `<p>+${object.events.length - shown.length} more · click for all</p>` : '';
+  return `<h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window</p><ul>${list}</ul>${more}`;
 }
+
+function tooltip({ object, layer }) {
+  if (!object || !card.hidden) return null; // no hover preview on top of a pinned card
+  const style = { background: '#141824', color: '#eef0f7', border: '1px solid rgba(255,255,255,.12)', borderRadius: '12px', padding: '12px 14px', font: '13px/1.4 system-ui, sans-serif' };
+  return { style, html: `<div class="tip">${cardHtml(object, layer, false)}</div>` };
+}
+
+const card = $('card');
+function closeCard() { card.hidden = true; }
+function pinCard({ object, layer, x, y }) {
+  if (!object) return closeCard(); // click on empty map
+  card.innerHTML = `<button class="close" aria-label="Close">×</button>${cardHtml(object, layer, true)}`;
+  card.querySelector('.close').addEventListener('click', closeCard);
+  card.hidden = false;
+  if (innerWidth >= 600) { // phones get a fixed sheet from CSS
+    const floor = document.querySelector('.bottom').getBoundingClientRect().top - 8; // stay clear of the timeline
+    card.style.maxHeight = `${Math.min(innerHeight * 0.6, floor - 8)}px`;
+    card.style.left = `${Math.min(x + 14, innerWidth - card.offsetWidth - 8)}px`;
+    card.style.top = `${Math.max(8, Math.min(y - 20, floor - card.offsetHeight))}px`;
+  }
+  card.querySelector('a, .close').focus({ preventScroll: true });
+}
+addEventListener('keydown', (e) => { if (e.key === 'Escape') closeCard(); });
 
 // Busy days: dates with at least one overlap, for the shown event types.
 function busyDays() {
