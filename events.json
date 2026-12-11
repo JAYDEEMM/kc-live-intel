@@ -1,55 +1,8 @@
 {
- "updated": "2026-12-10T22:05:13.914Z",
+ "updated": "2026-12-11T16:55:50.214Z",
  "events": [
   {
-   "id": "vkc-118553-2026-12-10",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-10",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
-  },
-  {
-   "id": "vkc-110393-2026-12-10",
-   "title": "Phantom of the Opera",
-   "type": "music",
-   "date": "2026-12-10",
-   "time": null,
-   "venue": "Music Hall",
-   "url": "https://www.visitkc.com/events/phantom-of-the-opera/",
-   "lat": 39.0979635,
-   "lon": -94.5863847,
-   "price": null
-  },
-  {
-   "id": "espn-401906970",
-   "title": "North Dakota State Bison at Kansas Jayhawks",
-   "type": "sports",
-   "date": "2026-12-10",
-   "time": "18:30",
-   "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401906970/n-dakota-st-kansas"
-  },
-  {
-   "id": "bottleneck-2250-2026-12-10",
-   "title": "Johnny & Public’s Biblical Adventure",
-   "type": "music",
-   "date": "2026-12-10",
-   "time": "21:00",
-   "price": "$8",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/johnny-publics-biblical-adventure/"
-  },
-  {
-   "id": "vkc-118581-2026-12-11",
+   "id": "vkc-118553-2026-12-11",
    "title": "Holiday Choirs",
    "type": "music",
    "date": "2026-12-11",
@@ -869,6 +822,18 @@
    "lat": 39.092579,
    "lon": -94.585626,
    "price": "$111"
+  },
+  {
+   "id": "vkc-122834-2027-01-15",
+   "title": "Artist Performing Live: MALEK AZRAEL & THE VIBEZ | Spirit and Song",
+   "type": "music",
+   "date": "2027-01-15",
+   "time": "18:00",
+   "venue": "Zhou B Art Center Kansas City",
+   "url": "https://www.visitkc.com/events/artist-performing-live-malek-azrael-the-vibez-spirit-and-song/",
+   "lat": 39.0909943,
+   "lon": -94.5607455,
+   "price": "$10"
   },
   {
    "id": "vkc-115459-2027-01-15",
