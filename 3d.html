@@ -215,7 +215,10 @@ function cardHtml(object, layer, pinned) {
   const shown = pinned ? object.events : object.events.slice(0, 6);
   const list = shown.map((e) => `<li style="--c: var(--${e.type})"><time>${fmtDay(e.date)} · ${fmtTime(e.time)}${e.price ? ` · ${esc(e.price)}` : ''}</time><br>${name(e)}</li>`).join('');
   const more = shown.length < object.events.length ? `<p>+${object.events.length - shown.length} more · click for all</p>` : '';
-  return `<h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window</p><ul>${list}</ul>${more}`;
+  const [lon, lat] = object.position;
+  // Google's documented map link; it opens top-down, and Google offers no documented way to open the tilted 3D view.
+  const look = pinned ? ` · <a href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${lat},${lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a>` : '';
+  return `<h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window${look}</p><ul>${list}</ul>${more}`;
 }
 
 function tooltip({ object, layer }) {
