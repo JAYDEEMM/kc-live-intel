@@ -11,6 +11,8 @@ export const PHOTOS = {
   'Folly Theater': ['Folly Theater burlesk.jpg', 'unknown photographer', 'public domain'],
   'Knuckleheads': ['KnuckleHeads Saloon-East Bottoms.jpg', 'Joe Smith', 'CC BY-SA 2.0'],
   'Swinney Center': ['UMKC Nima 03.jpg', 'Nightryder84', 'CC BY-SA 4.0'],
+  'Kansas City Symphony': ['Kansas City Symphony in Helzberg Hall.jpg', 'Brit By Birth', 'CC BY-SA 4.0'],
+  'Nelson-Atkins Museum of Art': ['Exterior of Nelson-Atkins Museum of Art.jpg', 'Yungryan07', 'CC BY-SA 4.0'],
 };
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
