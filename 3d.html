@@ -223,12 +223,14 @@ function cardHtml(object, layer, pinned) {
   const [lon, lat] = object.position;
   // Google's documented map link; it opens top-down, and Google offers no documented way to open the tilted 3D view.
   const look = pinned ? ` · <a href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${lat},${lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a>` : '';
-  return `<h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window${look}</p>${pinned ? venuePhoto(object.venue) : ''}<ul>${list}</ul>${more}`;
+  return `<h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window${look}</p>${venuePhoto(object.venue)}<ul>${list}</ul>${more}`;
 }
 
-function tooltip({ object, layer }) {
+function tooltip({ object, layer, x, y }) {
   if (!object || !card.hidden) return null; // no hover preview on top of a pinned card
-  const style = { background: '#141824', color: '#eef0f7', border: '1px solid rgba(255,255,255,.12)', borderRadius: '12px', padding: '12px 14px', font: '13px/1.4 system-ui, sans-serif' };
+  // deck.gl owns the tooltip's transform, so flip it away from the nearest edges with the separate translate property.
+  const style = { background: '#141824', color: '#eef0f7', border: '1px solid rgba(255,255,255,.12)', borderRadius: '12px', padding: '12px 14px', font: '13px/1.4 system-ui, sans-serif',
+    translate: `${x > innerWidth / 2 ? 'calc(-100% - 12px)' : '12px'} ${y > innerHeight / 2 ? 'calc(-100% - 12px)' : '12px'}` };
   return { style, html: `<div class="tip">${cardHtml(object, layer, false)}</div>` };
 }
 
