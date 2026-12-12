@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-11T21:52:28.735Z",
+ "updated": "2026-12-12T03:56:47.636Z",
  "events": [
-  {
-   "id": "vkc-118553-2026-12-11",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-11",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
-  },
-  {
-   "id": "vkc-121273-2026-12-11",
-   "title": "Holiday Live Music: Dickens Carolers",
-   "type": "music",
-   "date": "2026-12-11",
-   "time": "18:00",
-   "venue": "J. Rieger & Co. Distillery",
-   "url": "https://www.visitkc.com/events/holiday-live-music-dickens-carolers/",
-   "lat": 39.119557,
-   "lon": -94.548831,
-   "price": "Free"
-  },
-  {
-   "id": "vkc-121907-2026-12-11",
-   "title": "A Celtic Christmas featuring On the Lash",
-   "type": "music",
-   "date": "2026-12-11",
-   "time": "19:00",
-   "venue": "Drexel Hall / Kansas City Irish Center",
-   "url": "https://www.visitkc.com/events/a-celtic-christmas-featuring-on-the-lash/",
-   "lat": 39.0679499,
-   "lon": -94.586294,
-   "price": "$20"
-  },
   {
    "id": "bottleneck-2234-2026-12-11",
    "title": "Wonderscope",
@@ -60,30 +24,6 @@
    "lat": 39.0997,
    "lon": -94.5867,
    "url": "https://follytheater.org/event/christmas-with-zuzu/"
-  },
-  {
-   "id": "vkc-109233-2026-12-11",
-   "title": "Cody Fry Christmas with The Kansas City Symphony",
-   "type": "music",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "venue": "Kansas City Symphony",
-   "url": "https://www.visitkc.com/events/cody-fry-christmas-with-the-kansas-city-symphony/",
-   "lat": 39.092579,
-   "lon": -94.585626,
-   "price": "$81"
-  },
-  {
-   "id": "vkc-118583-2026-12-12",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-12",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
   },
   {
    "id": "vkc-99978-2026-12-12",
@@ -134,18 +74,6 @@
    "url": "https://thebottlenecklive.com/event/the-third-annual-dead-bettys-holiday-spectacular/"
   },
   {
-   "id": "vkc-118585-2026-12-13",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-13",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
-  },
-  {
    "id": "folly-9299-2026-12-13",
    "title": "Preservation Hall Jazz Band",
    "type": "music",
@@ -167,30 +95,6 @@
    "lat": 38.9544,
    "lon": -95.2525,
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401906971/northwestern-kansas"
-  },
-  {
-   "id": "vkc-118587-2026-12-14",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-14",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
-  },
-  {
-   "id": "vkc-118589-2026-12-15",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-15",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
   },
   {
    "id": "folly-8488-2026-12-15",
@@ -217,18 +121,6 @@
    "price": "$30"
   },
   {
-   "id": "vkc-118591-2026-12-16",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-16",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
-  },
-  {
    "id": "espn-401906972",
    "title": "Lindenwood Lions at Kansas Jayhawks",
    "type": "sports",
@@ -250,18 +142,6 @@
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/the-elephant-in-the-room-iii-big-bitches-a-christmas-tree/"
-  },
-  {
-   "id": "vkc-118593-2026-12-17",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-17",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
   },
   {
    "id": "vkc-109236-2026-12-17",
@@ -310,18 +190,6 @@
    "lat": 38.9925936,
    "lon": -94.5947244,
    "price": null
-  },
-  {
-   "id": "vkc-118595-2026-12-18",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
   },
   {
    "id": "vkc-121571-2026-12-18",
