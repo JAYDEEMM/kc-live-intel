@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-12T03:56:47.636Z",
+ "updated": "2026-12-13T02:33:57.543Z",
  "events": [
-  {
-   "id": "bottleneck-2234-2026-12-11",
-   "title": "Wonderscope",
-   "type": "music",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "price": "$10",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/wonderscope/"
-  },
-  {
-   "id": "folly-9015-2026-12-11",
-   "title": "Christmas with Zuzu",
-   "type": "music",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "price": "$15–$30",
-   "venue": "Folly Theater",
-   "lat": 39.0997,
-   "lon": -94.5867,
-   "url": "https://follytheater.org/event/christmas-with-zuzu/"
-  },
-  {
-   "id": "vkc-99978-2026-12-12",
-   "title": "Free Open Jam Hosted by Billy Ebeling",
-   "type": "music",
-   "date": "2026-12-12",
-   "time": "12:30",
-   "venue": "Knuckleheads",
-   "url": "https://www.visitkc.com/events/free-open-jam-hosted-by-billy-ebeling/",
-   "lat": 39.120526,
-   "lon": -94.54854,
-   "price": "Free"
-  },
-  {
-   "id": "vkc-117125-2026-12-12",
-   "title": "The Grammy-winning Kansas City Chorale presents: A Chorale Family Christmas",
-   "type": "music",
-   "date": "2026-12-12",
-   "time": "14:00",
-   "venue": "Unity Temple on the Plaza",
-   "url": "https://www.visitkc.com/events/the-grammy-winning-kansas-city-chorale-presents-a-chorale-family-christmas/",
-   "lat": 39.0421855,
-   "lon": -94.595077,
-   "price": "$5"
-  },
   {
    "id": "folly-3937-2026-12-12",
    "title": "Holiday Harmonies 2026",
