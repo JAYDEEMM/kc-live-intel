@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-13T02:33:57.543Z",
+ "updated": "2026-12-14T02:20:00.180Z",
  "events": [
-  {
-   "id": "folly-3937-2026-12-12",
-   "title": "Holiday Harmonies 2026",
-   "type": "music",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "price": "$14–$29",
-   "venue": "Folly Theater",
-   "lat": 39.0997,
-   "lon": -94.5867,
-   "url": "https://follytheater.org/event/holiday-harmonies-2026/"
-  },
-  {
-   "id": "bottleneck-2213-2026-12-12",
-   "title": "The Third Annual Dead Bettys Holiday Spectacular",
-   "type": "music",
-   "date": "2026-12-12",
-   "time": "19:30",
-   "price": "$15",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/the-third-annual-dead-bettys-holiday-spectacular/"
-  },
   {
    "id": "folly-9299-2026-12-13",
    "title": "Preservation Hall Jazz Band",
@@ -228,15 +204,15 @@
    "price": null
   },
   {
-   "id": "vkc-100038-2026-12-19",
+   "id": "vkc-99978-2026-12-19",
    "title": "Free Open Jam Hosted by Billy Ebeling",
    "type": "music",
    "date": "2026-12-19",
    "time": "12:30",
    "venue": "Knuckleheads",
    "url": "https://www.visitkc.com/events/free-open-jam-hosted-by-billy-ebeling/",
-   "lat": 39.12054,
-   "lon": -94.5486505,
+   "lat": 39.120526,
+   "lon": -94.54854,
    "price": "Free"
   },
   {
