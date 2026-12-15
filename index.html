@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KC Live Intel</title>
+<link rel="icon" type="image/png" href="logo.png">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css">
 <style>
@@ -16,9 +17,10 @@
   .leaflet-tile-pane { filter: invert(1) hue-rotate(200deg) brightness(.85) contrast(.9) saturate(.6); }
   .panel { position: fixed; z-index: 1000; top: 16px; left: 16px; width: min(360px, calc(100% - 32px)); padding: 16px 18px;
            background: var(--panel); border: 1px solid var(--line); border-radius: 16px; backdrop-filter: blur(12px); }
-  h1 { margin: 0; font-size: 22px; letter-spacing: -.02em; }
+  h1 { margin: 0; font-size: 22px; letter-spacing: -.02em; display: flex; align-items: center; gap: 8px; }
+  .brand { width: 32px; height: 32px; flex: none; } /* Moneyball Analytics emblem; .logo is taken by the team buttons */
   h1 span { background: linear-gradient(90deg, var(--music), var(--sports)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
   .switch { font-size: 13px; font-weight: 500; color: var(--muted); }
   .switch:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
   @media (pointer: coarse) { .switch { display: inline-flex; align-items: center; min-height: 44px; } }
@@ -108,7 +110,7 @@
 <div id="map" role="region" aria-label="Map of events in the Kansas City area"></div>
 
 <section class="panel">
-  <div class="head"><h1><span>KC Live</span> Intel</h1><a class="switch" href="3d.html">3D view</a></div>
+  <div class="head"><h1><img class="brand" src="logo.png" alt="Moneyball Analytics" width="32" height="32"><span>KC Live</span> Intel</h1><a class="switch" href="3d.html">3D view</a></div>
   <button class="toggle" id="toggle" aria-expanded="false" aria-controls="more">Filters</button>
   <p class="stats" id="stats" aria-live="polite">Loading events…</p>
   <button class="chip clear" id="clear" hidden>Clear filters</button>

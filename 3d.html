@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KC Live Intel 3D</title>
+<link rel="icon" type="image/png" href="logo.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.css">
 <style>
   :root { --bg: #0b0d14; --panel: rgba(16, 19, 30, .84); --text: #eef0f7; --muted: #9aa1b5; --line: rgba(255,255,255,.1);
@@ -14,9 +15,10 @@
   .glass { position: fixed; z-index: 2; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; backdrop-filter: blur(12px); }
   .top { top: 16px; left: 16px; width: min(380px, calc(100% - 32px)); padding: 16px 18px; }
   .bottom { left: 50%; bottom: 16px; transform: translateX(-50%); width: min(760px, calc(100% - 32px)); padding: 12px 16px; }
-  h1 { margin: 0; font-size: 22px; letter-spacing: -.02em; }
+  h1 { margin: 0; font-size: 22px; letter-spacing: -.02em; display: flex; align-items: center; gap: 8px; }
+  .brand { width: 32px; height: 32px; flex: none; } /* Moneyball Analytics emblem; .logo is taken by the team buttons */
   h1 span { background: linear-gradient(90deg, var(--music), var(--sports)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
   .switch { font-size: 13px; font-weight: 500; color: var(--muted); }
   @media (pointer: coarse) { .switch { display: inline-flex; align-items: center; min-height: 44px; } }
   .stats { margin: 4px 0 12px; color: var(--muted); }
@@ -112,7 +114,7 @@
 <div id="map" role="region" aria-label="3D map of event venues in the Kansas City area. The sidebar lists the events in the chosen dates; each venue name there opens its details."></div>
 
 <section class="glass top">
-  <div class="head"><h1><span>KC Live</span> Intel 3D</h1><a class="switch" href="./">2D map</a></div>
+  <div class="head"><h1><img class="brand" src="logo.png" alt="Moneyball Analytics" width="32" height="32"><span>KC Live</span> Intel 3D</h1><a class="switch" href="./">2D map</a></div>
   <button class="toggle" id="toggle" aria-expanded="false" aria-controls="more">Filters</button>
   <p class="stats" id="stats" aria-live="polite">Loading events…</p>
   <button class="chip clear" id="clear" hidden>Clear filters</button>
