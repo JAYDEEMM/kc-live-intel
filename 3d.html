@@ -16,7 +16,9 @@
   .bottom { left: 50%; bottom: 16px; transform: translateX(-50%); width: min(760px, calc(100% - 32px)); padding: 12px 16px; }
   h1 { margin: 0; font-size: 22px; letter-spacing: -.02em; }
   h1 span { background: linear-gradient(90deg, var(--music), var(--sports)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  h1 a { float: right; font-size: 13px; font-weight: 500; color: var(--muted); margin-top: 6px; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .switch { font-size: 13px; font-weight: 500; color: var(--muted); }
+  @media (pointer: coarse) { .switch { display: inline-flex; align-items: center; min-height: 44px; } }
   .stats { margin: 4px 0 12px; color: var(--muted); }
   .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
   .row + .row { margin-top: 8px; }
@@ -78,11 +80,14 @@
   /* Sidebar event list; on wide screens the panel is a full-height sidebar */
   .top { display: flex; flex-direction: column; }
   .top > * { flex-shrink: 0; } /* the sidebar scrolls; without this a long list squeezes the Ask answer to nothing */
-  .top h1 { order: -3; } .ask { order: -2; margin: 10px 0 4px; } .answer { order: -1; }
+  .top .head { order: -3; } .ask { order: -2; margin: 10px 0 4px; } .answer { order: -1; }
   .list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 12px; margin-top: 8px; background: rgba(255,255,255,.05); border-radius: 10px; }
   .list time { display: block; color: var(--music); font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
   .list b { display: block; font-size: 14px; }
   .list small { color: var(--muted); }
+  .list .v { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px; cursor: pointer; }
+  .list .tag { color: var(--overlap); }
+  .more-note { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
   .list a { flex: none; background: var(--music); color: #fff; text-decoration: none; font-weight: 700; font-size: 12px; padding: 7px 10px; border-radius: 8px; }
   @media (min-width: 601px) {
     .top { top: 0; left: 0; bottom: 0; width: 400px; border-radius: 0; border-width: 0 1px 0 0; overflow-y: auto; background: #14181e; backdrop-filter: none; }
@@ -98,10 +103,10 @@
 </style>
 </head>
 <body>
-<div id="map" role="region" aria-label="3D map of event venues in the Kansas City area. The panels list the same information as text."></div>
+<div id="map" role="region" aria-label="3D map of event venues in the Kansas City area. The sidebar lists the events in the chosen dates; each venue name there opens its details."></div>
 
 <section class="glass top">
-  <h1><span>KC Live</span> Intel 3D <a href="./">2D map</a></h1>
+  <div class="head"><h1><span>KC Live</span> Intel 3D</h1><a class="switch" href="./">2D map</a></div>
   <button class="toggle" id="toggle" aria-expanded="false" aria-controls="more">Filters</button>
   <p class="stats" id="stats" aria-live="polite">Loading events…</p>
   <button class="chip clear" id="clear" hidden>Clear filters</button>
@@ -230,8 +235,12 @@ function render() {
     return { position: [list[0].lon, list[0].lat], venue: list[0].venue, capacity: capacity(list[0].venue), color, events: list };
   });
   current = { venues, pairs, start, end };
-  $('list').innerHTML = shown.toSorted((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? ''))).slice(0, 40).map((e) =>
-    `<li><div><time>${fmtDay(e.date)} · ${fmtTime(e.time)}</time><b>${esc(e.title)}</b><small>${esc(e.venue)}${e.price ? ` · ${esc(e.price)}` : ''}</small></div>${e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener" aria-label="Details: ${esc(e.title)}">Details</a>` : ''}</li>`).join('');
+  // Text version of the map: every column is reachable from here by keyboard (venue name opens its card); clashes are tagged.
+  const clashing = new Set(pairs.flat());
+  const sorted = shown.toSorted((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? '')));
+  $('list').innerHTML = sorted.slice(0, 40).map((e) =>
+    `<li><div><time>${fmtDay(e.date)} · ${fmtTime(e.time)}${clashing.has(e) ? ' · <span class="tag">clash</span>' : ''}</time><b>${esc(e.title)}</b><small><button class="v" data-at="${e.lat},${e.lon}">${esc(e.venue)}</button>${e.price ? ` · ${esc(e.price)}` : ''}</small></div>${e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener" aria-label="Details: ${esc(e.title)}">Details</a>` : ''}</li>`).join('')
+    + (sorted.length > 40 ? `<li class="more-note">Showing the first 40 of ${sorted.length}. Pick fewer days to see the rest.</li>` : '');
   draw();
 
   $('range').textContent = !span ? `Everything: ${fmtDay(start, true)} – ${fmtDay(end, true)}` : span === 1 ? fmtDay(start, true) : `${fmtDay(start)} – ${fmtDay(end, true)}`;
@@ -242,6 +251,7 @@ function render() {
   $('clear').hidden = types.size === 2 && !team;
   document.querySelectorAll('.team').forEach((b) => { b.disabled = !types.has('sports'); }); // teams are sports-only
   $('day').disabled = !span;
+  $('day').setAttribute('aria-valuetext', $('range').textContent); // not the raw day offset
 }
 
 // Column size in metres shrinks as you zoom in, so columns look about the same on screen at metro and stadium zoom.
@@ -292,9 +302,15 @@ function tooltip({ object, layer, x, y }) {
 }
 
 const card = $('card');
-function closeCard() { card.hidden = true; }
+let cardOpener = null;
+function closeCard() {
+  if (card.hidden) return;
+  card.hidden = true;
+  cardOpener?.focus?.({ preventScroll: true }); cardOpener = null;
+}
 function pinCard({ object, layer, x, y }) {
   if (!object) return closeCard(); // click on empty map
+  if (card.hidden) cardOpener = document.activeElement;
   card.innerHTML = `<button class="close" aria-label="Close">×</button>${cardHtml(object, layer, true)}`;
   card.querySelector('.close').addEventListener('click', closeCard);
   card.hidden = false;
@@ -309,6 +325,12 @@ function pinCard({ object, layer, x, y }) {
   card.querySelector('a, .close').focus({ preventScroll: true });
 }
 addEventListener('keydown', (e) => { if (e.key === 'Escape') closeCard(); });
+$('list').addEventListener('click', (e) => { // venue name in the list opens the same card as clicking its column
+  const b = e.target.closest('.v'); if (!b) return;
+  const v = current.venues.find((x) => `${x.position[1]},${x.position[0]}` === b.dataset.at); if (!v) return;
+  const r = b.getBoundingClientRect();
+  pinCard({ object: v, layer: { id: 'venues' }, x: r.right, y: r.top });
+});
 
 // Busy days: dates with at least one overlap, for the shown event types.
 function busyDays() {

@@ -18,8 +18,10 @@
            background: var(--panel); border: 1px solid var(--line); border-radius: 16px; backdrop-filter: blur(12px); }
   h1 { margin: 0; font-size: 22px; letter-spacing: -.02em; }
   h1 span { background: linear-gradient(90deg, var(--music), var(--sports)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  h1 a { float: right; font-size: 13px; font-weight: 500; color: var(--muted); margin-top: 6px; }
-  h1 a:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .switch { font-size: 13px; font-weight: 500; color: var(--muted); }
+  .switch:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  @media (pointer: coarse) { .switch { display: inline-flex; align-items: center; min-height: 44px; } }
   .stats { margin: 4px 0 14px; color: var(--muted); }
   .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
   .chip { border: 1px solid var(--line); background: transparent; color: var(--muted); border-radius: 999px; padding: 6px 12px; font: inherit; cursor: pointer; }
@@ -100,7 +102,7 @@
 <div id="map" role="region" aria-label="Map of events in the Kansas City area"></div>
 
 <section class="panel">
-  <h1><span>KC Live</span> Intel <a href="3d.html">3D view</a></h1>
+  <div class="head"><h1><span>KC Live</span> Intel</h1><a class="switch" href="3d.html">3D view</a></div>
   <button class="toggle" id="toggle" aria-expanded="false" aria-controls="more">Filters</button>
   <p class="stats" id="stats" aria-live="polite">Loading events…</p>
   <button class="chip clear" id="clear" hidden>Clear filters</button>
@@ -154,6 +156,8 @@ const layer = L.markerClusterGroup({
   showCoverageOnHover: false, maxClusterRadius: 45, zoomToBoundsOnClick: false,
   iconCreateFunction: (c) => {
     const ms = c.getAllChildMarkers().map((m) => m.options.mix);
+    const n = ms.reduce((s, m) => s + m.music + m.sports, 0);
+    c.options.title = `${ms.length} venues, ${n} events. Select to zoom in`; // read by screen readers instead of a bare "button"
     return pin(ms.reduce((s, m) => s + m.music, 0), ms.reduce((s, m) => s + m.sports, 0), true);
   },
 }).addTo(map);
@@ -186,7 +190,8 @@ function render() {
       return `<li style="--c: var(--${e.type})"><time datetime="${esc(e.date)}">${fmtDay(e.date)}<br>${fmtTime(e.time)}</time><div>${name}${e.price ? `<span class="price">${esc(e.price)}</span>` : ''}</div></li>`;
     }).join('');
     const icon = pin(mix.music, mix.sports);
-    const marker = L.marker([list[0].lat, list[0].lon], { icon, mix, title: list[0].venue, alt: list[0].venue });
+    const label = `${list[0].venue}, ${list.length} event${list.length > 1 ? 's' : ''}`;
+    const marker = L.marker([list[0].lat, list[0].lon], { icon, mix, title: label, alt: label });
     const html = `<div class="pop"><h2>${esc(list[0].venue)}</h2><div class="count">${list.length} event${list.length > 1 ? 's' : ''} · <a class="sat" href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${list[0].lat},${list[0].lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a></div>${venuePhoto(list[0].venue)}<ul>${rows}</ul></div>`;
     return marker.on('click', () => phone() ? openSheet(html)
       : L.popup({ offset: [0, -icon.options.iconSize[1] / 2], autoPanPaddingTopLeft: pad().paddingTopLeft, autoPanPaddingBottomRight: [24, 24] })
@@ -267,6 +272,14 @@ function closeSheet() {
   opener?.focus?.({ preventScroll: true });
 }
 map.on('click', closeSheet);
+// Keyboard and screen-reader users land in the popup when it opens, and back on the pin when it closes.
+let popupOpener = null;
+map.on('popupopen', (e) => {
+  popupOpener = document.activeElement;
+  const h = e.popup.getElement()?.querySelector('h2');
+  if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
+});
+map.on('popupclose', () => { popupOpener?.focus?.({ preventScroll: true }); popupOpener = null; });
 addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); });
 
 const toggle = document.getElementById('toggle');
