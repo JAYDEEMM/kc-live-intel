@@ -162,7 +162,10 @@ async function venueFeed(feed, today) {
 // plus map markers with coordinates for most cards. Cards without a marker borrow coordinates from
 // another card at the same venue, otherwise they're dropped.
 // Visit KC sometimes lists the host team instead of the stadium; pin those on the stadium the sports data uses.
-const VKC_VENUES = { 'Kansas City Royals': KAUFFMAN };
+// Visit KC lists some organisations as venues; place them at the building they perform in.
+// shortcut: assumes every Symphony listing is at Kauffman Center (Helzberg Hall); add a title check if outdoor concerts show up.
+const KAUFFMAN_CENTER = { venue: 'Kauffman Center for the Performing Arts', lat: 39.093669, lon: -94.588689 };
+const VKC_VENUES = { 'Kansas City Royals': KAUFFMAN, 'Kansas City Symphony': KAUFFMAN_CENTER };
 
 export function fromVisitKc(pages) {
   const at = new Map(); // venue name -> coordinates

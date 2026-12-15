@@ -27,5 +27,5 @@ test('looks up approximate capacity, specific names before general ones', () => 
   assert.equal(capacity('GEHA Field at Arrowhead Stadium'), 76416);
   assert.equal(capacity('Kauffman Stadium'), 37903);
   assert.equal(capacity('Kauffman Center for the Performing Arts'), 1800);
-  assert.equal(capacity('Some Small Club'), 1500);
+  assert.equal(capacity('Some Small Club'), null); // unknown, never a made-up number
 });

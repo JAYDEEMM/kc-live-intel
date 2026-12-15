@@ -87,6 +87,10 @@
   }
   .empty { position: fixed; z-index: 1000; left: 50%; bottom: 32px; transform: translateX(-50%); max-width: calc(100% - 32px);
            padding: 12px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; color: var(--muted); }
+  .team[aria-pressed="true"]::after { content: "\00d7" / ""; margin-left: 2px; } /* the pressed team shows how to clear it */
+  .team:disabled { opacity: .45; cursor: default; }
+  .clear { font-size: 12px; padding: 4px 10px; margin: -6px 0 10px; }
+  .clear[hidden] { display: none; }
   /* Links that open a new tab say so: a visible arrow, announced as "opens in new tab" */
   a[target="_blank"]::after { content: " \2197" / " (opens in new tab)"; }
   .photo > a::after { content: none; }
@@ -99,6 +103,7 @@
   <h1><span>KC Live</span> Intel <a href="3d.html">3D view</a></h1>
   <button class="toggle" id="toggle" aria-expanded="false" aria-controls="more">Filters</button>
   <p class="stats" id="stats" aria-live="polite">Loading events…</p>
+  <button class="chip clear" id="clear" hidden>Clear filters</button>
   <div class="more" id="more">
   <div class="row" role="group" aria-label="Event types">
     <button class="chip" style="--c: var(--music)" data-type="music" aria-pressed="true">Concerts</button>
@@ -166,6 +171,7 @@ let events = [];
 let team = null; // selected team, or null for everything
 const types = new Set(['music', 'sports']);
 const monthSel = document.getElementById('month');
+const clearBtn = document.getElementById('clear');
 
 function render() {
   const month = monthSel.value;
@@ -186,7 +192,17 @@ function render() {
       : L.popup({ offset: [0, -icon.options.iconSize[1] / 2], autoPanPaddingTopLeft: pad().paddingTopLeft, autoPanPaddingBottomRight: [24, 24] })
           .setLatLng(marker.getLatLng()).setContent(html).openOn(map));
   }));
-  document.getElementById('stats').textContent = `${team ? team.name + ': ' : ''}${shown.length.toLocaleString()} event${shown.length === 1 ? '' : 's'} at ${venues.size} venue${venues.size === 1 ? '' : 's'}`;
+  document.getElementById('stats').textContent = events.length && !shown.length
+    ? `No events match these filters${types.size ? '' : ' (Concerts and Sports are both off)'}.`
+    : `${team ? team.name + ': ' : ''}${shown.length.toLocaleString()} event${shown.length === 1 ? '' : 's'} at ${venues.size} venue${venues.size === 1 ? '' : 's'}`;
+  clearBtn.hidden = types.size === 2 && !month && !team;
+  clearBtn.textContent = shown.length ? 'Clear filters' : 'Show everything';
+  document.querySelectorAll('.team').forEach((b) => { b.disabled = !types.has('sports'); }); // teams are sports-only
+}
+
+function setTeam(t) {
+  team = t;
+  document.querySelectorAll('.team').forEach((x) => x.setAttribute('aria-pressed', !!t && x.textContent === t.name));
 }
 
 // One button per team with events; a second click on the same team shows everything again.
@@ -195,8 +211,7 @@ function teamButtons() {
   row.replaceChildren(...teamsIn(events).map((t) => {
     const b = teamButton(t);
     b.addEventListener('click', () => {
-      team = team === t ? null : t;
-      row.querySelectorAll('.team').forEach((x) => x.setAttribute('aria-pressed', x === b && !!team));
+      setTeam(team === t ? null : t);
       render();
       if (layer.getLayers().length) map.flyToBounds(layer.getBounds(), { ...pad(), maxZoom: team ? 14 : 12 });
     });
@@ -204,13 +219,21 @@ function teamButtons() {
   }));
 }
 
-document.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
+document.querySelectorAll('.chip[data-type]').forEach((b) => b.addEventListener('click', () => {
   const on = b.getAttribute('aria-pressed') !== 'true';
   b.setAttribute('aria-pressed', on);
   on ? types.add(b.dataset.type) : types.delete(b.dataset.type);
+  if (!types.has('sports')) setTeam(null); // a team filter with Sports off would always show nothing
   render();
 }));
 monthSel.addEventListener('change', render);
+clearBtn.addEventListener('click', () => {
+  types.add('music').add('sports');
+  document.querySelectorAll('.chip[data-type]').forEach((b) => b.setAttribute('aria-pressed', 'true'));
+  monthSel.value = ''; setTeam(null);
+  render();
+  if (layer.getLayers().length) map.flyToBounds(layer.getBounds(), { ...pad(), maxZoom: 12 });
+});
 
 fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((data) => {
   events = data.events.filter((e) => e.date >= new Date().toLocaleDateString('en-CA')); // hide past events between refreshes

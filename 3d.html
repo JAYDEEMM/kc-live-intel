@@ -77,6 +77,7 @@
   .list { margin: 12px 0 0; padding: 0; list-style: none; }
   /* Sidebar event list; on wide screens the panel is a full-height sidebar */
   .top { display: flex; flex-direction: column; }
+  .top > * { flex-shrink: 0; } /* the sidebar scrolls; without this a long list squeezes the Ask answer to nothing */
   .top h1 { order: -3; } .ask { order: -2; margin: 10px 0 4px; } .answer { order: -1; }
   .list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 12px; margin-top: 8px; background: rgba(255,255,255,.05); border-radius: 10px; }
   .list time { display: block; color: var(--music); font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
@@ -87,6 +88,10 @@
     .top { top: 0; left: 0; bottom: 0; width: 400px; border-radius: 0; border-width: 0 1px 0 0; overflow-y: auto; background: #14181e; backdrop-filter: none; }
     .bottom { left: calc(50% + 200px); width: min(700px, calc(100% - 432px)); }
   }
+  .team[aria-pressed="true"]::after { content: "\00d7" / ""; margin-left: 2px; } /* the pressed team shows how to clear it */
+  .team:disabled { opacity: .45; cursor: default; }
+  .clear { font-size: 12px; padding: 4px 10px; margin: -6px 0 10px; }
+  .clear[hidden] { display: none; }
   /* Links that open a new tab say so: a visible arrow, announced as "opens in new tab" */
   a[target="_blank"]::after { content: " \2197" / " (opens in new tab)"; }
   .photo > a::after { content: none; }
@@ -99,6 +104,7 @@
   <h1><span>KC Live</span> Intel 3D <a href="./">2D map</a></h1>
   <button class="toggle" id="toggle" aria-expanded="false" aria-controls="more">Filters</button>
   <p class="stats" id="stats" aria-live="polite">Loading events…</p>
+  <button class="chip clear" id="clear" hidden>Clear filters</button>
   <div class="more" id="more">
   <div class="row" role="group" aria-label="Event types">
     <button class="chip" style="--c: var(--music)" data-type="music" aria-pressed="true">Concerts</button>
@@ -111,7 +117,7 @@
     <button data-cam="lawrence">Lawrence</button>
   </div>
   <div class="row" id="teams" role="group" aria-label="Teams"></div>
-  <p class="legend">Taller columns are bigger venues. <b>Gold arcs</b> link clashes: events starting within 3 hours of each other, at least one at a 5,000+ seat venue.</p>
+  <p class="legend">Taller columns are bigger venues (unknown sizes get a medium column). <b>Gold arcs</b> link clashes: events starting within 3 hours of each other, at least one at a 5,000+ seat venue.</p>
   <p class="legend" id="coverage"></p>
   <ol class="list" id="list" aria-label="Events in these dates"></ol>
   </div>
@@ -152,7 +158,8 @@ const columnColor = (hex) => {
 
 const COLORS = { music: [255, 79, 163], sports: [46, 230, 214], mixed: [167, 139, 250] };
 // Square root keeps a 1,500-seat arena visible next to 76,000-seat Arrowhead.
-const height = (seats) => Math.sqrt(seats) * 26;
+const height = (seats) => Math.sqrt(seats ?? 1500) * 26; // unknown size: a medium column
+const roughly = (n) => Math.round(n / (n >= 10000 ? 1000 : 100)) * (n >= 10000 ? 1000 : 100);
 const CAMERAS = {
   metro: { center: [-94.86, 38.99], zoom: innerWidth < 600 ? 7.9 : 8.9, pitch: 52, bearing: -12 },
   downtown: { center: [-94.583, 39.097], zoom: 14.6, pitch: 62, bearing: 28 },
@@ -229,7 +236,11 @@ function render() {
 
   $('range').textContent = !span ? `Everything: ${fmtDay(start, true)} – ${fmtDay(end, true)}` : span === 1 ? fmtDay(start, true) : `${fmtDay(start)} – ${fmtDay(end, true)}`;
   $('count').textContent = `${shown.length} events`;
-  $('stats').textContent = `${team ? team.name + ': ' : ''}${shown.length.toLocaleString()} event${shown.length === 1 ? '' : 's'} at ${venues.length} venue${venues.length === 1 ? '' : 's'} · ${pairs.length} clash${pairs.length === 1 ? '' : 'es'}`;
+  $('stats').textContent = events.length && !shown.length
+    ? `No events match these filters${types.size ? ' in these dates' : ' (Concerts and Sports are both off)'}.`
+    : `${team ? team.name + ': ' : ''}${shown.length.toLocaleString()} event${shown.length === 1 ? '' : 's'} at ${venues.length} venue${venues.length === 1 ? '' : 's'} · ${pairs.length} clash${pairs.length === 1 ? '' : 'es'}`;
+  $('clear').hidden = types.size === 2 && !team;
+  document.querySelectorAll('.team').forEach((b) => { b.disabled = !types.has('sports'); }); // teams are sports-only
   $('day').disabled = !span;
 }
 
@@ -269,7 +280,7 @@ function cardHtml(object, layer, pinned) {
   const [lon, lat] = object.position;
   // Google's documented map link; it opens top-down, and Google offers no documented way to open the tilted 3D view.
   const look = pinned ? ` · <a href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${lat},${lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a>` : '';
-  return `<h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in these dates${look}</p>${venuePhoto(object.venue)}<ul>${list}</ul>${more}`;
+  return `<h2>${esc(object.venue)}</h2><p>${object.capacity ? `About ${roughly(object.capacity).toLocaleString()} seats` : 'Capacity unknown'} · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in these dates${look}</p>${venuePhoto(object.venue)}<ul>${list}</ul>${more}`;
 }
 
 function tooltip({ object, layer, x, y }) {
@@ -311,20 +322,30 @@ function teamButtons() {
   row.replaceChildren(...teamsIn(events).map((t) => {
     const b = teamButton(t);
     b.addEventListener('click', () => {
-      team = team === t ? null : t;
-      row.querySelectorAll('.team').forEach((x) => x.setAttribute('aria-pressed', x === b && !!team));
-      setPlaying(false);
-      if (team) $('span').value = '0';
+      setTeam(team === t ? null : t);
       render(); updateBusy();
-      const spots = [...new Map(events.filter((e) => teamOf(e) === team).map((e) => [`${e.lat},${e.lon}`, [e.lon, e.lat]])).values()];
-      const duration = reduceMotion ? 0 : 2600;
-      if (!team || !spots.length) map.flyTo({ ...CAMERAS.metro, padding: pad(), duration });
-      else if (spots.length === 1) map.flyTo({ center: spots[0], zoom: 14.4, pitch: 60, bearing: -30, padding: pad(), duration });
-      else map.fitBounds(spots.reduce((bb, p) => bb.extend(p), new maplibregl.LngLatBounds(spots[0], spots[0])),
-        { padding: { ...pad(), left: 80, right: 80 }, maxZoom: 13.5, pitch: 55, duration });
+      flyToTeam();
     });
     return b;
   }));
+}
+// Picking a team shows its whole season; clearing it puts the date range back how it was.
+let spanBeforeTeam = null;
+function setTeam(t) {
+  if (t && !team) spanBeforeTeam = $('span').value;
+  if (!t && team && spanBeforeTeam) $('span').value = spanBeforeTeam;
+  team = t;
+  setPlaying(false);
+  if (team) $('span').value = '0';
+  document.querySelectorAll('.team').forEach((x) => x.setAttribute('aria-pressed', !!t && x.textContent === t.name));
+}
+function flyToTeam() {
+  const spots = [...new Map(events.filter((e) => teamOf(e) === team).map((e) => [`${e.lat},${e.lon}`, [e.lon, e.lat]])).values()];
+  const duration = reduceMotion ? 0 : 2600;
+  if (!team || !spots.length) map.flyTo({ ...CAMERAS.metro, padding: pad(), duration });
+  else if (spots.length === 1) map.flyTo({ center: spots[0], zoom: 14.4, pitch: 60, bearing: -30, padding: pad(), duration });
+  else map.fitBounds(spots.reduce((bb, p) => bb.extend(p), new maplibregl.LngLatBounds(spots[0], spots[0])),
+    { padding: { ...pad(), left: 80, right: 80 }, maxZoom: 13.5, pitch: 55, duration });
 }
 function updateBusy() {
   const n = busyDays().length;
@@ -346,12 +367,19 @@ function setPlaying(on) {
   }, 450);
 }
 
-document.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
+document.querySelectorAll('.chip[data-type]').forEach((b) => b.addEventListener('click', () => {
   const on = b.getAttribute('aria-pressed') !== 'true';
   b.setAttribute('aria-pressed', on);
   on ? types.add(b.dataset.type) : types.delete(b.dataset.type);
+  if (!types.has('sports') && team) { setTeam(null); flyToTeam(); } // a team filter with Sports off would always show nothing
   render(); updateBusy();
 }));
+$('clear').addEventListener('click', () => {
+  types.add('music').add('sports');
+  document.querySelectorAll('.chip[data-type]').forEach((b) => b.setAttribute('aria-pressed', 'true'));
+  if (team) { setTeam(null); flyToTeam(); }
+  render(); updateBusy();
+});
 document.querySelectorAll('[data-cam]').forEach((b) => b.addEventListener('click', () =>
   map.flyTo({ ...CAMERAS[b.dataset.cam], padding: pad(), duration: reduceMotion ? 0 : 2600, essential: false })));
 $('day').addEventListener('input', () => { setPlaying(false); render(); });
