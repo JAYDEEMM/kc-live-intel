@@ -66,6 +66,25 @@
   .pop a.sat { text-decoration: underline; text-decoration-color: var(--muted); }
   .leaflet-control-attribution { background: rgba(11,13,20,.7) !important; color: var(--muted); }
   .leaflet-control-attribution a { color: var(--muted); }
+  #sheet { position: fixed; z-index: 1001; left: 8px; right: 8px; bottom: 8px; max-height: 60vh; overflow-y: auto; padding: 14px 16px;
+           background: #141824; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 -8px 40px rgba(0,0,0,.5); }
+  #sheet[hidden] { display: none; }
+  #sheet h2 { padding-right: 40px; }
+  #sheet .pop ul { max-height: none; }
+  .close { position: absolute; top: 6px; right: 6px; width: 44px; height: 44px; background: none; border: 0; color: var(--muted); font-size: 22px; cursor: pointer; }
+  .close:focus-visible { outline: 2px solid var(--text); outline-offset: -4px; }
+  .toggle { display: none; }
+  @media (max-width: 600px) {
+    .panel { padding: 12px 14px; } h1 { font-size: 19px; } .stats { margin-bottom: 8px; }
+    .toggle { display: inline-flex; align-items: center; gap: 6px; float: right; margin: -2px 0 0 8px; font: inherit; font-size: 13px; color: var(--text);
+              background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+    .toggle:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+    .panel:not(.open) .more { display: none; }
+  }
+  @media (pointer: coarse) {
+    .chip, .team, select, .toggle, .ask input, .ask button { min-height: 44px; }
+    .leaflet-bar a { width: 44px !important; height: 44px !important; line-height: 44px !important; }
+  }
   .empty { position: fixed; z-index: 1000; left: 50%; bottom: 32px; transform: translateX(-50%); max-width: calc(100% - 32px);
            padding: 12px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; color: var(--muted); }
 </style>
@@ -75,7 +94,9 @@
 
 <section class="panel">
   <h1><span>KC Live</span> Intel <a href="3d.html">3D view</a></h1>
+  <button class="toggle" id="toggle" aria-expanded="false" aria-controls="more">Filters</button>
   <p class="stats" id="stats" aria-live="polite">Loading events…</p>
+  <div class="more" id="more">
   <div class="row" role="group" aria-label="Event types">
     <button class="chip" style="--c: var(--music)" data-type="music" aria-pressed="true">Concerts</button>
     <button class="chip" style="--c: var(--sports)" data-type="sports" aria-pressed="true">Sports</button>
@@ -84,7 +105,9 @@
   </div>
   <div class="row teams" id="teams" role="group" aria-label="Teams"></div>
   <p class="updated" id="updated"></p>
+  </div>
 </section>
+<div id="sheet" role="dialog" aria-label="Venue details" hidden></div>
 <p class="empty" id="empty" hidden></p>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -119,12 +142,21 @@ function pin(music, sports, cluster) {
 }
 
 const layer = L.markerClusterGroup({
-  showCoverageOnHover: false, maxClusterRadius: 45,
+  showCoverageOnHover: false, maxClusterRadius: 45, zoomToBoundsOnClick: false,
   iconCreateFunction: (c) => {
     const ms = c.getAllChildMarkers().map((m) => m.options.mix);
     return pin(ms.reduce((s, m) => s + m.music, 0), ms.reduce((s, m) => s + m.sports, 0), true);
   },
 }).addTo(map);
+
+const panel = document.querySelector('.panel');
+const phone = () => innerWidth <= 600;
+// Keep pins and popups clear of the filter panel: it sits on top on phones and on the left on wider screens.
+function pad() {
+  const r = panel.getBoundingClientRect();
+  return phone() ? { paddingTopLeft: [16, r.bottom + 16], paddingBottomRight: [16, 16] } : { paddingTopLeft: [r.right + 24, 24], paddingBottomRight: [24, 24] };
+}
+layer.on('clusterclick', (e) => e.layer.zoomToBounds(pad()));
 
 let events = [];
 let team = null; // selected team, or null for everything
@@ -135,7 +167,7 @@ function render() {
   const month = monthSel.value;
   const shown = events.filter((e) => types.has(e.type) && (!month || e.date.startsWith(month)) && (!team || teamOf(e) === team));
   const venues = Map.groupBy(shown, (e) => `${e.lat.toFixed(4)},${e.lon.toFixed(4)}`);
-  map.closePopup();
+  map.closePopup(); closeSheet();
   layer.clearLayers();
   layer.addLayers([...venues.values()].map((list) => {
     const mix = { music: list.filter((e) => e.type === 'music').length, sports: list.filter((e) => e.type === 'sports').length };
@@ -143,8 +175,12 @@ function render() {
       const name = e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : `<span class="t">${esc(e.title)}</span>`;
       return `<li style="--c: var(--${e.type})"><time datetime="${esc(e.date)}">${fmtDay(e.date)}<br>${fmtTime(e.time)}</time><div>${name}${e.price ? `<span class="price">Tickets ${esc(e.price)}</span>` : ''}</div></li>`;
     }).join('');
-    return L.marker([list[0].lat, list[0].lon], { icon: pin(mix.music, mix.sports), mix, title: list[0].venue, alt: list[0].venue })
-      .bindPopup(`<div class="pop"><h2>${esc(list[0].venue)}</h2><div class="count">${list.length} event${list.length > 1 ? 's' : ''} · <a class="sat" href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${list[0].lat},${list[0].lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a></div>${venuePhoto(list[0].venue)}<ul>${rows}</ul></div>`);
+    const icon = pin(mix.music, mix.sports);
+    const marker = L.marker([list[0].lat, list[0].lon], { icon, mix, title: list[0].venue, alt: list[0].venue });
+    const html = `<div class="pop"><h2>${esc(list[0].venue)}</h2><div class="count">${list.length} event${list.length > 1 ? 's' : ''} · <a class="sat" href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${list[0].lat},${list[0].lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a></div>${venuePhoto(list[0].venue)}<ul>${rows}</ul></div>`;
+    return marker.on('click', () => phone() ? openSheet(html)
+      : L.popup({ offset: [0, -icon.options.iconSize[1] / 2], autoPanPaddingTopLeft: pad().paddingTopLeft, autoPanPaddingBottomRight: [24, 24] })
+          .setLatLng(marker.getLatLng()).setContent(html).openOn(map));
   }));
   document.getElementById('stats').textContent = `${team ? team.name + ': ' : ''}${shown.length.toLocaleString()} event${shown.length === 1 ? '' : 's'} at ${venues.size} venue${venues.size === 1 ? '' : 's'}`;
 }
@@ -158,7 +194,7 @@ function teamButtons() {
       team = team === t ? null : t;
       row.querySelectorAll('.team').forEach((x) => x.setAttribute('aria-pressed', x === b && !!team));
       render();
-      if (layer.getLayers().length) map.flyToBounds(layer.getBounds(), { paddingTopLeft: [24, 300], paddingBottomRight: [24, 24], maxZoom: team ? 14 : 12 });
+      if (layer.getLayers().length) map.flyToBounds(layer.getBounds(), { ...pad(), maxZoom: team ? 14 : 12 });
     });
     return b;
   }));
@@ -180,9 +216,35 @@ fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new E
   teamButtons();
   mountChat(document.querySelector('.panel'));
   render();
-  // Frame every venue once on load; top padding keeps pins out from under the filter panel.
-  if (events.length) map.fitBounds(layer.getBounds(), { paddingTopLeft: [24, 300], paddingBottomRight: [24, 24], maxZoom: 12 });
+  // Frame every venue once on load, clear of the filter panel.
+  if (events.length) map.fitBounds(layer.getBounds(), { ...pad(), maxZoom: 12 });
 }).catch(() => showEmpty('Could not load events. Try reloading the page.'));
+
+// Phones show venue details in a bottom sheet instead of a popup the panel would cover.
+const sheet = document.getElementById('sheet');
+let opener = null;
+function openSheet(html) {
+  opener = document.activeElement;
+  sheet.innerHTML = `<button class="close" aria-label="Close">×</button>${html}`;
+  sheet.querySelector('.close').addEventListener('click', closeSheet);
+  sheet.hidden = false;
+  sheet.scrollTop = 0;
+  sheet.querySelector('.close').focus({ preventScroll: true });
+}
+function closeSheet() {
+  if (sheet.hidden) return;
+  sheet.hidden = true;
+  opener?.focus?.({ preventScroll: true });
+}
+map.on('click', closeSheet);
+addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); });
+
+const toggle = document.getElementById('toggle');
+toggle.addEventListener('click', () => {
+  const open = panel.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open);
+  toggle.textContent = open ? 'Done' : 'Filters';
+});
 
 function showEmpty(msg) { const el = document.getElementById('empty'); el.textContent = msg; el.hidden = false; }
 </script>

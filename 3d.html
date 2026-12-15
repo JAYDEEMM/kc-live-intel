@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.1/dist/maplibre-gl.css">
 <style>
   :root { --bg: #0b0d14; --panel: rgba(16, 19, 30, .84); --text: #eef0f7; --muted: #9aa1b5; --line: rgba(255,255,255,.1);
-          --music: #ff4fa3; --sports: #2ee6d6; --overlap: #ffc847; }
+          --music: #ff4fa3; --sports: #2ee6d6; --overlap: #ffc847; --card-bg: #141824; --card-text: #eef0f7; }
   * { box-sizing: border-box; }
   html, body { height: 100%; margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 system-ui, -apple-system, sans-serif; }
   #map { position: fixed; inset: 0; }
@@ -47,24 +47,45 @@
   .tip li { margin: 3px 0; padding-left: 8px; border-left: 3px solid var(--c); list-style: none; }
   .tip ul { margin: 0; padding: 0; }
   .tip time { color: var(--muted); }
-  #card { position: fixed; z-index: 5; width: 320px; max-height: 60vh; overflow-y: auto; background: #141824; color: #eef0f7;
-    border: 1px solid rgba(255,255,255,.12); border-radius: 12px; padding: 12px 14px; font: 13px/1.4 system-ui, sans-serif; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
+  #card { position: fixed; z-index: 5; width: 320px; max-height: 60vh; overflow-y: auto; background: var(--card-bg); color: var(--card-text);
+    border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font: 13px/1.4 system-ui, sans-serif; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
   #card[hidden] { display: none; }
   #card h2 { padding-right: 24px; }
   .photo { margin: 0 0 10px; }
   .photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; background: rgba(255,255,255,.06); }
   .photo figcaption { margin-top: 3px; font-size: 11px; color: var(--muted); }
   .photo figcaption a { color: inherit; }
-  #card a { color: #eef0f7; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: 2px; }
+  #card a { color: var(--card-text); text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: 2px; }
   #card a:hover, #card a:focus-visible { text-decoration-color: currentColor; }
   #card .close { position: absolute; top: 6px; right: 8px; background: none; border: 0; color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; padding: 4px; }
   #card a:focus-visible, #card .close:focus-visible { outline: 2px solid #eef0f7; outline-offset: 2px; }
-  @media (max-width: 600px) { #card { left: 8px !important; right: 8px; top: auto !important; bottom: 175px; width: auto; max-height: 45vh; } }
+  @media (max-width: 600px) { #card { left: 8px !important; right: 8px; top: auto !important; width: auto; max-height: 45vh; } }
+  #card .close { width: 44px; height: 44px; top: 2px; right: 2px; padding: 0; }
+  .toggle { display: none; }
   .note { position: fixed; z-index: 3; left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: calc(100% - 32px); padding: 14px 18px; }
   @media (max-width: 600px) {
-    .top { padding: 12px 14px; } .legend { display: none; } h1 { font-size: 19px; }
+    .top { padding: 12px 14px; } h1 { font-size: 19px; } .stats { margin-bottom: 8px; }
+    .toggle { display: inline-block; float: right; margin: -2px 0 0 8px; font-size: 13px; }
+    .top:not(.open) .more { display: none; }
     .bottom { bottom: 40px; } /* leave the map credits visible below */
     .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group { display: none; } /* pinch and two-finger drag replace the buttons */
+  }
+  @media (min-width: 601px) and (max-width: 900px) { /* narrow windows: timeline sits above the credits button; scroll and pinch replace the zoom buttons */
+    .bottom { bottom: 44px; } .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group { display: none; } }
+  @media (pointer: coarse) { button, select, .ask input { min-height: 44px; } }
+
+  .list { margin: 12px 0 0; padding: 0; list-style: none; }
+  /* Sidebar event list; on wide screens the panel is a full-height sidebar */
+  .top { display: flex; flex-direction: column; }
+  .top h1 { order: -3; } .ask { order: -2; margin: 10px 0 4px; } .answer { order: -1; }
+  .list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 12px; margin-top: 8px; background: rgba(255,255,255,.05); border-radius: 10px; }
+  .list time { display: block; color: var(--music); font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+  .list b { display: block; font-size: 14px; }
+  .list small { color: var(--muted); }
+  .list a { flex: none; background: var(--music); color: #fff; text-decoration: none; font-weight: 700; font-size: 12px; padding: 7px 10px; border-radius: 8px; }
+  @media (min-width: 601px) {
+    .top { top: 0; left: 0; bottom: 0; width: 400px; border-radius: 0; border-width: 0 1px 0 0; overflow-y: auto; background: #14181e; backdrop-filter: none; }
+    .bottom { left: calc(50% + 200px); width: min(700px, calc(100% - 432px)); }
   }
 </style>
 </head>
@@ -73,7 +94,9 @@
 
 <section class="glass top">
   <h1><span>KC Live</span> Intel 3D <a href="./">2D map</a></h1>
+  <button class="toggle" id="toggle" aria-expanded="false" aria-controls="more">Filters</button>
   <p class="stats" id="stats" aria-live="polite">Loading events…</p>
+  <div class="more" id="more">
   <div class="row" role="group" aria-label="Event types">
     <button class="chip" style="--c: var(--music)" data-type="music" aria-pressed="true">Concerts</button>
     <button class="chip" style="--c: var(--sports)" data-type="sports" aria-pressed="true">Sports</button>
@@ -86,6 +109,8 @@
   </div>
   <div class="row" id="teams" role="group" aria-label="Teams"></div>
   <p class="legend">Column height: approx. venue capacity. <b>Gold arcs</b>: events starting within 3 hours of each other, at least one at a 5,000+ seat venue.</p>
+  <ol class="list" id="list" aria-label="Events in this window"></ol>
+  </div>
 </section>
 
 <div id="card" class="tip" role="region" aria-label="Venue details" hidden></div>
@@ -140,7 +165,22 @@ const fmtTime = (t) => t ? new Date(`2000-01-01T${t}`).toLocaleTimeString('en-US
 const map = new maplibregl.Map({ container: 'map', style: 'https://tiles.openfreemap.org/styles/dark', ...CAMERAS.metro, maxPitch: 75,
   attributionControl: { compact: true, customAttribution: 'Events: MLB, ESPN, Visit KC, venue sites, Ticketmaster, SeatGeek' } });
 // Keep the view's centre clear of the top panel and bottom timeline.
-const pad = () => ({ top: document.querySelector('.top').offsetHeight + 16, bottom: document.querySelector('.bottom').offsetHeight + 16, left: 0, right: 0 });
+// Phones: collapse the filter panel behind a Filters button so the map stays visible.
+const toggle = $('toggle');
+toggle.addEventListener('click', () => {
+  const open = document.querySelector('.top').classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open);
+  toggle.textContent = open ? 'Done' : 'Filters';
+  map.isMoving() ? map.once('moveend', () => map.setPadding(pad())) : map.setPadding(pad()); // re-padding mid-flight would cancel a camera move
+});
+// The credits start expanded and run under the timeline; start them collapsed (the ⓘ button reopens them).
+map.once('idle', () => { // after the first full draw; MapLibre reopens them while sources load
+  const credits = document.querySelector('.maplibregl-ctrl-attrib');
+  if (credits) { credits.classList.remove('maplibregl-compact-show'); credits.removeAttribute('open'); }
+});
+const pad = () => innerWidth > 600 // sidebar layout: keep the view right of the sidebar
+  ? { top: 16, bottom: document.querySelector('.bottom').offsetHeight + 16, left: 400, right: 0 }
+  : { top: document.querySelector('.top').offsetHeight + 16, bottom: document.querySelector('.bottom').offsetHeight + 16, left: 0, right: 0 };
 map.setPadding(pad());
 map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
 map.on('load', () => {
@@ -179,6 +219,8 @@ function render() {
     return { position: [list[0].lon, list[0].lat], venue: list[0].venue, capacity: capacity(list[0].venue), color, events: list };
   });
   current = { venues, pairs, start, end };
+  $('list').innerHTML = shown.toSorted((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? ''))).slice(0, 40).map((e) =>
+    `<li><div><time>${fmtDay(e.date)} · ${fmtTime(e.time)}</time><b>${esc(e.title)}</b><small>${esc(e.venue)}${e.price ? ` · ${esc(e.price)}` : ''}</small></div>${e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener" aria-label="Details: ${esc(e.title)}">Details</a>` : ''}</li>`).join('');
   draw();
 
   $('range').textContent = !span ? `Everything: ${fmtDay(start, true)} – ${fmtDay(end, true)}` : span === 1 ? fmtDay(start, true) : `${fmtDay(start)} – ${fmtDay(end, true)}`;
@@ -229,7 +271,7 @@ function cardHtml(object, layer, pinned) {
 function tooltip({ object, layer, x, y }) {
   if (!object || !card.hidden) return null; // no hover preview on top of a pinned card
   // deck.gl owns the tooltip's transform, so flip it away from the nearest edges with the separate translate property.
-  const style = { background: '#141824', color: '#eef0f7', border: '1px solid rgba(255,255,255,.12)', borderRadius: '12px', padding: '12px 14px', font: '13px/1.4 system-ui, sans-serif',
+  const style = { background: 'var(--card-bg)', color: 'var(--card-text)', border: '1px solid var(--line)', borderRadius: '12px', padding: '12px 14px', font: '13px/1.4 system-ui, sans-serif', zIndex: 3,
     translate: `${x > innerWidth / 2 ? 'calc(-100% - 12px)' : '12px'} ${y > innerHeight / 2 ? 'calc(-100% - 12px)' : '12px'}` };
   return { style, html: `<div class="tip">${cardHtml(object, layer, false)}</div>` };
 }
@@ -241,7 +283,9 @@ function pinCard({ object, layer, x, y }) {
   card.innerHTML = `<button class="close" aria-label="Close">×</button>${cardHtml(object, layer, true)}`;
   card.querySelector('.close').addEventListener('click', closeCard);
   card.hidden = false;
-  if (innerWidth >= 600) { // phones get a fixed sheet from CSS
+  const tip = document.querySelector('.deck-tooltip'); if (tip) tip.style.display = 'none'; // drop the hover preview right away
+  if (innerWidth <= 600) card.style.bottom = `${innerHeight - document.querySelector('.bottom').getBoundingClientRect().top + 8}px`; // sheet sits above the timeline
+  if (innerWidth > 600) { // phones get a fixed sheet from CSS
     const floor = document.querySelector('.bottom').getBoundingClientRect().top - 8; // stay clear of the timeline
     card.style.maxHeight = `${Math.min(innerHeight * 0.6, floor - 8)}px`;
     card.style.left = `${Math.min(x + 14, innerWidth - card.offsetWidth - 8)}px`;
