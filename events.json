@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:53:44.834Z",
+ "updated": "2026-12-15T21:58:30.492Z",
  "events": [
   {
    "id": "vkc-118553-2026-12-15",
@@ -61,7 +61,7 @@
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401906972/lindenwood-kansas"
   },
   {
-   "id": "cda-367-2026-12-16",
+   "id": "cda-367-2026-12-16-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2026-12-16",
@@ -180,7 +180,7 @@
    "price": "$10–$20 (5$ off if you bring a friend)"
   },
   {
-   "id": "tmc-2144-2026-12-18",
+   "id": "tmc-2144-2026-12-18-1800",
    "title": "2026 Hall of Fame Classic",
    "type": "sports",
    "date": "2026-12-18",
@@ -239,7 +239,7 @@
    "price": "$45"
   },
   {
-   "id": "cda-367-2026-12-18",
+   "id": "cda-367-2026-12-18-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2026-12-18",
@@ -309,7 +309,7 @@
    "price": "Free"
   },
   {
-   "id": "cda-367-2026-12-19",
+   "id": "cda-367-2026-12-19-1805",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2026-12-19",
@@ -344,7 +344,7 @@
    "url": "https://follytheater.org/event/the-swingles-together-for-the-holidays/"
   },
   {
-   "id": "tmc-2148-2026-12-19",
+   "id": "tmc-2148-2026-12-19-1900",
    "title": "for King + Country",
    "type": "music",
    "date": "2026-12-19",
@@ -495,7 +495,7 @@
    "price": "Free"
   },
   {
-   "id": "cda-367-2026-12-26",
+   "id": "cda-367-2026-12-26-1805",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2026-12-26",
@@ -517,7 +517,7 @@
    "url": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs"
   },
   {
-   "id": "cda-367-2026-12-27",
+   "id": "cda-367-2026-12-27-1605",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2026-12-27",
@@ -528,7 +528,7 @@
    "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
-   "id": "tmc-2153-2026-12-29",
+   "id": "tmc-2153-2026-12-29-1500",
    "title": "Trans-Siberian Orchestra",
    "type": "music",
    "date": "2026-12-29",
@@ -562,7 +562,18 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909795/lsu-n-orleans-kansas"
   },
   {
-   "id": "cda-338-2026-12-30",
+   "id": "tmc-2153-2026-12-29-1930",
+   "title": "Trans-Siberian Orchestra",
+   "type": "music",
+   "date": "2026-12-29",
+   "time": "19:30",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/tso2026"
+  },
+  {
+   "id": "cda-338-2026-12-30-1900",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2026-12-30",
@@ -596,7 +607,7 @@
    "url": "https://thebottlenecklive.com/event/new-years-eve-with-neon-dance-party/"
   },
   {
-   "id": "cda-367-2026-12-31",
+   "id": "cda-367-2026-12-31-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2026-12-31",
@@ -619,7 +630,7 @@
    "url": "https://thegranada.com/event/split-lip-rayfield/"
   },
   {
-   "id": "cda-367-2027-01-01",
+   "id": "cda-367-2027-01-01-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-01",
@@ -652,7 +663,7 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921018/spurgeon-kansas-city"
   },
   {
-   "id": "cda-391-2027-01-02",
+   "id": "cda-391-2027-01-02-1800",
    "title": "MASL Women's National Challenge Cup",
    "type": "sports",
    "date": "2027-01-02",
@@ -674,7 +685,7 @@
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922881/arizona-kansas"
   },
   {
-   "id": "cda-367-2027-01-06",
+   "id": "cda-367-2027-01-06-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-06",
@@ -812,7 +823,7 @@
    "price": "$10"
   },
   {
-   "id": "cda-367-2027-01-15",
+   "id": "cda-367-2027-01-15-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-15",
@@ -858,7 +869,7 @@
    "url": "https://thebottlenecklive.com/event/jacki-becker-fuck-cancer-benefit-show-night-1/"
   },
   {
-   "id": "cda-367-2027-01-16",
+   "id": "cda-367-2027-01-16-1805",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-16",
@@ -905,7 +916,7 @@
    "price": "$35 and up"
   },
   {
-   "id": "cda-338-2027-01-17",
+   "id": "cda-338-2027-01-17-1600",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2027-01-17",
@@ -1022,7 +1033,7 @@
    "url": "https://follytheater.org/event/aha-cabaret-thanks-well-call-you/2027-01-23/1/"
   },
   {
-   "id": "cda-338-2027-01-23",
+   "id": "cda-338-2027-01-23-1800",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2027-01-23",
@@ -1033,7 +1044,7 @@
    "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
   },
   {
-   "id": "tmc-2172-2027-01-23",
+   "id": "tmc-2172-2027-01-23-1800",
    "title": "Winter Jam",
    "type": "music",
    "date": "2027-01-23",
@@ -1186,7 +1197,7 @@
    "price": "$61 and up"
   },
   {
-   "id": "cda-367-2027-01-29",
+   "id": "cda-367-2027-01-29-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-29",
@@ -1268,7 +1279,7 @@
    "price": "$61 and up"
   },
   {
-   "id": "cda-367-2027-01-30",
+   "id": "cda-367-2027-01-30-1805",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-30",
@@ -1337,7 +1348,7 @@
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922938/kansas-st-kansas"
   },
   {
-   "id": "cda-367-2027-01-31",
+   "id": "cda-367-2027-01-31-1605",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-31",
@@ -1348,7 +1359,7 @@
    "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
-   "id": "tmc-2164-2027-02-03",
+   "id": "tmc-2164-2027-02-03-1130",
    "title": "WIN for KC - Women’s Sports Awards",
    "type": "sports",
    "date": "2027-02-03",
@@ -1359,7 +1370,7 @@
    "url": "https://www.t-mobilecenter.com/events/detail/winkc2027"
   },
   {
-   "id": "cda-367-2027-02-03",
+   "id": "cda-367-2027-02-03-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-02-03",
@@ -1394,7 +1405,7 @@
    "price": "$20"
   },
   {
-   "id": "cda-338-2027-02-05",
+   "id": "cda-338-2027-02-05-1900",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2027-02-05",
@@ -1500,7 +1511,7 @@
    "price": "$35 and up"
   },
   {
-   "id": "cda-367-2027-02-07",
+   "id": "cda-367-2027-02-07-1605",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-02-07",
@@ -1568,7 +1579,7 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905733/north-dakota-kansas-city"
   },
   {
-   "id": "cda-391-2027-02-12",
+   "id": "cda-391-2027-02-12-1600",
    "title": "MASL Women's National Challenge Cup",
    "type": "sports",
    "date": "2027-02-12",
@@ -1591,7 +1602,7 @@
    "url": "https://thegranada.com/event/a-tribute-to-lilith-fair/"
   },
   {
-   "id": "cda-338-2027-02-12",
+   "id": "cda-338-2027-02-12-1900",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2027-02-12",
@@ -1649,7 +1660,7 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905736/n-dakota-st-kansas-city"
   },
   {
-   "id": "tmc-2174-2027-02-13",
+   "id": "tmc-2174-2027-02-13-1700",
    "title": "LOVB All-Star Match",
    "type": "sports",
    "date": "2027-02-13",
@@ -1660,7 +1671,7 @@
    "url": "https://www.t-mobilecenter.com/events/detail/lovb2027"
   },
   {
-   "id": "cda-367-2027-02-13",
+   "id": "cda-367-2027-02-13-1805",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-02-13",
@@ -1777,7 +1788,7 @@
    "url": "https://thebottlenecklive.com/event/maylene-the-sons-of-disaster-x-he-is-legend/"
   },
   {
-   "id": "cda-338-2027-02-19",
+   "id": "cda-338-2027-02-19-1900",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2027-02-19",
@@ -1800,7 +1811,7 @@
    "price": "$45 and up"
   },
   {
-   "id": "cda-367-2027-02-20",
+   "id": "cda-367-2027-02-20-1805",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-02-20",
@@ -1823,7 +1834,7 @@
    "price": "$45 and up"
   },
   {
-   "id": "cda-367-2027-02-21",
+   "id": "cda-367-2027-02-21-1605",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-02-21",
@@ -1846,7 +1857,7 @@
    "url": "https://thebottlenecklive.com/event/jonathan-richman-live-on-stage/"
   },
   {
-   "id": "tmc-2169-2027-02-26",
+   "id": "tmc-2169-2027-02-26-1930",
    "title": "Phoebe Bridgers",
    "type": "music",
    "date": "2027-02-26",
@@ -1880,7 +1891,7 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922753/kansas-st-kansas"
   },
   {
-   "id": "cda-338-2027-02-27",
+   "id": "cda-338-2027-02-27-1800",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2027-02-27",
@@ -1949,7 +1960,7 @@
    "url": "https://thebottlenecklive.com/event/noah-gundersen-rites-of-spring-tour/"
   },
   {
-   "id": "tmc-2168-2027-03-03",
+   "id": "tmc-2168-2027-03-03-1100",
    "title": "2027 Big 12 Women’s Basketball Tournament",
    "type": "sports",
    "date": "2027-03-03",
@@ -1960,7 +1971,18 @@
    "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
   },
   {
-   "id": "cda-367-2027-03-03",
+   "id": "tmc-2168-2027-03-03-1730",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-03",
+   "time": "17:30",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+  },
+  {
+   "id": "cda-367-2027-03-03-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-03-03",
@@ -1971,11 +1993,22 @@
    "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
-   "id": "tmc-2168-2027-03-04",
+   "id": "tmc-2168-2027-03-04-1100",
    "title": "2027 Big 12 Women’s Basketball Tournament",
    "type": "sports",
    "date": "2027-03-04",
    "time": "11:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+  },
+  {
+   "id": "tmc-2168-2027-03-04-1730",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-04",
+   "time": "17:30",
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
@@ -1994,7 +2027,7 @@
    "price": "$111"
   },
   {
-   "id": "tmc-2168-2027-03-05",
+   "id": "tmc-2168-2027-03-05-1100",
    "title": "2027 Big 12 Women’s Basketball Tournament",
    "type": "sports",
    "date": "2027-03-05",
@@ -2005,7 +2038,18 @@
    "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
   },
   {
-   "id": "cda-367-2027-03-05",
+   "id": "tmc-2168-2027-03-05-1730",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-05",
+   "time": "17:30",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+  },
+  {
+   "id": "cda-367-2027-03-05-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-03-05",
@@ -2088,7 +2132,7 @@
    "price": "Free"
   },
   {
-   "id": "tmc-2168-2027-03-06",
+   "id": "tmc-2168-2027-03-06-1500",
    "title": "2027 Big 12 Women’s Basketball Tournament",
    "type": "sports",
    "date": "2027-03-06",
@@ -2099,7 +2143,7 @@
    "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
   },
   {
-   "id": "cda-367-2027-03-06",
+   "id": "cda-367-2027-03-06-1805",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-03-06",
@@ -2158,7 +2202,7 @@
    "price": "$35 and up"
   },
   {
-   "id": "tmc-2168-2027-03-07",
+   "id": "tmc-2168-2027-03-07-1600",
    "title": "2027 Big 12 Women’s Basketball Tournament",
    "type": "sports",
    "date": "2027-03-07",
@@ -2169,7 +2213,7 @@
    "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
   },
   {
-   "id": "cda-338-2027-03-07",
+   "id": "cda-338-2027-03-07-1600",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2027-03-07",
@@ -2204,7 +2248,7 @@
    "url": "https://thebottlenecklive.com/event/combat/"
   },
   {
-   "id": "tmc-2173-2027-03-09",
+   "id": "tmc-2173-2027-03-09-1900",
    "title": "Big 12 Men’s Basketball Tournament",
    "type": "sports",
    "date": "2027-03-09",
@@ -2227,7 +2271,7 @@
    "url": "https://thebottlenecklive.com/event/the-strike/"
   },
   {
-   "id": "tmc-2173-2027-03-10",
+   "id": "tmc-2173-2027-03-10-1900",
    "title": "Big 12 Men’s Basketball Tournament",
    "type": "sports",
    "date": "2027-03-10",
@@ -2250,7 +2294,7 @@
    "price": null
   },
   {
-   "id": "tmc-2173-2027-03-11",
+   "id": "tmc-2173-2027-03-11-1900",
    "title": "Big 12 Men’s Basketball Tournament",
    "type": "sports",
    "date": "2027-03-11",
@@ -2261,7 +2305,7 @@
    "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
   },
   {
-   "id": "tmc-2173-2027-03-12",
+   "id": "tmc-2173-2027-03-12-1900",
    "title": "Big 12 Men’s Basketball Tournament",
    "type": "sports",
    "date": "2027-03-12",
@@ -2296,7 +2340,7 @@
    "url": "https://thegranada.com/event/zoso/"
   },
   {
-   "id": "cda-387-2027-03-12",
+   "id": "cda-387-2027-03-12-2000",
    "title": "Dexter and the Moonrocks",
    "type": "music",
    "date": "2027-03-12",
@@ -2319,7 +2363,7 @@
    "price": "$50 and up"
   },
   {
-   "id": "cda-338-2027-03-13",
+   "id": "cda-338-2027-03-13-1800",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2027-03-13",
@@ -2330,7 +2374,7 @@
    "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
   },
   {
-   "id": "tmc-2173-2027-03-13",
+   "id": "tmc-2173-2027-03-13-1900",
    "title": "Big 12 Men’s Basketball Tournament",
    "type": "sports",
    "date": "2027-03-13",
@@ -2377,7 +2421,7 @@
    "price": "$50 and up"
   },
   {
-   "id": "tmc-2171-2027-03-15",
+   "id": "tmc-2171-2027-03-15-1930",
    "title": "Jhené Aiko",
    "type": "music",
    "date": "2027-03-15",
@@ -2400,7 +2444,7 @@
    "url": "https://thebottlenecklive.com/event/johnnie-guilbert/"
   },
   {
-   "id": "cda-367-2027-03-19",
+   "id": "cda-367-2027-03-19-1905",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-03-19",
@@ -2411,7 +2455,7 @@
    "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
-   "id": "tmc-2156-2027-03-19",
+   "id": "tmc-2156-2027-03-19-1930",
    "title": "Hans Zimmer",
    "type": "music",
    "date": "2027-03-19",
@@ -2434,7 +2478,7 @@
    "price": "$65 and up"
   },
   {
-   "id": "cda-367-2027-03-20",
+   "id": "cda-367-2027-03-20-1805",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-03-20",
@@ -2493,7 +2537,7 @@
    "price": "$65 and up"
   },
   {
-   "id": "cda-338-2027-03-21",
+   "id": "cda-338-2027-03-21-1600",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2027-03-21",
@@ -2539,7 +2583,7 @@
    "url": "https://www.mlb.com/gameday/853558"
   },
   {
-   "id": "tmc-2138-2027-03-26",
+   "id": "tmc-2138-2027-03-26-1900",
    "title": "NCAA Division I Men’s Basketball Championship",
    "type": "sports",
    "date": "2027-03-26",
@@ -2608,7 +2652,7 @@
    "url": "https://www.mlb.com/gameday/853557"
   },
   {
-   "id": "tmc-2138-2027-03-28",
+   "id": "tmc-2138-2027-03-28-1900",
    "title": "NCAA Division I Men’s Basketball Championship",
    "type": "sports",
    "date": "2027-03-28",
@@ -2664,7 +2708,7 @@
    "url": "https://www.mlb.com/gameday/853548"
   },
   {
-   "id": "cda-338-2027-04-02",
+   "id": "cda-338-2027-04-02-1900",
    "title": "Kansas City Comets",
    "type": "sports",
    "date": "2027-04-02",
@@ -2687,7 +2731,7 @@
    "price": "$35 and up"
   },
   {
-   "id": "cda-367-2027-04-03",
+   "id": "cda-367-2027-04-03-1805",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-04-03",
@@ -2734,7 +2778,7 @@
    "price": "$35 and up"
   },
   {
-   "id": "cda-367-2027-04-04",
+   "id": "cda-367-2027-04-04-1605",
    "title": "Kansas City Mavericks",
    "type": "sports",
    "date": "2027-04-04",
@@ -2816,7 +2860,7 @@
    "url": "https://www.mlb.com/gameday/853546"
   },
   {
-   "id": "cda-353-2027-04-09",
+   "id": "cda-353-2027-04-09-1900",
    "title": "Adidas Wrestling Nationals",
    "type": "sports",
    "date": "2027-04-09",
@@ -2862,7 +2906,7 @@
    "url": "https://www.mlb.com/gameday/853547"
   },
   {
-   "id": "tmc-2163-2027-04-10",
+   "id": "tmc-2163-2027-04-10-1800",
    "title": "Staind",
    "type": "music",
    "date": "2027-04-10",
@@ -2873,7 +2917,7 @@
    "url": "https://www.t-mobilecenter.com/events/detail/staind2027"
   },
   {
-   "id": "cda-353-2027-04-10",
+   "id": "cda-353-2027-04-10-1900",
    "title": "Adidas Wrestling Nationals",
    "type": "sports",
    "date": "2027-04-10",
@@ -2919,7 +2963,7 @@
    "price": "$35 and up"
   },
   {
-   "id": "cda-353-2027-04-11",
+   "id": "cda-353-2027-04-11-1900",
    "title": "Adidas Wrestling Nationals",
    "type": "sports",
    "date": "2027-04-11",
@@ -3057,7 +3101,7 @@
    "url": "https://follytheater.org/event/singin-the-blues/"
   },
   {
-   "id": "tmc-2170-2027-04-17",
+   "id": "tmc-2170-2027-04-17-1930",
    "title": "Cody Johnson",
    "type": "music",
    "date": "2027-04-17",
@@ -3163,7 +3207,7 @@
    "url": "https://thebottlenecklive.com/event/midwest-doom-coalition-presents-stoner-doom-festival-iii-night-2/"
   },
   {
-   "id": "tmc-2152-2027-04-25",
+   "id": "tmc-2152-2027-04-25-1900",
    "title": "Josiah Queen",
    "type": "music",
    "date": "2027-04-25",
@@ -3185,7 +3229,7 @@
    "url": "https://www.mlb.com/gameday/853534"
   },
   {
-   "id": "tmc-2166-2027-04-26",
+   "id": "tmc-2166-2027-04-26-1900",
    "title": "Def Leppard and Goo Goo Dolls",
    "type": "music",
    "date": "2027-04-26",
@@ -3254,7 +3298,7 @@
    "price": null
   },
   {
-   "id": "cda-385-2027-05-02",
+   "id": "cda-385-2027-05-02-1900",
    "title": "We Them Ones Comedy Tour",
    "type": "music",
    "date": "2027-05-02",
@@ -3846,7 +3890,7 @@
    "url": "https://www.mlb.com/gameday/853506"
   },
   {
-   "id": "tmc-2162-2027-07-13",
+   "id": "tmc-2162-2027-07-13-1900",
    "title": "Greta Van Fleet",
    "type": "music",
    "date": "2027-07-13",
@@ -4222,7 +4266,7 @@
    "url": "https://www.mlb.com/gameday/853486"
   },
   {
-   "id": "tmc-2158-2027-11-15",
+   "id": "tmc-2158-2027-11-15-1930",
    "title": "Hilary Duff",
    "type": "music",
    "date": "2027-11-15",

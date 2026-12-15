@@ -129,8 +129,9 @@ test('ticket prices: venue feed cost field, description text, and Visit KC admis
 test('arena calendar: category picks the type, time from the start, other categories skipped', () => {
   const tmc = { id: 'tmc', venue: 'T-Mobile Center', lat: 39.1, lon: -94.58, music: ['3', '4', '5'], sports: ['2'] };
   assert.deepEqual(fromArena({ EventID: '2153', Title: 'Trans-Siberian Orchestra', StartDateTime: '2026-12-29T15:00:00.0000000', Category: '5', URL: 'https://www.t-mobilecenter.com/events/detail/tso2026' }, tmc),
-    { id: 'tmc-2153-2026-12-29', title: 'Trans-Siberian Orchestra', type: 'music', date: '2026-12-29', time: '15:00', venue: 'T-Mobile Center', lat: 39.1, lon: -94.58, url: 'https://www.t-mobilecenter.com/events/detail/tso2026' });
+    { id: 'tmc-2153-2026-12-29-1500', title: 'Trans-Siberian Orchestra', type: 'music', date: '2026-12-29', time: '15:00', venue: 'T-Mobile Center', lat: 39.1, lon: -94.58, url: 'https://www.t-mobilecenter.com/events/detail/tso2026' });
   assert.equal(fromArena({ EventID: '1', Title: 'Big 12 Men', StartDateTime: '2027-03-13T00:00:00', Category: '2', URL: 'https://x' }, tmc).type, 'sports');
   assert.equal(fromArena({ EventID: '1', Title: 'Big 12 Men', StartDateTime: '2027-03-13T00:00:00', Category: '2', URL: 'https://x' }, tmc).time, null);
+  assert.equal(fromArena({ EventID: '2153', Title: 'Trans-Siberian Orchestra', StartDateTime: '2026-12-29T19:30:00', Category: '5' }, tmc).id, 'tmc-2153-2026-12-29-1930'); // second performance stays separate
   assert.equal(fromArena({ EventID: '2', Title: 'Disney On Ice', StartDateTime: '2027-01-08T19:00:00', Category: '6' }, tmc), null);
 });

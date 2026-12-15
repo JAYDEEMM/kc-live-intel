@@ -161,22 +161,20 @@ export function fromArena(e, feed) {
   const type = cats.some((c) => feed.sports.includes(c)) ? 'sports' : cats.some((c) => feed.music.includes(c)) ? 'music' : null;
   const [date, clock] = String(e.StartDateTime ?? '').split('T');
   if (!type || !/^\d{4}-\d\d-\d\d$/.test(date) || canceled(e.Title ?? '')) return null;
-  return { id: `${feed.id}-${e.EventID}-${date}`, title: unescape(String(e.Title)).trim(), type, date,
-    time: clock && !clock.startsWith('00:00') ? clock.slice(0, 5) : null, // midnight = no time given
+  const time = clock && !clock.startsWith('00:00') ? clock.slice(0, 5) : null; // midnight = no time given
+  // A show with two performances a day (3:00 and 7:30) is listed once per performance; the time keeps their ids apart.
+  return { id: `${feed.id}-${e.EventID}-${date}${time ? `-${time.replace(':', '')}` : ''}`, title: unescape(String(e.Title)).trim(), type, date, time,
     venue: feed.venue, lat: feed.lat, lon: feed.lon, url: e.URL?.startsWith('https://') ? e.URL : null };
 }
 
 async function arenaFeed(feed, today) {
-  const all = [];
+  const out = [];
   for (const d = new Date(`${today.slice(0, 7)}-01T12:00:00Z`); d < END; d.setUTCMonth(d.getUTCMonth() + 1)) {
     const j = await getJSON(`${feed.site}/events/calendar/${d.getUTCFullYear()}/${d.getUTCMonth() + 1}`);
-    all.push(...(j.events ?? []).map((e) => fromArena(e, feed)).filter(Boolean));
+    out.push(...(j.events ?? []).map((e) => fromArena(e, feed)).filter(Boolean));
     await sleep(300);
   }
-  // A show with two performances a day (3:00 and 7:30) is listed twice; keep the first.
-  const first = new Map();
-  for (const e of all.sort((a, b) => (a.time ?? '99').localeCompare(b.time ?? '99'))) if (!first.has(e.id)) first.set(e.id, e);
-  return [...first.values()];
+  return out;
 }
 
 async function venueFeed(feed, today) {
