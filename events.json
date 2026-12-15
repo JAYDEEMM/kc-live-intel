@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T08:13:09.205Z",
+ "updated": "2026-12-15T16:59:16.728Z",
  "events": [
+  {
+   "id": "vkc-118553-2026-12-15",
+   "title": "Holiday Choirs",
+   "type": "music",
+   "date": "2026-12-15",
+   "time": null,
+   "venue": "Crown Center",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
+   "lat": 39.08243,
+   "lon": -94.582573,
+   "price": "Free"
+  },
   {
    "id": "folly-8488-2026-12-15",
    "title": "Bach’s Musical Offering",
@@ -26,6 +38,18 @@
    "price": "$30"
   },
   {
+   "id": "vkc-118591-2026-12-16",
+   "title": "Holiday Choirs",
+   "type": "music",
+   "date": "2026-12-16",
+   "time": null,
+   "venue": "Crown Center",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
+   "lat": 39.08243,
+   "lon": -94.582573,
+   "price": "Free"
+  },
+  {
    "id": "espn-401906972",
    "title": "Lindenwood Lions at Kansas Jayhawks",
    "type": "sports",
@@ -47,6 +71,18 @@
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/the-elephant-in-the-room-iii-big-bitches-a-christmas-tree/"
+  },
+  {
+   "id": "vkc-118593-2026-12-17",
+   "title": "Holiday Choirs",
+   "type": "music",
+   "date": "2026-12-17",
+   "time": null,
+   "venue": "Crown Center",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
+   "lat": 39.08243,
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "vkc-122749-2026-12-17",
@@ -107,6 +143,18 @@
    "lat": 38.9925936,
    "lon": -94.5947244,
    "price": null
+  },
+  {
+   "id": "vkc-118595-2026-12-18",
+   "title": "Holiday Choirs",
+   "type": "music",
+   "date": "2026-12-18",
+   "time": null,
+   "venue": "Crown Center",
+   "url": "https://www.visitkc.com/events/holiday-choirs/",
+   "lat": 39.08243,
+   "lon": -94.582573,
+   "price": "Free"
   },
   {
    "id": "vkc-121571-2026-12-18",
@@ -1671,6 +1719,18 @@
    "url": "https://follytheater.org/event/billy-childs/"
   },
   {
+   "id": "bottleneck-2271-2027-03-07",
+   "title": "Combat",
+   "type": "music",
+   "date": "2027-03-07",
+   "time": "19:00",
+   "price": "$18–$22",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/combat/"
+  },
+  {
    "id": "bottleneck-2210-2027-03-09",
    "title": "The Strike",
    "type": "music",
@@ -2743,6 +2803,18 @@
    "lat": 39.092579,
    "lon": -94.585626,
    "price": null
+  },
+  {
+   "id": "granada-1401-2027-05-30",
+   "title": "TX2",
+   "type": "music",
+   "date": "2027-05-30",
+   "time": "19:30",
+   "price": "$25–$30",
+   "venue": "The Granada",
+   "lat": 38.9617,
+   "lon": -95.2361,
+   "url": "https://thegranada.com/event/tx2/"
   },
   {
    "id": "vkc-120033-2027-06-03",
