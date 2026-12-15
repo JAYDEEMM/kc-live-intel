@@ -167,12 +167,23 @@ export function fromArena(e, feed) {
     venue: feed.venue, lat: feed.lat, lon: feed.lon, url: e.URL?.startsWith('https://') ? e.URL : null };
 }
 
+// The show page's structured data has a "price" field, usually empty. Only that field counts: the pages also print
+// group-sales tables and charity asides ("$1 per ticket goes to…") that aren't the ticket price.
+export const arenaPagePrice = (page) => cleanPrice(unescape(page.match(/"price"\s*:\s*"([^"]+)"/)?.[1] ?? ''));
+
 async function arenaFeed(feed, today) {
   const out = [];
   for (const d = new Date(`${today.slice(0, 7)}-01T12:00:00Z`); d < END; d.setUTCMonth(d.getUTCMonth() + 1)) {
     const j = await getJSON(`${feed.site}/events/calendar/${d.getUTCFullYear()}/${d.getUTCMonth() + 1}`);
     out.push(...(j.events ?? []).map((e) => fromArena(e, feed)).filter(Boolean));
     await sleep(300);
+  }
+  for (const url of new Set(out.map((e) => e.url).filter(Boolean))) {
+    await sleep(500);
+    try {
+      const price = arenaPagePrice(await (await get(url)).text());
+      for (const e of out) if (e.url === url) e.price = price;
+    } catch (err) { console.warn(`${feed.venue} show page failed (${err.message}), leaving its price blank`); }
   }
   return out;
 }

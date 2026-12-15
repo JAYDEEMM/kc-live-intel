@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, fromVisitKc, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
+import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
 
 const tmEvent = {
   id: 'A1', name: 'Chiefs vs Broncos', url: 'https://tm.example/A1',
@@ -134,4 +134,10 @@ test('arena calendar: category picks the type, time from the start, other catego
   assert.equal(fromArena({ EventID: '1', Title: 'Big 12 Men', StartDateTime: '2027-03-13T00:00:00', Category: '2', URL: 'https://x' }, tmc).time, null);
   assert.equal(fromArena({ EventID: '2153', Title: 'Trans-Siberian Orchestra', StartDateTime: '2026-12-29T19:30:00', Category: '5' }, tmc).id, 'tmc-2153-2026-12-29-1930'); // second performance stays separate
   assert.equal(fromArena({ EventID: '2', Title: 'Disney On Ice', StartDateTime: '2027-01-08T19:00:00', Category: '6' }, tmc), null);
+});
+
+test('arena page price: only the structured price field, empty means none', () => {
+  assert.equal(arenaPagePrice('"availability": "https://schema.org/InStock",\n\t\t\t"price": "$15 donation at the door",'), '$15 donation at the door');
+  assert.equal(arenaPagePrice('"price": "", "priceCurrency": "US" … Group Tickets Full Price $106.00 $96.00'), null);
+  assert.equal(arenaPagePrice('donating $1 per ticket to charity'), null);
 });

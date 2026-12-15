@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:02:43.984Z",
+ "updated": "2026-12-15T22:19:35.480Z",
  "events": [
   {
    "id": "vkc-118553-2026-12-15",
@@ -69,7 +69,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "bottleneck-2268-2026-12-16",
@@ -188,7 +189,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/hof2026"
+   "url": "https://www.t-mobilecenter.com/events/detail/hof2026",
+   "price": null
   },
   {
    "id": "vkc-120072-2026-12-18",
@@ -247,7 +249,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "bottleneck-2144-2026-12-18",
@@ -317,7 +320,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "granada-1348-2026-12-19",
@@ -352,7 +356,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/kingcountry26"
+   "url": "https://www.t-mobilecenter.com/events/detail/kingcountry26",
+   "price": null
   },
   {
    "id": "vkc-109241-2026-12-19",
@@ -503,7 +508,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "espn-401873153",
@@ -525,7 +531,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "tmc-2153-2026-12-29-1500",
@@ -536,7 +543,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/tso2026"
+   "url": "https://www.t-mobilecenter.com/events/detail/tso2026",
+   "price": null
   },
   {
    "id": "vkc-121940-2026-12-29",
@@ -570,7 +578,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/tso2026"
+   "url": "https://www.t-mobilecenter.com/events/detail/tso2026",
+   "price": null
   },
   {
    "id": "cda-338-2026-12-30-1900",
@@ -581,7 +590,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "espn-401921017",
@@ -615,7 +625,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "granada-1340-2026-12-31",
@@ -638,7 +649,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "espn-401922776",
@@ -671,7 +683,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/maslwomens"
+   "url": "https://www.cabledahmerarena.com/events/detail/maslwomens",
+   "price": null
   },
   {
    "id": "espn-401922881",
@@ -693,7 +706,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "espn-401905700",
@@ -831,7 +845,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "vkc-115459-2027-01-15",
@@ -877,7 +892,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "vkc-115462-2027-01-16",
@@ -924,7 +940,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "bottleneck-2229-2027-01-17",
@@ -1041,7 +1058,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "tmc-2172-2027-01-23-1800",
@@ -1052,7 +1070,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/wj2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/wj2027",
+   "price": "$15 donation at the door"
   },
   {
    "id": "espn-401905717",
@@ -1205,7 +1224,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "folly-1390-2027-01-29",
@@ -1287,7 +1307,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "espn-401905723",
@@ -1356,7 +1377,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "tmc-2164-2027-02-03-1130",
@@ -1367,7 +1389,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/winkc2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/winkc2027",
+   "price": null
   },
   {
    "id": "cda-367-2027-02-03-1905",
@@ -1378,7 +1401,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "granada-1320-2027-02-03",
@@ -1413,7 +1437,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "folly-2029-2027-02-05",
@@ -1519,7 +1544,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "vkc-109250-2027-02-07",
@@ -1587,7 +1613,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/maslwomens"
+   "url": "https://www.cabledahmerarena.com/events/detail/maslwomens",
+   "price": null
   },
   {
    "id": "granada-1398-2027-02-12",
@@ -1610,7 +1637,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "bottleneck-2256-2027-02-12",
@@ -1668,7 +1696,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/lovb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/lovb2027",
+   "price": null
   },
   {
    "id": "cda-367-2027-02-13-1805",
@@ -1679,7 +1708,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "folly-1383-2027-02-13",
@@ -1796,7 +1826,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "vkc-115492-2027-02-19",
@@ -1819,7 +1850,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "vkc-115495-2027-02-21",
@@ -1842,7 +1874,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "bottleneck-2189-2027-02-21",
@@ -1865,7 +1898,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/pbridgers2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/pbridgers2027",
+   "price": null
   },
   {
    "id": "vkc-99888-2027-02-27",
@@ -1899,7 +1933,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "folly-384-2027-02-27",
@@ -1968,7 +2003,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "price": null
   },
   {
    "id": "tmc-2168-2027-03-03-1730",
@@ -1979,7 +2015,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "price": null
   },
   {
    "id": "cda-367-2027-03-03-1905",
@@ -1990,7 +2027,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "tmc-2168-2027-03-04-1100",
@@ -2001,7 +2039,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "price": null
   },
   {
    "id": "tmc-2168-2027-03-04-1730",
@@ -2012,7 +2051,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "price": null
   },
   {
    "id": "vkc-115498-2027-03-04",
@@ -2035,7 +2075,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "price": null
   },
   {
    "id": "tmc-2168-2027-03-05-1730",
@@ -2046,7 +2087,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "price": null
   },
   {
    "id": "cda-367-2027-03-05-1905",
@@ -2057,7 +2099,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "bottleneck-2195-2027-03-05",
@@ -2140,7 +2183,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "price": null
   },
   {
    "id": "cda-367-2027-03-06-1805",
@@ -2151,7 +2195,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "granada-1307-2027-03-06",
@@ -2210,7 +2255,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
+   "price": null
   },
   {
    "id": "cda-338-2027-03-07-1600",
@@ -2221,7 +2267,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "folly-1384-2027-03-07",
@@ -2256,7 +2303,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "price": null
   },
   {
    "id": "bottleneck-2210-2027-03-09",
@@ -2279,7 +2327,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "price": null
   },
   {
    "id": "vkc-109256-2027-03-10",
@@ -2302,7 +2351,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "price": null
   },
   {
    "id": "tmc-2173-2027-03-12-1900",
@@ -2313,7 +2363,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "price": null
   },
   {
    "id": "vkc-117130-2027-03-12",
@@ -2348,7 +2399,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/dexterandthemoonrocks"
+   "url": "https://www.cabledahmerarena.com/events/detail/dexterandthemoonrocks",
+   "price": null
   },
   {
    "id": "vkc-115508-2027-03-12",
@@ -2371,7 +2423,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "tmc-2173-2027-03-13-1900",
@@ -2382,7 +2435,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
+   "price": null
   },
   {
    "id": "vkc-115511-2027-03-13",
@@ -2429,7 +2483,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/jhene27"
+   "url": "https://www.t-mobilecenter.com/events/detail/jhene27",
+   "price": null
   },
   {
    "id": "bottleneck-2207-2027-03-16",
@@ -2452,7 +2507,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "tmc-2156-2027-03-19-1930",
@@ -2463,7 +2519,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/zimmer2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/zimmer2027",
+   "price": null
   },
   {
    "id": "vkc-115515-2027-03-19",
@@ -2486,7 +2543,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "granada-1381-2027-03-20",
@@ -2545,7 +2603,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "bottleneck-2152-2027-03-22",
@@ -2591,7 +2650,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/ncaa-bball-2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/ncaa-bball-2027",
+   "price": null
   },
   {
    "id": "bottleneck-2261-2027-03-27",
@@ -2660,7 +2720,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/ncaa-bball-2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/ncaa-bball-2027",
+   "price": null
   },
   {
    "id": "granada-1392-2027-03-29",
@@ -2716,7 +2777,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
+   "price": null
   },
   {
    "id": "vkc-115522-2027-04-02",
@@ -2739,7 +2801,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "vkc-99915-2027-04-03",
@@ -2786,7 +2849,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
+   "price": null
   },
   {
    "id": "vkc-122784-2027-04-04",
@@ -2868,7 +2932,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/adidaswrestling"
+   "url": "https://www.cabledahmerarena.com/events/detail/adidaswrestling",
+   "price": null
   },
   {
    "id": "vkc-115529-2027-04-09",
@@ -2914,7 +2979,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/staind2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/staind2027",
+   "price": null
   },
   {
    "id": "cda-353-2027-04-10-1900",
@@ -2925,7 +2991,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/adidaswrestling"
+   "url": "https://www.cabledahmerarena.com/events/detail/adidaswrestling",
+   "price": null
   },
   {
    "id": "vkc-115532-2027-04-10",
@@ -2971,7 +3038,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/adidaswrestling"
+   "url": "https://www.cabledahmerarena.com/events/detail/adidaswrestling",
+   "price": null
   },
   {
    "id": "mlb-853552",
@@ -3109,7 +3177,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/codyjohnson27"
+   "url": "https://www.t-mobilecenter.com/events/detail/codyjohnson27",
+   "price": null
   },
   {
    "id": "vkc-99921-2027-04-17",
@@ -3215,7 +3284,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/josiahqueen27"
+   "url": "https://www.t-mobilecenter.com/events/detail/josiahqueen27",
+   "price": null
   },
   {
    "id": "mlb-853534",
@@ -3237,7 +3307,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/defleppard2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/defleppard2027",
+   "price": null
   },
   {
    "id": "mlb-853536",
@@ -3306,7 +3377,8 @@
    "venue": "Cable Dahmer Arena",
    "lat": 39.03986,
    "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/wethemones"
+   "url": "https://www.cabledahmerarena.com/events/detail/wethemones",
+   "price": null
   },
   {
    "id": "mlb-853538",
@@ -3898,7 +3970,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/gvf2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/gvf2027",
+   "price": null
   },
   {
    "id": "vkc-122619-2027-07-16",
@@ -4274,7 +4347,8 @@
    "venue": "T-Mobile Center",
    "lat": 39.097171,
    "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/hilaryduff2027"
+   "url": "https://www.t-mobilecenter.com/events/detail/hilaryduff2027",
+   "price": null
   }
  ]
 }
