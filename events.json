@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-14T02:20:00.180Z",
+ "updated": "2026-12-15T08:13:09.205Z",
  "events": [
-  {
-   "id": "folly-9299-2026-12-13",
-   "title": "Preservation Hall Jazz Band",
-   "type": "music",
-   "date": "2026-12-13",
-   "time": "13:00",
-   "price": "$33.50–$73.50",
-   "venue": "Folly Theater",
-   "lat": 39.0997,
-   "lon": -94.5867,
-   "url": "https://follytheater.org/event/preservation-hall-jazz-band/"
-  },
-  {
-   "id": "espn-401906971",
-   "title": "Northwestern Wildcats at Kansas Jayhawks",
-   "type": "sports",
-   "date": "2026-12-13",
-   "time": "14:00",
-   "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401906971/northwestern-kansas"
-  },
   {
    "id": "folly-8488-2026-12-15",
    "title": "Bach’s Musical Offering",
@@ -70,6 +47,18 @@
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/the-elephant-in-the-room-iii-big-bitches-a-christmas-tree/"
+  },
+  {
+   "id": "vkc-122749-2026-12-17",
+   "title": "Gin, Jingle & Jazz: A Holiday Variety Show",
+   "type": "music",
+   "date": "2026-12-17",
+   "time": "18:30",
+   "venue": "Lifted Spirits Distillery",
+   "url": "https://www.visitkc.com/events/gin-jingle-jazz-a-holiday-speakeasy/",
+   "lat": 39.092049,
+   "lon": -94.57675,
+   "price": "$35"
   },
   {
    "id": "vkc-109236-2026-12-17",
@@ -2857,6 +2846,18 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853530"
+  },
+  {
+   "id": "vkc-123279-2027-06-08",
+   "title": "Earth, Wind & Fire at Starlight",
+   "type": "music",
+   "date": "2027-06-08",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "url": "https://www.visitkc.com/events/earth-wind-fire-at-starlight/",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "price": null
   },
   {
    "id": "mlb-853531",
