@@ -1,5 +1,6 @@
 // Pulls Kansas City-area music and sports events into events.json: Ticketmaster and SeatGeek when keys are set,
-// keyless pro and college schedules from MLB and ESPN, and keyless concerts from Visit KC and venue websites.
+// keyless pro and college schedules from MLB and ESPN, and keyless concerts from Visit KC and venue websites
+// (including the T-Mobile Center and Cable Dahmer Arena calendars).
 // Usage: [TICKETMASTER_KEY=...] [SEATGEEK_CLIENT_ID=...] node fetch.mjs
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
@@ -145,6 +146,37 @@ export function fromTribe(e, feed) {
   const price = cleanPrice(e.cost) ?? priceFromText(text);
   return { id: `${feed.id}-${e.id}-${date}`, title: unescape(e.title), type: 'music', date, time, price,
     venue: feed.venue, lat: feed.lat, lon: feed.lon, url: e.url?.startsWith('https://') ? e.url : null };
+}
+
+// T-Mobile Center and Cable Dahmer Arena publish a month calendar as JSON at /events/calendar/YYYY/M (robots.txt allows it).
+// shortcut: categories are mapped by hand; T-Mobile Center files some concerts under "Other" (5) and Cable Dahmer's
+// "Live Entertainment" (1) includes comedy, which shows as a concert. Re-check the lists if a site changes its categories.
+const ARENA_FEEDS = [
+  { id: 'tmc', site: 'https://www.t-mobilecenter.com', venue: 'T-Mobile Center', lat: 39.097171, lon: -94.581025, music: ['3', '4', '5'], sports: ['2'] },
+  { id: 'cda', site: 'https://www.cabledahmerarena.com', venue: 'Cable Dahmer Arena', lat: 39.03986, lon: -94.3575, music: ['1'], sports: ['3', '4', '5'] },
+];
+
+export function fromArena(e, feed) {
+  const cats = String(e.Category ?? '').split(',').map((c) => c.trim());
+  const type = cats.some((c) => feed.sports.includes(c)) ? 'sports' : cats.some((c) => feed.music.includes(c)) ? 'music' : null;
+  const [date, clock] = String(e.StartDateTime ?? '').split('T');
+  if (!type || !/^\d{4}-\d\d-\d\d$/.test(date) || canceled(e.Title ?? '')) return null;
+  return { id: `${feed.id}-${e.EventID}-${date}`, title: unescape(String(e.Title)).trim(), type, date,
+    time: clock && !clock.startsWith('00:00') ? clock.slice(0, 5) : null, // midnight = no time given
+    venue: feed.venue, lat: feed.lat, lon: feed.lon, url: e.URL?.startsWith('https://') ? e.URL : null };
+}
+
+async function arenaFeed(feed, today) {
+  const all = [];
+  for (const d = new Date(`${today.slice(0, 7)}-01T12:00:00Z`); d < END; d.setUTCMonth(d.getUTCMonth() + 1)) {
+    const j = await getJSON(`${feed.site}/events/calendar/${d.getUTCFullYear()}/${d.getUTCMonth() + 1}`);
+    all.push(...(j.events ?? []).map((e) => fromArena(e, feed)).filter(Boolean));
+    await sleep(300);
+  }
+  // A show with two performances a day (3:00 and 7:30) is listed twice; keep the first.
+  const first = new Map();
+  for (const e of all.sort((a, b) => (a.time ?? '99').localeCompare(b.time ?? '99'))) if (!first.has(e.id)) first.set(e.id, e);
+  return [...first.values()];
 }
 
 async function venueFeed(feed, today) {
@@ -321,6 +353,7 @@ async function main() {
   const previous = await readFile(OUT, 'utf8').then((s) => JSON.parse(s).events).catch(() => []);
   const venues = [];
   for (const feed of VENUE_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => venueFeed(feed, today), previous));
+  for (const feed of ARENA_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => arenaFeed(feed, today), previous));
   const vkc = await soft('Visit KC', 'vkc-', () => visitKc(previous), previous);
   // Venue feeds before Visit KC: they carry show times, Visit KC doesn't.
   const events = merge(tm, sg, sports, venues, vkc).filter((e) => e.date >= today && e.date <= '2027-12-31');

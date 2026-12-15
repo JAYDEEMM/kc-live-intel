@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:00:21.503Z",
+ "updated": "2026-12-15T21:47:36.356Z",
  "events": [
   {
    "id": "vkc-118553-2026-12-15",
@@ -59,6 +59,17 @@
    "lat": 38.9544,
    "lon": -95.2525,
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401906972/lindenwood-kansas"
+  },
+  {
+   "id": "cda-367-2026-12-16",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2026-12-16",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "bottleneck-2268-2026-12-16",
@@ -169,6 +180,17 @@
    "price": "$10–$20 (5$ off if you bring a friend)"
   },
   {
+   "id": "tmc-2144-2026-12-18",
+   "title": "2026 Hall of Fame Classic",
+   "type": "sports",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/hof2026"
+  },
+  {
    "id": "vkc-120072-2026-12-18",
    "title": "Jazz Night at Bourgmont Winery",
    "type": "music",
@@ -215,6 +237,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$45"
+  },
+  {
+   "id": "cda-367-2026-12-18",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2026-12-18",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "bottleneck-2144-2026-12-18",
@@ -276,6 +309,17 @@
    "price": "Free"
   },
   {
+   "id": "cda-367-2026-12-19",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2026-12-19",
+   "time": "18:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
    "id": "granada-1348-2026-12-19",
    "title": "An Evening With Heavy Petty",
    "type": "music",
@@ -298,6 +342,17 @@
    "lat": 39.0997,
    "lon": -94.5867,
    "url": "https://follytheater.org/event/the-swingles-together-for-the-holidays/"
+  },
+  {
+   "id": "tmc-2148-2026-12-19",
+   "title": "for King + Country",
+   "type": "music",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/kingcountry26"
   },
   {
    "id": "vkc-109241-2026-12-19",
@@ -440,6 +495,17 @@
    "price": "Free"
   },
   {
+   "id": "cda-367-2026-12-26",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2026-12-26",
+   "time": "18:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
    "id": "espn-401873153",
    "title": "San Francisco 49ers at Kansas City Chiefs",
    "type": "sports",
@@ -449,6 +515,28 @@
    "lat": 39.0489,
    "lon": -94.4839,
    "url": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs"
+  },
+  {
+   "id": "cda-367-2026-12-27",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2026-12-27",
+   "time": "16:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
+   "id": "tmc-2153-2026-12-29",
+   "title": "Trans-Siberian Orchestra",
+   "type": "music",
+   "date": "2026-12-29",
+   "time": "15:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/tso2026"
   },
   {
    "id": "vkc-121940-2026-12-29",
@@ -474,6 +562,17 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909795/lsu-n-orleans-kansas"
   },
   {
+   "id": "cda-338-2026-12-30",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+  },
+  {
    "id": "espn-401921017",
    "title": "Lincoln (MO) Blue Tigers at Kansas City Roos",
    "type": "sports",
@@ -497,6 +596,17 @@
    "url": "https://thebottlenecklive.com/event/new-years-eve-with-neon-dance-party/"
   },
   {
+   "id": "cda-367-2026-12-31",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2026-12-31",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
    "id": "granada-1340-2026-12-31",
    "title": "Split Lip Rayfield",
    "type": "music",
@@ -507,6 +617,17 @@
    "lat": 38.9617,
    "lon": -95.2361,
    "url": "https://thegranada.com/event/split-lip-rayfield/"
+  },
+  {
+   "id": "cda-367-2027-01-01",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-01-01",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "espn-401922776",
@@ -531,6 +652,17 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921018/spurgeon-kansas-city"
   },
   {
+   "id": "cda-391-2027-01-02",
+   "title": "MASL Women's National Challenge Cup",
+   "type": "sports",
+   "date": "2027-01-02",
+   "time": "18:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/maslwomens"
+  },
+  {
    "id": "espn-401922881",
    "title": "Arizona Wildcats at Kansas Jayhawks",
    "type": "sports",
@@ -540,6 +672,17 @@
    "lat": 38.9544,
    "lon": -95.2525,
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922881/arizona-kansas"
+  },
+  {
+   "id": "cda-367-2027-01-06",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-01-06",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "espn-401905700",
@@ -669,6 +812,17 @@
    "price": "$10"
   },
   {
+   "id": "cda-367-2027-01-15",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-01-15",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
    "id": "vkc-115459-2027-01-15",
    "title": "The Kansas City Symphony Presents: Dvořák’s Eighth and Mozart with Blake Pouliot",
    "type": "music",
@@ -702,6 +856,17 @@
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/jacki-becker-fuck-cancer-benefit-show-night-1/"
+  },
+  {
+   "id": "cda-367-2027-01-16",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-01-16",
+   "time": "18:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "vkc-115462-2027-01-16",
@@ -738,6 +903,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$35 and up"
+  },
+  {
+   "id": "cda-338-2027-01-17",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2027-01-17",
+   "time": "16:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
   },
   {
    "id": "bottleneck-2229-2027-01-17",
@@ -844,6 +1020,28 @@
    "lat": 39.0997,
    "lon": -94.5867,
    "url": "https://follytheater.org/event/aha-cabaret-thanks-well-call-you/2027-01-23/1/"
+  },
+  {
+   "id": "cda-338-2027-01-23",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+  },
+  {
+   "id": "tmc-2172-2027-01-23",
+   "title": "Winter Jam",
+   "type": "music",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/wj2027"
   },
   {
    "id": "espn-401905717",
@@ -988,6 +1186,17 @@
    "price": "$61 and up"
   },
   {
+   "id": "cda-367-2027-01-29",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-01-29",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
    "id": "folly-1390-2027-01-29",
    "title": "Julian Lage",
    "type": "music",
@@ -1059,6 +1268,17 @@
    "price": "$61 and up"
   },
   {
+   "id": "cda-367-2027-01-30",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-01-30",
+   "time": "18:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
    "id": "espn-401905723",
    "title": "Oral Roberts Golden Eagles at Kansas City Roos",
    "type": "sports",
@@ -1117,6 +1337,39 @@
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922938/kansas-st-kansas"
   },
   {
+   "id": "cda-367-2027-01-31",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-01-31",
+   "time": "16:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
+   "id": "tmc-2164-2027-02-03",
+   "title": "WIN for KC - Women’s Sports Awards",
+   "type": "sports",
+   "date": "2027-02-03",
+   "time": "11:30",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/winkc2027"
+  },
+  {
+   "id": "cda-367-2027-02-03",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-02-03",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
    "id": "granada-1320-2027-02-03",
    "title": "Randy Rogers Band",
    "type": "music",
@@ -1139,6 +1392,17 @@
    "lat": 39.12054,
    "lon": -94.5486505,
    "price": "$20"
+  },
+  {
+   "id": "cda-338-2027-02-05",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2027-02-05",
+   "time": "19:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
   },
   {
    "id": "folly-2029-2027-02-05",
@@ -1236,6 +1500,17 @@
    "price": "$35 and up"
   },
   {
+   "id": "cda-367-2027-02-07",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-02-07",
+   "time": "16:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
    "id": "vkc-109250-2027-02-07",
    "title": "The Legend of Korra in Concert",
    "type": "music",
@@ -1293,6 +1568,17 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905733/north-dakota-kansas-city"
   },
   {
+   "id": "cda-391-2027-02-12",
+   "title": "MASL Women's National Challenge Cup",
+   "type": "sports",
+   "date": "2027-02-12",
+   "time": "16:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/maslwomens"
+  },
+  {
    "id": "granada-1398-2027-02-12",
    "title": "A Tribute to Lilith Fair",
    "type": "music",
@@ -1303,6 +1589,17 @@
    "lat": 38.9617,
    "lon": -95.2361,
    "url": "https://thegranada.com/event/a-tribute-to-lilith-fair/"
+  },
+  {
+   "id": "cda-338-2027-02-12",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2027-02-12",
+   "time": "19:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
   },
   {
    "id": "bottleneck-2256-2027-02-12",
@@ -1350,6 +1647,28 @@
    "lat": 39.0335,
    "lon": -94.5786,
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905736/n-dakota-st-kansas-city"
+  },
+  {
+   "id": "tmc-2174-2027-02-13",
+   "title": "LOVB All-Star Match",
+   "type": "sports",
+   "date": "2027-02-13",
+   "time": "17:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/lovb2027"
+  },
+  {
+   "id": "cda-367-2027-02-13",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-02-13",
+   "time": "18:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "folly-1383-2027-02-13",
@@ -1458,6 +1777,17 @@
    "url": "https://thebottlenecklive.com/event/maylene-the-sons-of-disaster-x-he-is-legend/"
   },
   {
+   "id": "cda-338-2027-02-19",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2027-02-19",
+   "time": "19:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+  },
+  {
    "id": "vkc-115492-2027-02-19",
    "title": "Andrew McMahon with the Kansas City Symphony",
    "type": "music",
@@ -1468,6 +1798,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$45 and up"
+  },
+  {
+   "id": "cda-367-2027-02-20",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-02-20",
+   "time": "18:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "vkc-115495-2027-02-21",
@@ -1482,6 +1823,17 @@
    "price": "$45 and up"
   },
   {
+   "id": "cda-367-2027-02-21",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-02-21",
+   "time": "16:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
    "id": "bottleneck-2189-2027-02-21",
    "title": "Jonathan Richman – LIVE! ON STAGE",
    "type": "music",
@@ -1492,6 +1844,17 @@
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/jonathan-richman-live-on-stage/"
+  },
+  {
+   "id": "tmc-2169-2027-02-26",
+   "title": "Phoebe Bridgers",
+   "type": "music",
+   "date": "2027-02-26",
+   "time": "19:30",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/pbridgers2027"
   },
   {
    "id": "vkc-99888-2027-02-27",
@@ -1515,6 +1878,17 @@
    "lat": 38.9544,
    "lon": -95.2525,
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922753/kansas-st-kansas"
+  },
+  {
+   "id": "cda-338-2027-02-27",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2027-02-27",
+   "time": "18:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
   },
   {
    "id": "folly-384-2027-02-27",
@@ -1575,6 +1949,39 @@
    "url": "https://thebottlenecklive.com/event/noah-gundersen-rites-of-spring-tour/"
   },
   {
+   "id": "tmc-2168-2027-03-03",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-03",
+   "time": "11:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+  },
+  {
+   "id": "cda-367-2027-03-03",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-03-03",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
+   "id": "tmc-2168-2027-03-04",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-04",
+   "time": "11:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+  },
+  {
    "id": "vkc-115498-2027-03-04",
    "title": "The Kansas City Symphony Presents: On Stage with Emanuel Ax",
    "type": "music",
@@ -1585,6 +1992,28 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$111"
+  },
+  {
+   "id": "tmc-2168-2027-03-05",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-05",
+   "time": "11:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+  },
+  {
+   "id": "cda-367-2027-03-05",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-03-05",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "bottleneck-2195-2027-03-05",
@@ -1659,6 +2088,28 @@
    "price": "Free"
   },
   {
+   "id": "tmc-2168-2027-03-06",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-06",
+   "time": "15:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+  },
+  {
+   "id": "cda-367-2027-03-06",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-03-06",
+   "time": "18:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
    "id": "granada-1307-2027-03-06",
    "title": "MICO – IN:BETWEEN TOUR",
    "type": "music",
@@ -1707,6 +2158,28 @@
    "price": "$35 and up"
   },
   {
+   "id": "tmc-2168-2027-03-07",
+   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-07",
+   "time": "16:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027"
+  },
+  {
+   "id": "cda-338-2027-03-07",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2027-03-07",
+   "time": "16:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+  },
+  {
    "id": "folly-1384-2027-03-07",
    "title": "Billy Childs Quintet: 70th Birthday Celebration",
    "type": "music",
@@ -1731,6 +2204,17 @@
    "url": "https://thebottlenecklive.com/event/combat/"
   },
   {
+   "id": "tmc-2173-2027-03-09",
+   "title": "Big 12 Men’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-09",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
+  },
+  {
    "id": "bottleneck-2210-2027-03-09",
    "title": "The Strike",
    "type": "music",
@@ -1743,6 +2227,17 @@
    "url": "https://thebottlenecklive.com/event/the-strike/"
   },
   {
+   "id": "tmc-2173-2027-03-10",
+   "title": "Big 12 Men’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-10",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
+  },
+  {
    "id": "vkc-109256-2027-03-10",
    "title": "Pink Martini",
    "type": "music",
@@ -1753,6 +2248,28 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": null
+  },
+  {
+   "id": "tmc-2173-2027-03-11",
+   "title": "Big 12 Men’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-11",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
+  },
+  {
+   "id": "tmc-2173-2027-03-12",
+   "title": "Big 12 Men’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-12",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
   },
   {
    "id": "vkc-117130-2027-03-12",
@@ -1779,6 +2296,17 @@
    "url": "https://thegranada.com/event/zoso/"
   },
   {
+   "id": "cda-387-2027-03-12",
+   "title": "Dexter and the Moonrocks",
+   "type": "music",
+   "date": "2027-03-12",
+   "time": "20:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/dexterandthemoonrocks"
+  },
+  {
    "id": "vkc-115508-2027-03-12",
    "title": "The Kansas City Symphony Presents Tropical Rock for Five O’Clock Somewhere: Jimmy Buffet and Friends",
    "type": "music",
@@ -1789,6 +2317,28 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$50 and up"
+  },
+  {
+   "id": "cda-338-2027-03-13",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2027-03-13",
+   "time": "18:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+  },
+  {
+   "id": "tmc-2173-2027-03-13",
+   "title": "Big 12 Men’s Basketball Tournament",
+   "type": "sports",
+   "date": "2027-03-13",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027"
   },
   {
    "id": "vkc-115511-2027-03-13",
@@ -1827,6 +2377,17 @@
    "price": "$50 and up"
   },
   {
+   "id": "tmc-2171-2027-03-15",
+   "title": "Jhené Aiko",
+   "type": "music",
+   "date": "2027-03-15",
+   "time": "19:30",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/jhene27"
+  },
+  {
    "id": "bottleneck-2207-2027-03-16",
    "title": "Johnnie Guilbert",
    "type": "music",
@@ -1839,6 +2400,28 @@
    "url": "https://thebottlenecklive.com/event/johnnie-guilbert/"
   },
   {
+   "id": "cda-367-2027-03-19",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-03-19",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
+  },
+  {
+   "id": "tmc-2156-2027-03-19",
+   "title": "Hans Zimmer",
+   "type": "music",
+   "date": "2027-03-19",
+   "time": "19:30",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/zimmer2027"
+  },
+  {
    "id": "vkc-115515-2027-03-19",
    "title": "Skyfall in Concert with The Kansas City Symphony",
    "type": "music",
@@ -1849,6 +2432,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$65 and up"
+  },
+  {
+   "id": "cda-367-2027-03-20",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-03-20",
+   "time": "18:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "granada-1381-2027-03-20",
@@ -1899,6 +2493,17 @@
    "price": "$65 and up"
   },
   {
+   "id": "cda-338-2027-03-21",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2027-03-21",
+   "time": "16:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+  },
+  {
    "id": "bottleneck-2152-2027-03-22",
    "title": "Haywire",
    "type": "music",
@@ -1932,6 +2537,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853558"
+  },
+  {
+   "id": "tmc-2138-2027-03-26",
+   "title": "NCAA Division I Men’s Basketball Championship",
+   "type": "sports",
+   "date": "2027-03-26",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/ncaa-bball-2027"
   },
   {
    "id": "bottleneck-2261-2027-03-27",
@@ -1992,6 +2608,17 @@
    "url": "https://www.mlb.com/gameday/853557"
   },
   {
+   "id": "tmc-2138-2027-03-28",
+   "title": "NCAA Division I Men’s Basketball Championship",
+   "type": "sports",
+   "date": "2027-03-28",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/ncaa-bball-2027"
+  },
+  {
    "id": "granada-1392-2027-03-29",
    "title": "Gorilla Biscuits & Terror",
    "type": "music",
@@ -2037,6 +2664,17 @@
    "url": "https://www.mlb.com/gameday/853548"
   },
   {
+   "id": "cda-338-2027-04-02",
+   "title": "Kansas City Comets",
+   "type": "sports",
+   "date": "2027-04-02",
+   "time": "19:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kccomets"
+  },
+  {
    "id": "vkc-115522-2027-04-02",
    "title": "The Kansas City Symphony Presents Brahms’ Second Symphony",
    "type": "music",
@@ -2047,6 +2685,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$35 and up"
+  },
+  {
+   "id": "cda-367-2027-04-03",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-04-03",
+   "time": "18:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "vkc-99915-2027-04-03",
@@ -2083,6 +2732,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$35 and up"
+  },
+  {
+   "id": "cda-367-2027-04-04",
+   "title": "Kansas City Mavericks",
+   "type": "sports",
+   "date": "2027-04-04",
+   "time": "16:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1"
   },
   {
    "id": "vkc-122784-2027-04-04",
@@ -2156,6 +2816,17 @@
    "url": "https://www.mlb.com/gameday/853546"
   },
   {
+   "id": "cda-353-2027-04-09",
+   "title": "Adidas Wrestling Nationals",
+   "type": "sports",
+   "date": "2027-04-09",
+   "time": "19:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/adidaswrestling"
+  },
+  {
    "id": "vkc-115529-2027-04-09",
    "title": "The Kansas City Symphony Presents Wagner’s Valkyrie",
    "type": "music",
@@ -2191,6 +2862,28 @@
    "url": "https://www.mlb.com/gameday/853547"
   },
   {
+   "id": "tmc-2163-2027-04-10",
+   "title": "Staind",
+   "type": "music",
+   "date": "2027-04-10",
+   "time": "18:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/staind2027"
+  },
+  {
+   "id": "cda-353-2027-04-10",
+   "title": "Adidas Wrestling Nationals",
+   "type": "sports",
+   "date": "2027-04-10",
+   "time": "19:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/adidaswrestling"
+  },
+  {
    "id": "vkc-115532-2027-04-10",
    "title": "The Kansas City Symphony Presents Wagner’s Valkyrie",
    "type": "music",
@@ -2224,6 +2917,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$35 and up"
+  },
+  {
+   "id": "cda-353-2027-04-11",
+   "title": "Adidas Wrestling Nationals",
+   "type": "sports",
+   "date": "2027-04-11",
+   "time": "19:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/adidaswrestling"
   },
   {
    "id": "mlb-853552",
@@ -2353,6 +3057,17 @@
    "url": "https://follytheater.org/event/singin-the-blues/"
   },
   {
+   "id": "tmc-2170-2027-04-17",
+   "title": "Cody Johnson",
+   "type": "music",
+   "date": "2027-04-17",
+   "time": "19:30",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/codyjohnson27"
+  },
+  {
    "id": "vkc-99921-2027-04-17",
    "title": "Rodney Marsalis with Bach Aria Soloists: ‘From Bach to Bernstein’",
    "type": "music",
@@ -2448,6 +3163,17 @@
    "url": "https://thebottlenecklive.com/event/midwest-doom-coalition-presents-stoner-doom-festival-iii-night-2/"
   },
   {
+   "id": "tmc-2152-2027-04-25",
+   "title": "Josiah Queen",
+   "type": "music",
+   "date": "2027-04-25",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/josiahqueen27"
+  },
+  {
    "id": "mlb-853534",
    "title": "New York Yankees at Kansas City Royals",
    "type": "sports",
@@ -2459,16 +3185,15 @@
    "url": "https://www.mlb.com/gameday/853534"
   },
   {
-   "id": "vkc-122369-2027-04-26",
-   "title": "Def Leppard and Goo Goo Dolls with special guests The Struts",
+   "id": "tmc-2166-2027-04-26",
+   "title": "Def Leppard and Goo Goo Dolls",
    "type": "music",
    "date": "2027-04-26",
    "time": "19:00",
    "venue": "T-Mobile Center",
-   "url": "https://www.visitkc.com/events/def-leppard-and-goo-goo-dolls-with-special-guests-the-struts/",
    "lat": 39.097171,
    "lon": -94.581025,
-   "price": null
+   "url": "https://www.t-mobilecenter.com/events/detail/defleppard2027"
   },
   {
    "id": "mlb-853536",
@@ -2527,6 +3252,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": null
+  },
+  {
+   "id": "cda-385-2027-05-02",
+   "title": "We Them Ones Comedy Tour",
+   "type": "music",
+   "date": "2027-05-02",
+   "time": "19:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/wethemones"
   },
   {
    "id": "mlb-853538",
@@ -3110,6 +3846,17 @@
    "url": "https://www.mlb.com/gameday/853506"
   },
   {
+   "id": "tmc-2162-2027-07-13",
+   "title": "Greta Van Fleet",
+   "type": "music",
+   "date": "2027-07-13",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/gvf2027"
+  },
+  {
    "id": "vkc-122619-2027-07-16",
    "title": "Russell Dickerson at Starlight",
    "type": "music",
@@ -3473,6 +4220,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853486"
+  },
+  {
+   "id": "tmc-2158-2027-11-15",
+   "title": "Hilary Duff",
+   "type": "music",
+   "date": "2027-11-15",
+   "time": "19:30",
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.t-mobilecenter.com/events/detail/hilaryduff2027"
   }
  ]
 }

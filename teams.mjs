@@ -6,7 +6,7 @@ export const TEAMS = [
   { id: 'royals', name: 'Royals', colors: ['#004687', '#BD9B60'], logo: 'mlb/500/kc', match: /\bRoyals\b/ },
   { id: 'sporting', name: 'Sporting KC', colors: ['#91B0D5', '#002F65'], logo: 'soccer/500/186', match: /\bSporting (KC|Kansas City)\b/ },
   { id: 'current', name: 'KC Current', colors: ['#62CBC9', '#CF3339'], logo: 'soccer/500/20907', match: /\b(KC|Kansas City) Current\b/ },
-  // shortcut: ECHL colors from memory, no ESPN logo, and no free source lists their games; the button appears once Ticketmaster data includes them.
+  // shortcut: ECHL colors from memory and no ESPN logo; their home games come from the Cable Dahmer Arena calendar.
   { id: 'mavericks', name: 'Mavericks', colors: ['#00539B', '#EF3E42'], match: /\b(KC|Kansas City) Mavericks\b/ },
   { id: 'jayhawks', name: 'KU Jayhawks', colors: ['#0051BA', '#E8000D'], logo: 'ncaa/500/2305', match: /\bJayhawks\b/ },
   { id: 'roos', name: 'UMKC Roos', colors: ['#005596', '#FFC82E'], logo: 'ncaa/500/140', match: /\b(Kansas City Roos|UMKC)\b/ },
@@ -17,12 +17,12 @@ export const teamOf = (e) => (e.type === 'sports' && TEAMS.find((t) => t.match.t
 // Only teams with at least one event get a button.
 export const teamsIn = (events) => TEAMS.filter((t) => events.some((e) => teamOf(e) === t));
 
-// What the data covers, said plainly: most arena and amphitheater concerts need Ticketmaster/SeatGeek, which aren't connected yet.
+// What the data covers, said plainly: Starlight, Azura and other venues without a readable calendar need Ticketmaster/SeatGeek, which aren't connected yet.
 export function coverage(events) {
   if (!events.length) return '';
   const teams = teamsIn(events).length;
   const last = new Date(events.at(-1).date + 'T12:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
-  return `Covers ${teams} KC-area team${teams === 1 ? '' : 's'} and local concert venues through ${last}, from MLB, ESPN, Visit KC and venue sites. Most arena and amphitheater concerts aren't listed yet.`;
+  return `Covers ${teams} KC-area team${teams === 1 ? '' : 's'} and local concert venues through ${last}, from MLB, ESPN, Visit KC and venue sites. Starlight, Azura and some other big venues aren't listed yet.`;
 }
 
 // Button with the team's logo; falls back to the two-color dot if there is no logo or it fails to load.

@@ -25,8 +25,7 @@ test('ignores concerts and unrelated games', () => {
 test('every event in the real data that names a KC team gets a button', () => {
   const { events } = JSON.parse(readFileSync(new URL('./events.json', import.meta.url)));
   const ids = teamsIn(events).map((t) => t.id);
-  for (const id of ['royals', 'jayhawks', 'roos']) assert.ok(ids.includes(id), id);
-  assert.ok(!ids.includes('mavericks'));
+  for (const id of ['royals', 'jayhawks', 'roos', 'mavericks']) assert.ok(ids.includes(id), id); // Mavericks come from the Cable Dahmer Arena calendar
 });
 
 test('coverage line counts teams and names the last month', () => {
