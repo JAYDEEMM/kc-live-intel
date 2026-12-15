@@ -68,8 +68,13 @@
   .note { position: fixed; z-index: 3; left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: calc(100% - 32px); padding: 14px 18px; }
   @media (max-width: 600px) {
     .top { padding: 12px 14px; } h1 { font-size: 19px; } .stats { margin-bottom: 8px; }
-    .toggle { display: inline-block; float: right; margin: -2px 0 0 8px; font-size: 13px; }
+    .toggle { display: inline-block; font-size: 13px; }
+    /* Filters sits beside the event count, as on the 2D page; dense flow lets the count fill the row's first cell */
+    section.top { display: grid; grid-template-columns: 1fr auto; grid-auto-flow: row dense; align-items: center; column-gap: 8px; }
+    section.top > * { grid-column: 1 / -1; min-width: 0; }
+    .top > .stats { grid-column: 1; } .top > .toggle { grid-column: 2; }
     .top:not(.open) .more { display: none; }
+    input[type=range] { min-width: 100px; } /* play, slider and day count share one row; the clash buttons get the next */
     .bottom { bottom: 40px; } /* leave the map credits visible below */
     .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group { display: none; } /* pinch and two-finger drag replace the buttons */
   }
@@ -191,10 +196,15 @@ toggle.addEventListener('click', () => {
   toggle.textContent = open ? 'Done' : 'Filters';
   map.isMoving() ? map.once('moveend', () => map.setPadding(pad())) : map.setPadding(pad()); // re-padding mid-flight would cancel a camera move
 });
-// The credits start expanded and run under the timeline; start them collapsed (the ⓘ button reopens them).
-map.once('idle', () => { // after the first full draw; MapLibre reopens them while sources load
+// The credits start expanded and run under the timeline; keep them collapsed until the visitor taps the ⓘ button.
+// MapLibre reopens them on its own after loads and camera moves, so collapse again whenever the map settles.
+let creditsWanted = false;
+document.addEventListener('click', (e) => {
+  const c = e.target.closest?.('.maplibregl-ctrl-attrib'); if (c) creditsWanted = c.classList.contains('maplibregl-compact-show');
+});
+map.on('idle', () => {
   const credits = document.querySelector('.maplibregl-ctrl-attrib');
-  if (credits) { credits.classList.remove('maplibregl-compact-show'); credits.removeAttribute('open'); }
+  if (credits && !creditsWanted) { credits.classList.remove('maplibregl-compact-show'); credits.removeAttribute('open'); }
 });
 const pad = () => innerWidth > 600 // sidebar layout: keep the view right of the sidebar
   ? { top: 16, bottom: document.querySelector('.bottom').offsetHeight + 16, left: 400, right: 0 }
