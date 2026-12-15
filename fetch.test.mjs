@@ -119,6 +119,9 @@ test('ticket prices: venue feed cost field, description text, and Visit KC admis
   assert.equal(priceFromText('Show at 8pm. $1 from every sale goes to charity.'), null); // not next to a ticket word
   assert.equal(cleanPrice('Prices vary depending on seating section and date of performance'), null);
   assert.equal(cleanPrice('FREE'), 'Free');
-  assert.equal(visitKcPagePrice('{"crm_event_times":"8pm","crm_event_admission":"$33-73","crm_event_hostname":""}'), '$33–73');
+  assert.equal(cleanPrice('$25-45'), '$25–$45');
+  assert.equal(cleanPrice('$42.5 – $67'), '$42.50–$67');
+  assert.equal(cleanPrice('$39.50–$74.50'), '$39.50–$74.50');
+  assert.equal(visitKcPagePrice('{"crm_event_times":"8pm","crm_event_admission":"$33-73","crm_event_hostname":""}'), '$33–$73');
   assert.equal(visitKcPagePrice('{"crm_event_admission":""}'), null);
 });

@@ -119,7 +119,9 @@ const SHOW_AT = /\bshow\s*(?:starts\s*)?(?:at|@|:)?\s*(\d{1,2})(?::(\d\d))?\s*([
 export const cleanPrice = (s) => {
   const p = unescape(String(s ?? '')).replace(/\s*[-–]\s*/g, '–').replace(/\s+/g, ' ').trim();
   if (/^free$/i.test(p)) return 'Free';
-  return p.length <= 40 && /\$\d|\bfree\b/i.test(p) ? p : null;
+  if (!(p.length <= 40 && /\$\d|\bfree\b/i.test(p))) return null;
+  return p.replace(/(\$\d[\d.]*)–(?=\d)/g, '$1–$$').replace(/(\$\d+\.\d)(?!\d)/g, (m) => m + '0'); // one format: $25–$45, $42.50
+
 };
 // "Advance Tickets: $30 // Day of Show: $35" -> "$30–$35"; "$10 cover at the door" -> "$10".
 // Only amounts next to ticket words count, so "$1 per ticket goes to charity" style asides are ignored.

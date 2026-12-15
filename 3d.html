@@ -87,6 +87,9 @@
     .top { top: 0; left: 0; bottom: 0; width: 400px; border-radius: 0; border-width: 0 1px 0 0; overflow-y: auto; background: #14181e; backdrop-filter: none; }
     .bottom { left: calc(50% + 200px); width: min(700px, calc(100% - 432px)); }
   }
+  /* Links that open a new tab say so: a visible arrow, announced as "opens in new tab" */
+  a[target="_blank"]::after { content: " \2197" / " (opens in new tab)"; }
+  .photo > a::after { content: none; }
 </style>
 </head>
 <body>
@@ -102,14 +105,15 @@
     <button class="chip" style="--c: var(--sports)" data-type="sports" aria-pressed="true">Sports</button>
   </div>
   <div class="row cams" role="group" aria-label="Camera views">
-    <button data-cam="metro">Metro</button>
-    <button data-cam="downtown">Downtown / P&amp;L</button>
-    <button data-cam="truman">Truman Sports Complex</button>
+    <button data-cam="metro">Whole metro</button>
+    <button data-cam="downtown">Downtown</button>
+    <button data-cam="truman">Stadiums (Arrowhead &amp; Kauffman)</button>
     <button data-cam="lawrence">Lawrence</button>
   </div>
   <div class="row" id="teams" role="group" aria-label="Teams"></div>
-  <p class="legend">Column height: approx. venue capacity. <b>Gold arcs</b>: events starting within 3 hours of each other, at least one at a 5,000+ seat venue.</p>
-  <ol class="list" id="list" aria-label="Events in this window"></ol>
+  <p class="legend">Taller columns are bigger venues. <b>Gold arcs</b> link clashes: events starting within 3 hours of each other, at least one at a 5,000+ seat venue.</p>
+  <p class="legend" id="coverage"></p>
+  <ol class="list" id="list" aria-label="Events in these dates"></ol>
   </div>
 </section>
 
@@ -120,14 +124,14 @@
     <button id="play" aria-label="Play timeline" aria-pressed="false">▶</button>
     <label class="sr" for="day">Start date</label>
     <input id="day" type="range" min="0" value="0" step="1">
-    <label class="sr" for="span">Time window</label>
+    <label class="sr" for="span">How many days to show</label>
     <select id="span">
       <option value="1">1 day</option>
       <option value="7">7 days</option>
       <option value="30" selected>30 days</option>
       <option value="0">Everything</option>
     </select>
-    <button id="busy">Next busy day →</button>
+    <button id="busy" title="Days when an event at a big venue overlaps another event">Next clash day →</button>
   </div>
 </section>
 
@@ -135,7 +139,7 @@
 <script src="https://cdn.jsdelivr.net/npm/deck.gl@9.3.12/dist.min.js"></script>
 <script type="module">
 import { overlaps, capacity } from './overlaps.mjs';
-import { teamOf, teamsIn, teamButton } from './teams.mjs';
+import { teamOf, teamsIn, teamButton, coverage } from './teams.mjs';
 import { venuePhoto } from './photos.mjs';
 import { mountChat } from './chat.mjs';
 
@@ -225,7 +229,7 @@ function render() {
 
   $('range').textContent = !span ? `Everything: ${fmtDay(start, true)} – ${fmtDay(end, true)}` : span === 1 ? fmtDay(start, true) : `${fmtDay(start)} – ${fmtDay(end, true)}`;
   $('count').textContent = `${shown.length} events`;
-  $('stats').textContent = `${team ? team.name + ': ' : ''}${shown.length.toLocaleString()} event${shown.length === 1 ? '' : 's'} at ${venues.length} venue${venues.length === 1 ? '' : 's'} · ${pairs.length} overlap${pairs.length === 1 ? '' : 's'}`;
+  $('stats').textContent = `${team ? team.name + ': ' : ''}${shown.length.toLocaleString()} event${shown.length === 1 ? '' : 's'} at ${venues.length} venue${venues.length === 1 ? '' : 's'} · ${pairs.length} clash${pairs.length === 1 ? '' : 'es'}`;
   $('day').disabled = !span;
 }
 
@@ -256,7 +260,7 @@ function cardHtml(object, layer, pinned) {
   const name = (e) => pinned && e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title);
   if (layer.id === 'overlaps') {
     const [a, b] = object;
-    return `<h2>Same-day overlap</h2><p>${fmtDay(a.date, true)}</p><ul>${[a, b].map((e) =>
+    return `<h2>Clash: same day, within 3 hours</h2><p>${fmtDay(a.date, true)}</p><ul>${[a, b].map((e) =>
       `<li style="--c: var(--${e.type})"><time>${fmtTime(e.time)}</time> ${name(e)}<br><small>${esc(e.venue)}</small></li>`).join('')}</ul>`;
   }
   const shown = pinned ? object.events : object.events.slice(0, 6);
@@ -265,7 +269,7 @@ function cardHtml(object, layer, pinned) {
   const [lon, lat] = object.position;
   // Google's documented map link; it opens top-down, and Google offers no documented way to open the tilted 3D view.
   const look = pinned ? ` · <a href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${lat},${lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a>` : '';
-  return `<h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in this window${look}</p>${venuePhoto(object.venue)}<ul>${list}</ul>${more}`;
+  return `<h2>${esc(object.venue)}</h2><p>About ${object.capacity.toLocaleString()} seats · ${object.events.length} event${object.events.length === 1 ? '' : 's'} in these dates${look}</p>${venuePhoto(object.venue)}<ul>${list}</ul>${more}`;
 }
 
 function tooltip({ object, layer, x, y }) {
@@ -325,7 +329,7 @@ function teamButtons() {
 function updateBusy() {
   const n = busyDays().length;
   $('busy').disabled = !n;
-  $('busy').textContent = n ? `Next busy day → (${n})` : 'No busy days yet';
+  $('busy').textContent = n ? `Next clash day → (${n})` : 'No clash days';
 }
 
 let timer = null;
@@ -368,6 +372,7 @@ fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new E
   events = data.events.filter((e) => e.date >= today);
   last = events.at(-1)?.date ?? today;
   $('day').max = Math.max(0, Math.round((Date.parse(last) - Date.parse(today)) / 864e5));
+  $('coverage').textContent = coverage(events);
   teamButtons(); mountChat(document.querySelector('.top'), () => map.setPadding(pad())); map.setPadding(pad()); // the team row makes the panel taller
   render(); updateBusy();
   if (!events.length) note('No events loaded yet. They appear after the first data refresh.');

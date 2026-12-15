@@ -87,6 +87,9 @@
   }
   .empty { position: fixed; z-index: 1000; left: 50%; bottom: 32px; transform: translateX(-50%); max-width: calc(100% - 32px);
            padding: 12px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; color: var(--muted); }
+  /* Links that open a new tab say so: a visible arrow, announced as "opens in new tab" */
+  a[target="_blank"]::after { content: " \2197" / " (opens in new tab)"; }
+  .photo > a::after { content: none; }
 </style>
 </head>
 <body>
@@ -101,9 +104,10 @@
     <button class="chip" style="--c: var(--music)" data-type="music" aria-pressed="true">Concerts</button>
     <button class="chip" style="--c: var(--sports)" data-type="sports" aria-pressed="true">Sports</button>
     <label class="sr" for="month">Month</label>
-    <select id="month"><option value="">All of 2026–27</option></select>
+    <select id="month"><option value="">All dates</option></select>
   </div>
   <div class="row teams" id="teams" role="group" aria-label="Teams"></div>
+  <p class="updated" id="coverage"></p>
   <p class="updated" id="updated"></p>
   </div>
 </section>
@@ -113,7 +117,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
 <script type="module">
-import { teamOf, teamsIn, teamButton } from './teams.mjs';
+import { teamOf, teamsIn, teamButton, coverage } from './teams.mjs';
 import { venuePhoto } from './photos.mjs';
 import { mountChat } from './chat.mjs';
 
@@ -173,7 +177,7 @@ function render() {
     const mix = { music: list.filter((e) => e.type === 'music').length, sports: list.filter((e) => e.type === 'sports').length };
     const rows = list.map((e) => {
       const name = e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : `<span class="t">${esc(e.title)}</span>`;
-      return `<li style="--c: var(--${e.type})"><time datetime="${esc(e.date)}">${fmtDay(e.date)}<br>${fmtTime(e.time)}</time><div>${name}${e.price ? `<span class="price">Tickets ${esc(e.price)}</span>` : ''}</div></li>`;
+      return `<li style="--c: var(--${e.type})"><time datetime="${esc(e.date)}">${fmtDay(e.date)}<br>${fmtTime(e.time)}</time><div>${name}${e.price ? `<span class="price">${esc(e.price)}</span>` : ''}</div></li>`;
     }).join('');
     const icon = pin(mix.music, mix.sports);
     const marker = L.marker([list[0].lat, list[0].lon], { icon, mix, title: list[0].venue, alt: list[0].venue });
@@ -210,7 +214,10 @@ monthSel.addEventListener('change', render);
 
 fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((data) => {
   events = data.events.filter((e) => e.date >= new Date().toLocaleDateString('en-CA')); // hide past events between refreshes
-  for (const m of [...new Set(events.map((e) => e.date.slice(0, 7)))]) monthSel.add(new Option(fmtMonth(m), m));
+  const months = [...new Set(events.map((e) => e.date.slice(0, 7)))];
+  for (const m of months) monthSel.add(new Option(fmtMonth(m), m));
+  if (months.length) monthSel.options[0].text = `All dates (${[months[0], months.at(-1)].map((m) => new Date(m + '-15').toLocaleDateString('en-US', { month: 'short', year: 'numeric' })).join(' – ')})`;
+  document.getElementById('coverage').textContent = coverage(events);
   if (data.updated) document.getElementById('updated').textContent = `Updated ${new Date(data.updated).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}`;
   if (!events.length) showEmpty('No events loaded yet. They appear after the first data refresh.');
   teamButtons();

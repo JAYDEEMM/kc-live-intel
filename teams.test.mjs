@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { teamOf, teamsIn } from './teams.mjs';
+import { teamOf, teamsIn, coverage } from './teams.mjs';
 
 const sports = (title) => ({ type: 'sports', title });
 
@@ -27,4 +27,11 @@ test('every event in the real data that names a KC team gets a button', () => {
   const ids = teamsIn(events).map((t) => t.id);
   for (const id of ['royals', 'jayhawks', 'roos']) assert.ok(ids.includes(id), id);
   assert.ok(!ids.includes('mavericks'));
+});
+
+test('coverage line counts teams and names the last month', () => {
+  const ev = [{ type: 'sports', title: 'Chiefs vs Broncos', venue: 'Arrowhead', date: '2026-12-20' },
+    { type: 'music', title: 'Show', venue: 'Folly Theater', date: '2027-09-03' }];
+  assert.match(coverage(ev), /^Covers 1 KC-area team and local concert venues through Sep 2027,/);
+  assert.equal(coverage([]), '');
 });

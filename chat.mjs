@@ -22,7 +22,7 @@ export function mountChat(panel, onResize = () => {}) {
   if (!CHAT_URL) return;
   document.head.append(Object.assign(document.createElement('style'), { textContent: CSS }));
   const form = Object.assign(document.createElement('form'), { className: 'ask' });
-  form.innerHTML = '<input name="q" maxlength="300" required autocomplete="off" placeholder="Ask: concerts this weekend under $30?" aria-label="Ask a question about the events"><button>Ask</button>';
+  form.innerHTML = '<input name="q" maxlength="300" required autocomplete="off" placeholder="Ask: what’s on Saturday night?" aria-label="Ask a question about the events"><button>Ask</button>';
   const answer = Object.assign(document.createElement('div'), { className: 'answer', hidden: true });
   answer.setAttribute('aria-live', 'polite');
   panel.append(form, answer);
@@ -42,7 +42,8 @@ export function mountChat(panel, onResize = () => {}) {
     try {
       const res = await fetch(CHAT_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ question }) });
       const data = await res.json().catch(() => ({}));
-      show(data.answer ?? data.error ?? `Something went wrong (${res.status}).`, !data.answer);
+      // The Worker's 400/429/503 messages are written for people; anything else gets a plain retry message, never a status code.
+      show(data.answer ?? (([400, 429, 503].includes(res.status) && data.error) || 'The answer service had a problem. Try again in a moment.'), !data.answer);
     } catch { show('Could not reach the chat service. Check your connection and try again.', true); }
     button.disabled = false; button.textContent = 'Ask';
   });
