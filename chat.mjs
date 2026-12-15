@@ -18,10 +18,15 @@ const CSS = `
 .answer .x { position: absolute; top: 4px; right: 0; width: 28px; height: 28px; padding: 0; background: none; border: 0; color: var(--muted); font-size: 18px; line-height: 1; cursor: pointer; }
 @media (pointer: coarse) { .answer .x { width: 44px; height: 44px; } }
 .answer .err { color: #ffb4b4; }
+.answer .line:empty { height: .6em; }
+.answer .ev { font: inherit; color: inherit; text-align: left; background: none; border: 0; padding: 0; cursor: pointer;
+  text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 2px; }
+.answer .ev:hover, .answer .ev:focus-visible { text-decoration-color: currentColor; }
 .answer small { display: block; margin-top: 6px; color: var(--muted); }`;
 
 // Adds the bar to the end of `panel`. onResize runs when the panel's height changes (the 3D view re-pads its camera).
-export function mountChat(panel, onResize = () => {}) {
+// onPick(id) runs when someone clicks an event line in an answer (the Worker ends those lines with a checked "[id]").
+export function mountChat(panel, onResize = () => {}, onPick = null) {
   if (!CHAT_URL) return;
   document.head.append(Object.assign(document.createElement('style'), { textContent: CSS }));
   const form = Object.assign(document.createElement('form'), { className: 'ask' });
@@ -38,7 +43,8 @@ export function mountChat(panel, onResize = () => {}) {
   // kind: 'answer', 'error' or 'wait' (the live region announces "Thinking…" while waiting)
   const show = (text, kind) => {
     answer.hidden = false;
-    answer.replaceChildren(close, Object.assign(document.createElement(kind === 'error' ? 'span' : 'div'), { className: kind === 'error' ? 'err' : '', textContent: text }));
+    answer.replaceChildren(close, kind === 'answer' ? answerBody(text, onPick)
+      : Object.assign(document.createElement(kind === 'error' ? 'span' : 'div'), { className: kind === 'error' ? 'err' : '', textContent: text }));
     if (kind === 'answer') answer.append(Object.assign(document.createElement('small'), { textContent: 'AI answer from the listed events; it can make mistakes.' }));
     onResize();
   };
@@ -57,4 +63,21 @@ export function mountChat(panel, onResize = () => {}) {
     } catch { show('Could not reach the chat service. Check your connection and try again.', 'error'); }
     button.disabled = false; button.textContent = 'Ask';
   });
+}
+
+// One element per answer line; a line ending in "[id]" becomes a button that shows that event on the map.
+export function answerBody(text, onPick) {
+  const body = document.createElement('div');
+  for (const line of text.split('\n')) {
+    const id = line.match(/\[([\w.-]+)\]\s*$/)?.[1];
+    const words = line.replace(/[ \t]*\[[\w.-]+\]/g, '').trim();
+    const row = Object.assign(document.createElement('div'), { className: 'line' });
+    if (id && onPick) {
+      const b = Object.assign(document.createElement('button'), { type: 'button', className: 'ev', textContent: words });
+      b.addEventListener('click', () => onPick(id));
+      row.append(b);
+    } else row.textContent = words;
+    body.append(row);
+  }
+  return body;
 }

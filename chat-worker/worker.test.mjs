@@ -1,7 +1,7 @@
 // Run: node --test   (Gemini and events.json are stubbed; no key needed)
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import worker, { eventLines } from './worker.mjs';
+import worker, { eventLines, keepKnownIds } from './worker.mjs';
 
 const env = { GEMINI_API_KEY: 'test-key', GEMINI_MODEL: 'gemini-test', EVENTS_URL: 'https://example.test/events.json',
   ALLOWED_ORIGINS: 'https://jaydeemm.github.io, http://localhost:8765' };
@@ -9,8 +9,14 @@ const ask = (body, origin = 'https://jaydeemm.github.io', method = 'POST') => wo
   method, headers: { Origin: origin, 'Content-Type': 'application/json' }, body: method === 'POST' ? JSON.stringify(body) : undefined }), env);
 
 test('event lines are compact and skip empty fields', () => {
-  assert.equal(eventLines([{ date: '2027-05-14', time: null, type: 'music', title: 'Foo Fighters', venue: 'Kauffman Stadium', price: null }]),
-    'Fri, May 14, 2027 | time TBA | concert | Foo Fighters | Kauffman Stadium');
+  assert.equal(eventLines([{ id: 'mlb-1', date: '2027-05-14', time: null, type: 'music', title: 'Foo Fighters', venue: 'Kauffman Stadium', price: null }]),
+    'mlb-1 | Fri, May 14, 2027 | time TBA | concert | Foo Fighters | Kauffman Stadium');
+});
+
+test('keeps only event ids that exist, so a made-up id never becomes a link', () => {
+  const events = [{ id: 'vkc-118553-2026-12-11' }, { id: 'espn-401906971' }];
+  assert.equal(keepKnownIds('Fri · Holiday Choirs · Crown Center [vkc-118553-2026-12-11]\nSun · KU [espn-401906971]\nMade up [espn-999]', events),
+    'Fri · Holiday Choirs · Crown Center [vkc-118553-2026-12-11]\nSun · KU [espn-401906971]\nMade up');
 });
 
 test('rejects other sites, non-POST, and empty or long questions', async () => {
@@ -24,7 +30,7 @@ test('asks Gemini with the key in a header and the events in the system prompt, 
   const calls = [];
   t.mock.method(globalThis, 'fetch', async (url, init) => {
     calls.push({ url: String(url), init });
-    if (String(url) === env.EVENTS_URL) return Response.json({ events: [{ date: '2027-05-14', time: '19:00', type: 'music', title: 'Foo Fighters', venue: 'Kauffman Stadium', price: '$80' }] });
+    if (String(url) === env.EVENTS_URL) return Response.json({ events: [{ id: 'x-1', date: '2027-05-14', time: '19:00', type: 'music', title: 'Foo Fighters', venue: 'Kauffman Stadium', price: '$80' }] });
     return Response.json({ candidates: [{ content: { parts: [{ text: 'Foo Fighters play Kauffman Stadium on Fri, May 14.' }] } }] });
   });
   const res = await ask({ question: 'When are the Foo Fighters?' });
@@ -36,7 +42,7 @@ test('asks Gemini with the key in a header and the events in the system prompt, 
   assert.equal(gemini.init.headers['x-goog-api-key'], 'test-key');
   assert.ok(!gemini.url.includes('test-key') && !gemini.init.body.includes('test-key')); // key only in the header
   const body = JSON.parse(gemini.init.body);
-  assert.match(body.systemInstruction.parts[0].text, /Fri, May 14, 2027 \| 7:00 PM \| concert \| Foo Fighters \| Kauffman Stadium \| \$80/);
+  assert.match(body.systemInstruction.parts[0].text, /x-1 \| Fri, May 14, 2027 \| 7:00 PM \| concert \| Foo Fighters \| Kauffman Stadium \| \$80/);
   assert.equal(body.contents[0].parts[0].text, 'When are the Foo Fighters?');
 });
 

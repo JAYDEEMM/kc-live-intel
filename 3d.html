@@ -41,7 +41,8 @@
   .when span { color: var(--muted); font-weight: 400; }
   input[type=range] { flex: 1; min-width: 140px; accent-color: var(--sports); }
   #play { width: 40px; padding: 6px 0; }
-  #busy { border-color: rgba(255,200,71,.5); color: var(--overlap); }
+  #busy, #prevBusy { border-color: rgba(255,200,71,.5); color: var(--overlap); }
+  #prevBusy { width: 40px; padding: 6px 0; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .deck-tooltip { max-width: 300px; }
   .tip h2 { margin: 0 0 2px; font-size: 15px; }
@@ -142,6 +143,7 @@
       <option value="30" selected>30 days</option>
       <option value="0">Everything</option>
     </select>
+    <button id="prevBusy" aria-label="Previous clash day" title="Previous clash day">‹</button>
     <button id="busy" title="Days when an event at a big venue overlaps another event">Next clash day →</button>
   </div>
 </section>
@@ -252,13 +254,15 @@ function render() {
   document.querySelectorAll('.team').forEach((b) => { b.disabled = !types.has('sports'); }); // teams are sports-only
   $('day').disabled = !span;
   $('day').setAttribute('aria-valuetext', $('range').textContent); // not the raw day offset
+  if (today) updateBusy(); // keeps "Clash day 3 of 21" in step with the slider
 }
 
-// Column size in metres shrinks as you zoom in, so columns look about the same on screen at metro and stadium zoom.
+// Column size in metres shrinks as you zoom in, so columns look about the same on screen at metro and stadium zoom;
+// past zoom 13 it stops shrinking, so street-level views still show venue size.
 // Close up, Arrowhead and Kauffman (450 m apart) separate; at metro zoom they share one spot anyway.
 let current = { venues: [], pairs: [] };
 function draw() {
-  const k = Math.min(1, 2 ** (9.5 - map.getZoom()));
+  const k = Math.min(1, 2 ** (9.5 - Math.min(map.getZoom(), 13)));
   const radius = Math.max(70, 900 * k);
   overlay.setProps({ layers: [
     new deck.ColumnLayer({
@@ -268,7 +272,7 @@ function draw() {
       transitions: reduceMotion ? {} : { getElevation: 500 }, updateTriggers: { getFillColor: [current.start, current.end, team?.id] },
     }),
     new deck.ArcLayer({
-      id: 'overlaps', data: current.pairs, pickable: true, getWidth: 5, getHeight: 0.6, greatCircle: false,
+      id: 'overlaps', data: current.pairs, pickable: true, getWidth: 5, getHeight: map.getZoom() > 11 ? 0.12 : 0.6, greatCircle: false, // low arcs up close, so they stay in frame
       getSourcePosition: ([a]) => [a.lon, a.lat, height(capacity(a.venue)) * k], getTargetPosition: ([, b]) => [b.lon, b.lat, height(capacity(b.venue)) * k],
       getSourceColor: [255, 200, 71, 240], getTargetColor: [255, 140, 60, 240], updateTriggers: { getSourcePosition: k, getTargetPosition: k },
     }),
@@ -365,14 +369,16 @@ function flyToTeam() {
   const spots = [...new Map(events.filter((e) => teamOf(e) === team).map((e) => [`${e.lat},${e.lon}`, [e.lon, e.lat]])).values()];
   const duration = reduceMotion ? 0 : 2600;
   if (!team || !spots.length) map.flyTo({ ...CAMERAS.metro, padding: pad(), duration });
-  else if (spots.length === 1) map.flyTo({ center: spots[0], zoom: 14.4, pitch: 60, bearing: -30, padding: pad(), duration });
+  else if (spots.length === 1) openVenueAt(...spots[0]); // one home venue: open it
   else map.fitBounds(spots.reduce((bb, p) => bb.extend(p), new maplibregl.LngLatBounds(spots[0], spots[0])),
     { padding: { ...pad(), left: 80, right: 80 }, maxZoom: 13.5, pitch: 55, duration });
 }
 function updateBusy() {
   const n = busyDays().length;
   $('busy').disabled = !n;
-  $('busy').textContent = n ? `Next clash day → (${n})` : 'No clash days';
+  const i = busyDays().indexOf(shownDay());
+  $('busy').textContent = !n ? 'No clash days' : i >= 0 ? `Clash day ${i + 1} of ${n} →` : `Next clash day → (${n})`;
+  $('prevBusy').disabled = !n;
 }
 
 let timer = null;
@@ -407,15 +413,45 @@ document.querySelectorAll('[data-cam]').forEach((b) => b.addEventListener('click
 $('day').addEventListener('input', () => { setPlaying(false); render(); });
 $('span').addEventListener('change', render);
 $('play').addEventListener('click', () => setPlaying(!timer));
-$('busy').addEventListener('click', () => {
-  const days = busyDays();
-  const current = $('span').value === '1' ? addDays(today, Number($('day').value)) : addDays(today, -1);
-  const next = days.find((d) => d > current) ?? days[0];
+const shownDay = () => $('span').value === '1' ? addDays(today, Number($('day').value)) : null;
+// Step to the next or previous clash day: show that day, frame the clashing venues, open the clash card.
+function goClash(step) {
+  const days = busyDays(); if (!days.length) return;
+  const at = shownDay() ?? addDays(today, -1);
+  const i = step > 0 ? days.findIndex((d) => d > at) : days.findLastIndex((d) => d < at);
+  const day = days.at(i < 0 ? (step > 0 ? 0 : -1) : i); // wrap around at the ends
   setPlaying(false);
   $('span').value = '1';
-  $('day').value = Math.round((Date.parse(next) - Date.parse(today)) / 864e5);
-  render();
-});
+  $('day').value = Math.round((Date.parse(day) - Date.parse(today)) / 864e5);
+  render(); updateBusy();
+  const pair = current.pairs[0]; if (!pair) return;
+  const [a, b] = pair;
+  map.fitBounds([[Math.min(a.lon, b.lon), Math.min(a.lat, b.lat)], [Math.max(a.lon, b.lon), Math.max(a.lat, b.lat)]],
+    { padding: { ...pad(), left: pad().left + 80, right: 80 }, maxZoom: 13, pitch: 50, duration: reduceMotion ? 0 : 2200 });
+  map.once('moveend', () => pinCard({ object: pair, layer: { id: 'overlaps' }, x: innerWidth / 2, y: innerHeight * 0.3 }));
+}
+$('busy').addEventListener('click', () => goClash(1));
+$('prevBusy').addEventListener('click', () => goClash(-1));
+
+// An event line in an Ask answer (or a single-venue team): show that day, fly to the venue, open its card.
+function openVenueAt(lon, lat) {
+  map.flyTo({ center: [lon, lat], zoom: 14.4, pitch: 60, bearing: -30, padding: pad(), duration: reduceMotion ? 0 : 2200 });
+  map.once('moveend', () => {
+    const v = current.venues.find((x) => x.position[0] === lon && x.position[1] === lat);
+    if (v) pinCard({ object: v, layer: { id: 'venues' }, x: innerWidth / 2, y: innerHeight * 0.3 });
+  });
+}
+function showEvent(id) {
+  const e = events.find((x) => x.id === id); if (!e) return;
+  types.add(e.type);
+  document.querySelector(`.chip[data-type="${e.type}"]`)?.setAttribute('aria-pressed', 'true');
+  if (team && teamOf(e) !== team) setTeam(null);
+  setPlaying(false);
+  $('span').value = '1';
+  $('day').value = Math.round((Date.parse(e.date) - Date.parse(today)) / 864e5);
+  render(); updateBusy();
+  openVenueAt(e.lon, e.lat);
+}
 
 fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((data) => {
   today = new Date().toLocaleDateString('en-CA');
@@ -423,7 +459,7 @@ fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new E
   last = events.at(-1)?.date ?? today;
   $('day').max = Math.max(0, Math.round((Date.parse(last) - Date.parse(today)) / 864e5));
   $('coverage').textContent = coverage(events);
-  teamButtons(); mountChat(document.querySelector('.top'), () => map.setPadding(pad())); map.setPadding(pad()); // the team row makes the panel taller
+  teamButtons(); mountChat(document.querySelector('.top'), () => map.setPadding(pad()), showEvent); map.setPadding(pad()); // the team row makes the panel taller
   render(); updateBusy();
   if (!events.length) note('No events loaded yet. They appear after the first data refresh.');
 }).catch(() => note('Could not load events. Try reloading the page.'));

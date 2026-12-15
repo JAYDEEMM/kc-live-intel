@@ -64,6 +64,12 @@
   .pop li > div { border-left: 3px solid var(--c); padding-left: 8px; }
   .pop a, .pop span.t { color: var(--text); text-decoration: none; }
   .pop .price { display: block; margin-top: 2px; color: var(--muted); font-size: 12px; }
+  .pop li.mh { display: block; position: sticky; top: 0; z-index: 1; background: #141824; padding: 6px 0 4px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .pop:not(.all) .extra { display: none; }
+  .pop li.more { display: block; }
+  .pop.all li.more { display: none; }
+  .pop .showall { font: inherit; font-size: 12px; color: var(--text); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+  .pop li.hit > div { background: rgba(255,255,255,.08); }
   .pop a:hover { text-decoration: underline; }
   .pop a.sat { text-decoration: underline; text-decoration-color: var(--muted); }
   .leaflet-control-attribution { background: rgba(11,13,20,.7) !important; color: var(--muted); }
@@ -172,6 +178,7 @@ function pad() {
 layer.on('clusterclick', (e) => e.layer.zoomToBounds(pad()));
 
 let events = [];
+const markers = new Map(); // venue key -> marker, for answer links and single-venue teams
 let team = null; // selected team, or null for everything
 const types = new Set(['music', 'sports']);
 const monthSel = document.getElementById('month');
@@ -182,16 +189,21 @@ function render() {
   const shown = events.filter((e) => types.has(e.type) && (!month || e.date.startsWith(month)) && (!team || teamOf(e) === team));
   const venues = Map.groupBy(shown, (e) => `${e.lat.toFixed(4)},${e.lon.toFixed(4)}`);
   map.closePopup(); closeSheet();
-  layer.clearLayers();
+  layer.clearLayers(); markers.clear();
   layer.addLayers([...venues.values()].map((list) => {
     const mix = { music: list.filter((e) => e.type === 'music').length, sports: list.filter((e) => e.type === 'sports').length };
-    const rows = list.map((e) => {
+    // Month headings, and only the next 5 events until "Show all" (Kauffman Stadium has 80+).
+    let month = '';
+    const rows = list.map((e, i) => {
       const name = e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : `<span class="t">${esc(e.title)}</span>`;
-      return `<li style="--c: var(--${e.type})"><time datetime="${esc(e.date)}">${fmtDay(e.date)}<br>${fmtTime(e.time)}</time><div>${name}${e.price ? `<span class="price">${esc(e.price)}</span>` : ''}</div></li>`;
-    }).join('');
+      const extra = i >= 5 ? ' extra' : '';
+      const head = e.date.slice(0, 7) !== month ? `<li class="mh${extra}">${fmtMonth(month = e.date.slice(0, 7))}</li>` : '';
+      return `${head}<li class="${extra}" data-id="${esc(e.id)}" style="--c: var(--${e.type})"><time datetime="${esc(e.date)}">${fmtDay(e.date)}<br>${fmtTime(e.time)}</time><div>${name}${e.price ? `<span class="price">${esc(e.price)}</span>` : ''}</div></li>`;
+    }).join('') + (list.length > 5 ? `<li class="more"><button class="showall">Show all ${list.length}</button></li>` : '');
     const icon = pin(mix.music, mix.sports);
     const label = `${list[0].venue}, ${list.length} event${list.length > 1 ? 's' : ''}`;
     const marker = L.marker([list[0].lat, list[0].lon], { icon, mix, title: label, alt: label });
+    markers.set(`${list[0].lat.toFixed(4)},${list[0].lon.toFixed(4)}`, marker);
     const html = `<div class="pop"><h2>${esc(list[0].venue)}</h2><div class="count">${list.length} event${list.length > 1 ? 's' : ''} · <a class="sat" href="https://www.google.com/maps/@?api=1&amp;map_action=map&amp;center=${list[0].lat},${list[0].lon}&amp;zoom=18&amp;basemap=satellite" target="_blank" rel="noopener" title="Opens Google Maps satellite view; tilt it to see the building in 3D">Satellite view</a></div>${venuePhoto(list[0].venue)}<ul>${rows}</ul></div>`;
     return marker.on('click', () => phone() ? openSheet(html)
       : L.popup({ offset: [0, -icon.options.iconSize[1] / 2], autoPanPaddingTopLeft: pad().paddingTopLeft, autoPanPaddingBottomRight: [24, 24] })
@@ -219,6 +231,7 @@ function teamButtons() {
       setTeam(team === t ? null : t);
       render();
       if (layer.getLayers().length) map.flyToBounds(layer.getBounds(), { ...pad(), maxZoom: team ? 14 : 12 });
+      if (team && markers.size === 1) map.once('moveend', () => [...markers.values()][0].fire('click')); // one home venue: open it
     });
     return b;
   }));
@@ -232,13 +245,36 @@ document.querySelectorAll('.chip[data-type]').forEach((b) => b.addEventListener(
   render();
 }));
 monthSel.addEventListener('change', render);
-clearBtn.addEventListener('click', () => {
+function resetFilters() {
   types.add('music').add('sports');
   document.querySelectorAll('.chip[data-type]').forEach((b) => b.setAttribute('aria-pressed', 'true'));
   monthSel.value = ''; setTeam(null);
   render();
+}
+clearBtn.addEventListener('click', () => {
+  resetFilters();
   if (layer.getLayers().length) map.flyToBounds(layer.getBounds(), { ...pad(), maxZoom: 12 });
 });
+// "Show all" inside a popup. Capture phase: Leaflet stops clicks inside popups from bubbling.
+document.addEventListener('click', (e) => {
+  const b = e.target.closest?.('.showall'); if (!b) return;
+  b.closest('.pop').classList.add('all'); // hide, not remove: Leaflet treats clicks on detached nodes as map clicks and closes the popup
+}, true);
+
+// An event line in an Ask answer: zoom to its venue, open it, and point at the event.
+function showEvent(id) {
+  const e = events.find((x) => x.id === id); if (!e) return;
+  const key = `${e.lat.toFixed(4)},${e.lon.toFixed(4)}`;
+  const visible = types.has(e.type) && (!monthSel.value || e.date.startsWith(monthSel.value)) && (!team || teamOf(e) === team);
+  if (!visible) resetFilters(); // a filter hides it: show everything so the event is on the map
+  const m = markers.get(key); if (!m) return;
+  layer.zoomToShowLayer(m, () => {
+    m.fire('click');
+    const li = document.querySelector(`.pop [data-id="${CSS.escape(id)}"]`); if (!li) return;
+    li.closest('.pop').classList.add('all');
+    li.classList.add('hit'); li.scrollIntoView({ block: 'nearest' });
+  });
+}
 
 fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((data) => {
   events = data.events.filter((e) => e.date >= new Date().toLocaleDateString('en-CA')); // hide past events between refreshes
@@ -249,7 +285,7 @@ fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new E
   if (data.updated) document.getElementById('updated').textContent = `Updated ${new Date(data.updated).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}`;
   if (!events.length) showEmpty('No events loaded yet. They appear after the first data refresh.');
   teamButtons();
-  mountChat(document.querySelector('.panel'));
+  mountChat(document.querySelector('.panel'), undefined, showEvent);
   render();
   // Frame every venue once on load, clear of the filter panel.
   if (events.length) map.fitBounds(layer.getBounds(), { ...pad(), maxZoom: 12 });
