@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:03:26.237Z",
+ "updated": "2026-12-15T17:11:16.941Z",
  "events": [
   {
    "id": "vkc-118553-2026-12-15",
@@ -914,7 +914,7 @@
    "url": "https://www.visitkc.com/events/skerryvore/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–45"
+   "price": "$25–$45"
   },
   {
    "id": "vkc-122772-2027-01-24",
@@ -1009,7 +1009,7 @@
    "url": "https://www.visitkc.com/events/gravity/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–47"
+   "price": "$25–$47"
   },
   {
    "id": "vkc-99879-2027-01-30",
@@ -1103,7 +1103,7 @@
    "url": "https://www.visitkc.com/events/cantus-simple-gifts/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–47"
+   "price": "$25–$47"
   },
   {
    "id": "espn-401922938",
@@ -1174,7 +1174,7 @@
    "url": "https://www.visitkc.com/events/cultural-crossroads-dvorak-in-america/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–45"
+   "price": "$25–$45"
   },
   {
    "id": "espn-401922712",
@@ -1338,7 +1338,7 @@
    "url": "https://www.visitkc.com/events/rising-tide-the-crossroads-project/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–45"
+   "price": "$25–$45"
   },
   {
    "id": "espn-401905736",
@@ -1443,7 +1443,7 @@
    "url": "https://www.visitkc.com/events/marvel-studios-black-panther-in-concert-the-north-american-tour/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–60"
+   "price": "$25–$60"
   },
   {
    "id": "bottleneck-2253-2027-02-19",
@@ -1503,7 +1503,7 @@
    "url": "https://www.visitkc.com/events/chicken-wire-empire/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–45"
+   "price": "$25–$45"
   },
   {
    "id": "espn-401922753",
@@ -1522,7 +1522,7 @@
    "type": "music",
    "date": "2027-02-27",
    "time": "19:00",
-   "price": "$42.5–$67",
+   "price": "$42.50–$67",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1644,7 +1644,7 @@
    "url": "https://www.visitkc.com/events/winterlude-jazz-festival-featuring-mardi-gras-mambo-the-dirty-dozen-brass-band-with-nathan-the-zydeco-cha-chas/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–80"
+   "price": "$25–$80"
   },
   {
    "id": "vkc-99896-2027-03-06",
@@ -1692,7 +1692,7 @@
    "url": "https://www.visitkc.com/events/winterlude-jazz-festival-featuring-mardi-gras-mambo-the-dirty-dozen-brass-band-with-nathan-the-zydeco-cha-chas/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–80"
+   "price": "$25–$80"
   },
   {
    "id": "vkc-115506-2027-03-07",
@@ -1712,7 +1712,7 @@
    "type": "music",
    "date": "2027-03-07",
    "time": "18:30",
-   "price": "$29.5–$69.5",
+   "price": "$29.50–$69.50",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -1974,7 +1974,7 @@
    "type": "music",
    "date": "2027-03-27",
    "time": "19:30",
-   "price": "$29.5–$69.5",
+   "price": "$29.50–$69.50",
    "venue": "Folly Theater",
    "lat": 39.0997,
    "lon": -94.5867,
@@ -2058,7 +2058,7 @@
    "url": "https://www.visitkc.com/events/burn-the-floor-presents-maks-peta-live/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–60"
+   "price": "$25–$60"
   },
   {
    "id": "vkc-115525-2027-04-03",
@@ -2165,7 +2165,7 @@
    "url": "https://www.visitkc.com/events/the-electric-light-orchestra-experience-featuring-evil-woman-the-american-elo/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–47"
+   "price": "$25–$47"
   },
   {
    "id": "mlb-853547",
@@ -2350,7 +2350,7 @@
    "url": "https://www.visitkc.com/events/rodney-marsalis-with-bach-aria-soloists-from-bach-to-bernstein/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–60"
+   "price": "$25–$60"
   },
   {
    "id": "folly-9369-2027-04-18",
@@ -2676,7 +2676,7 @@
    "url": "https://www.visitkc.com/events/fanoos-ensemble/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–45"
+   "price": "$25–$45"
   },
   {
    "id": "mlb-853544",
@@ -2779,7 +2779,7 @@
    "url": "https://www.visitkc.com/events/kaira-ba/",
    "lat": 38.9252624,
    "lon": -94.7279145,
-   "price": "$25–45"
+   "price": "$25–$45"
   },
   {
    "id": "mlb-853532",
