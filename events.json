@@ -1,55 +1,8 @@
 {
- "updated": "2026-12-16T20:10:45.712Z",
+ "updated": "2026-12-17T17:04:44.006Z",
  "events": [
   {
-   "id": "vkc-118553-2026-12-16",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-16",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
-  },
-  {
-   "id": "espn-401906972",
-   "title": "Lindenwood Lions at Kansas Jayhawks",
-   "type": "sports",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401906972/lindenwood-kansas"
-  },
-  {
-   "id": "cda-367-2026-12-16-1905",
-   "title": "Kansas City Mavericks",
-   "type": "sports",
-   "date": "2026-12-16",
-   "time": "19:05",
-   "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
-  },
-  {
-   "id": "bottleneck-2268-2026-12-16",
-   "title": "The Elephant in the Room III: Big Bitches & a Christmas Tree",
-   "type": "music",
-   "date": "2026-12-16",
-   "time": "21:00",
-   "price": "$8",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/the-elephant-in-the-room-iii-big-bitches-a-christmas-tree/"
-  },
-  {
-   "id": "vkc-118593-2026-12-17",
+   "id": "vkc-118553-2026-12-17",
    "title": "Holiday Choirs",
    "type": "music",
    "date": "2026-12-17",
@@ -567,6 +520,18 @@
    "lat": 39.0335,
    "lon": -94.5786,
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921017/lincoln-mo-kansas-city"
+  },
+  {
+   "id": "bottleneck-2279-2026-12-30",
+   "title": "HOLE: An Open Show",
+   "type": "music",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "price": "$8",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/hole-an-open-show-15/"
   },
   {
    "id": "bottleneck-2200-2026-12-31",
@@ -2245,6 +2210,18 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$35 and up"
+  },
+  {
+   "id": "bottleneck-2275-2027-03-06",
+   "title": "Mdou Moctar (Solo)",
+   "type": "music",
+   "date": "2027-03-06",
+   "time": null,
+   "price": "$25–$30",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/mdou-moctar-solo/"
   },
   {
    "id": "vkc-99891-2027-03-06",
