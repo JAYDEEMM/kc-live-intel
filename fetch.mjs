@@ -286,7 +286,13 @@ async function visitKc(previous) {
     if (pg >= total || !(j.posts ?? []).length) break;
     await sleep(5000); // Visit KC's robots.txt asks for 5 seconds between requests
   }
-  return visitKcDetails(fromVisitKc(pages), previous);
+  return visitKcDetails(keepIds(fromVisitKc(pages), previous), previous);
+}
+
+// Visit KC sometimes renumbers a show's dates. Keep the id already published so shared links keep working.
+export function keepIds(events, previous) {
+  const old = new Map(previous.filter((e) => e.id.startsWith('vkc-') && e.url).map((e) => [`${e.url} ${e.date}`, e.id]));
+  return events.map((e) => ({ ...e, id: old.get(`${e.url} ${e.date}`) ?? e.id }));
 }
 
 // Website sources can break without warning. When one fails, keep its events from the last good run

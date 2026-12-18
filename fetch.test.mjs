@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
+import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, keepIds, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
 
 const tmEvent = {
   id: 'A1', name: 'Chiefs vs Broncos', url: 'https://tm.example/A1',
@@ -140,4 +140,11 @@ test('arena page price: only the structured price field, empty means none', () =
   assert.equal(arenaPagePrice('"availability": "https://schema.org/InStock",\n\t\t\t"price": "$15 donation at the door",'), '$15 donation at the door');
   assert.equal(arenaPagePrice('"price": "", "priceCurrency": "US" … Group Tickets Full Price $106.00 $96.00'), null);
   assert.equal(arenaPagePrice('donating $1 per ticket to charity'), null);
+});
+
+test('keepIds keeps the published Visit KC id when a show is renumbered', () => {
+  const url = 'https://www.visitkc.com/events/holiday-choirs/';
+  const previous = [{ id: 'vkc-118591-2026-12-16', url, date: '2026-12-16' }, { id: 'tmc-1-2026-12-16', url, date: '2026-12-16' }];
+  const fresh = [{ id: 'vkc-118553-2026-12-16', url, date: '2026-12-16' }, { id: 'vkc-118553-2026-12-17', url, date: '2026-12-17' }];
+  assert.deepEqual(keepIds(fresh, previous).map((e) => e.id), ['vkc-118591-2026-12-16', 'vkc-118553-2026-12-17']);
 });

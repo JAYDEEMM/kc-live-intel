@@ -94,6 +94,7 @@
   .list b { display: block; font-size: 14px; }
   .list small { color: var(--muted); }
   .list .v { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px; cursor: pointer; }
+  .list .share { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 2px; cursor: pointer; }
   .list .tag { color: var(--overlap); }
   .more-note { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
   .list a { flex: none; background: var(--music); color: #fff; text-decoration: none; font-weight: 700; font-size: 12px; padding: 7px 10px; border-radius: 8px; }
@@ -253,7 +254,7 @@ function render() {
   const clashing = new Set(pairs.flat());
   const sorted = shown.toSorted((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? '')));
   $('list').innerHTML = sorted.slice(0, 40).map((e) =>
-    `<li><div><time>${fmtDay(e.date)} · ${fmtTime(e.time)}${clashing.has(e) ? ' · <span class="tag">clash</span>' : ''}</time><b>${esc(e.title)}</b><small><button class="v" data-at="${e.lat},${e.lon}">${esc(e.venue)}</button>${e.price ? ` · ${esc(e.price)}` : ''}</small></div>${e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener" aria-label="Details: ${esc(e.title)}">Details</a>` : ''}</li>`).join('')
+    `<li><div><time>${fmtDay(e.date)} · ${fmtTime(e.time)}${clashing.has(e) ? ' · <span class="tag">clash</span>' : ''}</time><b>${esc(e.title)}</b><small><button class="v" data-at="${e.lat},${e.lon}">${esc(e.venue)}</button>${e.price ? ` · ${esc(e.price)}` : ''} · <button class="share" data-id="${esc(e.id)}" aria-label="Copy a link to ${esc(e.title)}">Copy link</button></small></div>${e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener" aria-label="Details: ${esc(e.title)}">Details</a>` : ''}</li>`).join('')
     + (sorted.length > 40 ? `<li class="more-note">Showing the first 40 of ${sorted.length}. Pick fewer days to see the rest.</li>` : '');
   draw();
 
@@ -445,7 +446,15 @@ function goClash(step) {
 $('busy').addEventListener('click', () => goClash(1));
 $('prevBusy').addEventListener('click', () => goClash(-1));
 
-// An event line in an Ask answer (or a single-venue team): show that day, fly to the venue, open its card.
+// Shareable event links: #e=<event id>.
+document.addEventListener('click', async (ev) => {
+  const b = ev.target.closest?.('.share'); if (!b) return;
+  const url = `${location.origin}${location.pathname}#e=${encodeURIComponent(b.dataset.id)}`;
+  history.replaceState(null, '', url);
+  try { await navigator.clipboard.writeText(url); b.textContent = 'Link copied'; } catch { b.textContent = 'Link is in the address bar'; }
+}, true);
+
+// An event line in an Ask answer, a shared link (or a single-venue team): show that day, fly to the venue, open its card.
 function openVenueAt(lon, lat) {
   map.flyTo({ center: [lon, lat], zoom: 14.4, pitch: 60, bearing: -30, padding: pad(), duration: reduceMotion ? 0 : 2200 });
   map.once('moveend', () => {
@@ -474,6 +483,8 @@ fetch('events.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new E
   teamButtons(); mountChat(document.querySelector('.top'), () => map.setPadding(pad()), showEvent); map.setPadding(pad()); // the team row makes the panel taller
   render(); updateBusy();
   if (!events.length) note('No events loaded yet. They appear after the first data refresh.');
+  const linked = new URLSearchParams(location.hash.slice(1)).get('e');
+  if (linked) events.some((x) => x.id === linked) ? showEvent(linked) : note('That shared event is no longer listed. It may have passed or been taken down.');
 }).catch(() => note('Could not load events. Try reloading the page.'));
 
 function note(msg) { const el = document.createElement('p'); el.className = 'glass note'; el.textContent = msg; document.body.append(el); }
