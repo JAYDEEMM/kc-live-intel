@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:37:39.901Z",
+ "updated": "2026-12-18T18:31:05.390Z",
  "events": [
   {
    "id": "vkc-118553-2026-12-18",
@@ -1240,18 +1240,6 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922699/oklahoma-st-kansas"
   },
   {
-   "id": "vkc-115471-2027-01-30",
-   "title": "The Kansas City Symphony Presents: Harry Potter and the Prisoner of Azkaban in Concert",
-   "type": "music",
-   "date": "2027-01-30",
-   "time": "14:00",
-   "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-harry-potter-and-the-prisoner-of-azkaban-in-concert/",
-   "lat": 39.093669,
-   "lon": -94.588689,
-   "price": "$61 and up"
-  },
-  {
    "id": "vkc-115473-2027-01-30",
    "title": "The Kansas City Symphony Presents: Harry Potter and the Prisoner of Azkaban in Concert",
    "type": "music",
@@ -1877,6 +1865,18 @@
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/jonathan-richman-live-on-stage/"
+  },
+  {
+   "id": "cda-389-2027-02-24-1830",
+   "title": "All Elite Wrestling presents Dynamite",
+   "type": "music",
+   "date": "2027-02-24",
+   "time": "18:30",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.03986,
+   "lon": -94.3575,
+   "url": "https://www.cabledahmerarena.com/events/detail/aew2027",
+   "price": null
   },
   {
    "id": "tmc-2169-2027-02-26-1930",
