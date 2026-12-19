@@ -1,126 +1,6 @@
 {
- "updated": "2026-12-18T18:31:05.390Z",
+ "updated": "2026-12-19T15:42:17.645Z",
  "events": [
-  {
-   "id": "vkc-118553-2026-12-18",
-   "title": "Holiday Choirs",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": null,
-   "venue": "Crown Center",
-   "url": "https://www.visitkc.com/events/holiday-choirs/",
-   "lat": 39.08243,
-   "lon": -94.582573,
-   "price": "Free"
-  },
-  {
-   "id": "vkc-121571-2026-12-18",
-   "title": "Artist Performing Live: KATE COSENTINO | Spirit and Song",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "venue": "Zhou B Art Center Kansas City",
-   "url": "https://www.visitkc.com/events/artist-performing-live-kate-cosentino-spirit-and-song/",
-   "lat": 39.0909943,
-   "lon": -94.5607455,
-   "price": "$10–$20 (5$ off if you bring a friend)"
-  },
-  {
-   "id": "tmc-2144-2026-12-18-1800",
-   "title": "2026 Hall of Fame Classic",
-   "type": "sports",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/hof2026",
-   "price": null
-  },
-  {
-   "id": "vkc-120072-2026-12-18",
-   "title": "Jazz Night at Bourgmont Winery",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": "18:30",
-   "venue": "Bourgmont Winery",
-   "url": "https://www.visitkc.com/events/jazz-night-at-bourgmont-winery/",
-   "lat": 38.7588341,
-   "lon": -94.7179041,
-   "price": "Free"
-  },
-  {
-   "id": "granada-1351-2026-12-18",
-   "title": "Rock the Halls",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "price": "$10",
-   "venue": "The Granada",
-   "lat": 38.9617,
-   "lon": -95.2361,
-   "url": "https://thegranada.com/event/rock-the-halls/"
-  },
-  {
-   "id": "folly-9455-2026-12-18",
-   "title": "Chorus Kansas City – The Gifts We Cannot Unwrap",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "price": "$10–$40",
-   "venue": "Folly Theater",
-   "lat": 39.0997,
-   "lon": -94.5867,
-   "url": "https://follytheater.org/event/chorus-kansas-city-the-gifts-we-cannot-unwrap/"
-  },
-  {
-   "id": "vkc-109236-2026-12-18",
-   "title": "Christmas Festival with The Kansas City Symphony",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/christmas-festival-with-the-kansas-city-symphony/",
-   "lat": 39.093669,
-   "lon": -94.588689,
-   "price": "$45"
-  },
-  {
-   "id": "cda-367-2026-12-18-1905",
-   "title": "Kansas City Mavericks",
-   "type": "sports",
-   "date": "2026-12-18",
-   "time": "19:05",
-   "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
-  },
-  {
-   "id": "bottleneck-2144-2026-12-18",
-   "title": "PlayDead – Grateful Holiday Jam",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": "20:30",
-   "price": "$15–$20",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/playdead-grateful-holiday-jam/"
-  },
-  {
-   "id": "vkc-111453-2026-12-18",
-   "title": "SIDEQUEST",
-   "type": "music",
-   "date": "2026-12-18",
-   "time": "22:00",
-   "venue": "Mosaic Ultra Lounge",
-   "url": "https://www.visitkc.com/events/sidequest/",
-   "lat": 39.09781,
-   "lon": -94.582172,
-   "price": null
-  },
   {
    "id": "vkc-99978-2026-12-19",
    "title": "Free Open Jam Hosted by Billy Ebeling",
@@ -692,6 +572,18 @@
    "lat": 39.0909943,
    "lon": -94.5607455,
    "price": "$10"
+  },
+  {
+   "id": "vkc-123547-2027-01-15",
+   "title": "Blues Kitchen Live! – The Genius of Leadbelly",
+   "type": "music",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "venue": "Center For Recorded Music / The Listyning Room",
+   "url": "https://www.visitkc.com/events/blues-kitchen-live-the-genius-of-leadbelly/",
+   "lat": 38.9577562,
+   "lon": -94.6266724,
+   "price": "$20; $10 under 21"
   },
   {
    "id": "cda-367-2027-01-15-1905",
@@ -1936,6 +1828,18 @@
    "lat": 39.0997,
    "lon": -94.5867,
    "url": "https://follytheater.org/event/grand-kyiv-ballet/"
+  },
+  {
+   "id": "bottleneck-2285-2027-02-27",
+   "title": "Preacher’s Daughters: Ethel vs. Lisbeth Dance Party",
+   "type": "music",
+   "date": "2027-02-27",
+   "time": "21:00",
+   "price": "$20–$25",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/preachers-daughters-ethel-vs-lisbeth-dance-party/"
   },
   {
    "id": "espn-401922999",
