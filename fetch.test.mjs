@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, keepIds, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
+import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, keepIds, starlightSeason, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
 
 const tmEvent = {
   id: 'A1', name: 'Chiefs vs Broncos', url: 'https://tm.example/A1',
@@ -147,4 +147,14 @@ test('keepIds keeps the published Visit KC id when a show is renumbered', () => 
   const previous = [{ id: 'vkc-118591-2026-12-16', url, date: '2026-12-16' }, { id: 'tmc-1-2026-12-16', url, date: '2026-12-16' }];
   const fresh = [{ id: 'vkc-118553-2026-12-16', url, date: '2026-12-16' }, { id: 'vkc-118553-2026-12-17', url, date: '2026-12-17' }];
   assert.deepEqual(keepIds(fresh, previous).map((e) => e.id), ['vkc-118591-2026-12-16', 'vkc-118553-2026-12-17']);
+});
+
+test('starlightSeason lists 8 performances a show, matinees on the weekend', () => {
+  const s = starlightSeason();
+  assert.equal(s.length, 32);
+  const wiz = s.filter((e) => e.title === 'The Wiz').map((e) => `${e.date} ${e.time}`);
+  assert.deepEqual(wiz, ['2027-06-15 20:00', '2027-06-16 20:00', '2027-06-17 20:00', '2027-06-18 20:00',
+    '2027-06-19 14:00', '2027-06-19 20:00', '2027-06-20 14:00', '2027-06-20 20:00']);
+  assert.equal(s.filter((e) => e.title === '& Juliet').at(-1).date, '2027-10-03');
+  assert.equal(new Set(s.map((e) => e.id)).size, 32);
 });

@@ -17,12 +17,12 @@ export const teamOf = (e) => (e.type === 'sports' && TEAMS.find((t) => t.match.t
 // Only teams with at least one event get a button.
 export const teamsIn = (events) => TEAMS.filter((t) => events.some((e) => teamOf(e) === t));
 
-// What the data covers, said plainly: Starlight, Azura and other venues without a readable calendar need Ticketmaster/SeatGeek, which aren't connected yet.
+// What the data covers, said plainly: Azura and other venues without a readable calendar need Ticketmaster/SeatGeek, which aren't connected yet.
 export function coverage(events) {
   if (!events.length) return '';
   const teams = teamsIn(events).length;
   const last = new Date(events.at(-1).date + 'T12:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
-  return `Covers ${teams} KC-area team${teams === 1 ? '' : 's'} and local concert venues through ${last}, from MLB, ESPN, Visit KC and venue sites. Starlight, Azura and some other big venues aren't listed yet.`;
+  return `Covers ${teams} KC-area team${teams === 1 ? '' : 's'} and local concert venues through ${last}, from MLB, ESPN, Visit KC and venue sites. Azura and some other big venues aren't listed yet.`;
 }
 
 // Button with the team's logo; falls back to the two-color dot if there is no logo or it fails to load.

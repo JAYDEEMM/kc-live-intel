@@ -151,6 +151,24 @@ export function fromTribe(e, feed) {
 // T-Mobile Center and Cable Dahmer Arena publish a month calendar as JSON at /events/calendar/YYYY/M (robots.txt allows it).
 // shortcut: categories are mapped by hand; T-Mobile Center files some concerts under "Other" (5) and Cable Dahmer's
 // "Live Entertainment" (1) includes comedy, which shows as a concert. Re-check the lists if a site changes its categories.
+// Starlight's 2027 Broadway season, typed in from its announcement: its site refuses our fetcher.
+// Every show runs Tuesday to Sunday, nightly plus 2 PM on Saturday and Sunday.
+// shortcut: hand-entered, so date changes won't show up; switch to a feed if Starlight's site allows us in.
+const STARLIGHT_URL = 'https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city';
+const STARLIGHT_2027 = [
+  ['the-wiz', 'The Wiz', '2027-06-15', '20:00'],
+  ['les-miserables', 'Les Misérables', '2027-07-06', '20:00'],
+  ['mary-poppins', "Disney's Mary Poppins", '2027-08-03', '20:00'],
+  ['and-juliet', '& Juliet', '2027-09-28', '19:30'],
+];
+export function starlightSeason() {
+  return STARLIGHT_2027.flatMap(([slug, title, opening, night]) => Array.from({ length: 6 }, (_, i) => {
+    const date = new Date(Date.parse(`${opening}T12:00Z`) + i * 864e5).toISOString().slice(0, 10);
+    return [...(i >= 4 ? ['14:00'] : []), night].map((time) => ({ id: `star-${slug}-${date}-${time.replace(':', '')}`, title, type: 'music',
+      date, time, venue: 'Starlight Theatre', lat: 39.006964, lon: -94.531507, url: STARLIGHT_URL }));
+  }).flat());
+}
+
 const ARENA_FEEDS = [
   { id: 'tmc', site: 'https://www.t-mobilecenter.com', venue: 'T-Mobile Center', lat: 39.097171, lon: -94.581025, music: ['3', '4', '5'], sports: ['2'] },
   { id: 'cda', site: 'https://www.cabledahmerarena.com', venue: 'Cable Dahmer Arena', lat: 39.03986, lon: -94.3575, music: ['1'], sports: ['3', '4', '5'] },
@@ -369,6 +387,7 @@ async function main() {
   const venues = [];
   for (const feed of VENUE_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => venueFeed(feed, today), previous));
   for (const feed of ARENA_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => arenaFeed(feed, today), previous));
+  venues.push(...starlightSeason());
   const vkc = await soft('Visit KC', 'vkc-', () => visitKc(previous), previous);
   // Venue feeds before Visit KC: they carry show times, Visit KC doesn't.
   const events = merge(tm, sg, sports, venues, vkc).filter((e) => e.date >= today && e.date <= '2027-12-31');
