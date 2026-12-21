@@ -3,7 +3,7 @@
 // logo: path on ESPN's logo CDN (the same service the schedules come from), fetched resized to 48 px.
 export const TEAMS = [
   { id: 'chiefs', name: 'Chiefs', colors: ['#E31837', '#FFB81C'], logo: 'nfl/500/kc', match: /\bChiefs\b/ },
-  { id: 'royals', name: 'Royals', colors: ['#004687', '#BD9B60'], logo: 'mlb/500/kc', match: /\bRoyals\b/ },
+  { id: 'royals', name: 'Royals', colors: ['#004687', '#BD9B60'], logo: 'mlb/500/kc', match: /(?<!Utah )\bRoyals\b/ }, // not the NWSL's Utah Royals, who visit the Current
   { id: 'sporting', name: 'Sporting KC', colors: ['#91B0D5', '#002F65'], logo: 'soccer/500/186', match: /\bSporting (KC|Kansas City)\b/ },
   { id: 'current', name: 'KC Current', colors: ['#62CBC9', '#CF3339'], logo: 'soccer/500/20907', match: /\b(KC|Kansas City) Current\b/ },
   // shortcut: ECHL colors from memory and no ESPN logo; their home games come from the Cable Dahmer Arena calendar.

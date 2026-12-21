@@ -210,6 +210,17 @@
    "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
   },
   {
+   "id": "web-vancouver-whitecaps-fc-at-sporting-kansa-2027-02-27",
+   "title": "Vancouver Whitecaps FC at Sporting Kansas City",
+   "type": "sports",
+   "date": "2027-02-27",
+   "time": "15:00",
+   "venue": "Sporting Park",
+   "lat": 39.121644,
+   "lon": -94.823352,
+   "url": "https://www.sportingkc.com/news/mls-announces-2027-sprint-season-schedule"
+  },
+  {
    "id": "web-boop-the-musical-2027-03-02",
    "title": "Boop! The Musical",
    "type": "music",
@@ -265,6 +276,17 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
+   "id": "web-minnesota-united-fc-at-sporting-kansas-c-2027-03-06",
+   "title": "Minnesota United FC at Sporting Kansas City",
+   "type": "sports",
+   "date": "2027-03-06",
+   "time": "19:00",
+   "venue": "Sporting Park",
+   "lat": 39.121644,
+   "lon": -94.823352,
+   "url": "https://www.sportingkc.com/news/mls-announces-2027-sprint-season-schedule"
+  },
+  {
    "id": "web-boop-the-musical-2027-03-07",
    "title": "Boop! The Musical",
    "type": "music",
@@ -274,6 +296,50 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "web-orlando-pride-at-kansas-city-current-2027-03-13",
+   "title": "Orlando Pride at Kansas City Current",
+   "type": "sports",
+   "date": "2027-03-13",
+   "time": "11:30",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
+   "id": "web-denver-summit-fc-at-kansas-city-current-2027-03-19",
+   "title": "Denver Summit FC at Kansas City Current",
+   "type": "sports",
+   "date": "2027-03-19",
+   "time": "19:00",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
+   "id": "web-san-jose-earthquakes-at-sporting-kansas--2027-03-20",
+   "title": "San Jose Earthquakes at Sporting Kansas City",
+   "type": "sports",
+   "date": "2027-03-20",
+   "time": "19:00",
+   "venue": "Sporting Park",
+   "lat": 39.121644,
+   "lon": -94.823352,
+   "url": "https://www.sportingkc.com/news/mls-announces-2027-sprint-season-schedule"
+  },
+  {
+   "id": "web-la-galaxy-at-sporting-kansas-city-2027-03-27",
+   "title": "LA Galaxy at Sporting Kansas City",
+   "type": "sports",
+   "date": "2027-03-27",
+   "time": "14:00",
+   "venue": "Sporting Park",
+   "lat": 39.121644,
+   "lon": -94.823352,
+   "url": "https://www.sportingkc.com/news/mls-announces-2027-sprint-season-schedule"
   },
   {
    "id": "web-water-for-elephants-2027-03-30",
@@ -320,6 +386,17 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
+   "id": "web-racing-louisville-fc-at-kansas-city-curr-2027-04-02",
+   "title": "Racing Louisville FC at Kansas City Current",
+   "type": "sports",
+   "date": "2027-04-02",
+   "time": "19:00",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
    "id": "web-water-for-elephants-2027-04-03",
    "title": "Water for Elephants",
    "type": "music",
@@ -329,6 +406,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "web-st-louis-city-sc-at-sporting-kansas-city-2027-04-03",
+   "title": "St. Louis CITY SC at Sporting Kansas City",
+   "type": "sports",
+   "date": "2027-04-03",
+   "time": "19:00",
+   "venue": "Sporting Park",
+   "lat": 39.121644,
+   "lon": -94.823352,
+   "url": "https://www.sportingkc.com/news/mls-announces-2027-sprint-season-schedule"
   },
   {
    "id": "web-water-for-elephants-2027-04-04",
@@ -342,6 +430,17 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
+   "id": "web-fc-dallas-at-sporting-kansas-city-2027-04-21",
+   "title": "FC Dallas at Sporting Kansas City",
+   "type": "sports",
+   "date": "2027-04-21",
+   "time": "19:00",
+   "venue": "Sporting Park",
+   "lat": 39.121644,
+   "lon": -94.823352,
+   "url": "https://www.sportingkc.com/news/mls-announces-2027-sprint-season-schedule"
+  },
+  {
    "id": "web-james-taylor-2027-04-27",
    "title": "James Taylor",
    "type": "music",
@@ -351,6 +450,83 @@
    "lat": 39.16247,
    "lon": -94.652326,
    "url": "https://www.yahoo.com/entertainment/music/concerts/articles/james-taylor-announces-kansas-city-173052441.html"
+  },
+  {
+   "id": "web-portland-thorns-at-kansas-city-current-2027-05-01",
+   "title": "Portland Thorns at Kansas City Current",
+   "type": "sports",
+   "date": "2027-05-01",
+   "time": "12:00",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
+   "id": "web-portland-timbers-at-sporting-kansas-city-2027-05-01",
+   "title": "Portland Timbers at Sporting Kansas City",
+   "type": "sports",
+   "date": "2027-05-01",
+   "time": "19:00",
+   "venue": "Sporting Park",
+   "lat": 39.121644,
+   "lon": -94.823352,
+   "url": "https://www.sportingkc.com/news/mls-announces-2027-sprint-season-schedule"
+  },
+  {
+   "id": "web-boston-legacy-fc-at-kansas-city-current-2027-05-04",
+   "title": "Boston Legacy FC at Kansas City Current",
+   "type": "sports",
+   "date": "2027-05-04",
+   "time": "19:00",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
+   "id": "web-arca-menards-series-2027-05-07",
+   "title": "ARCA Menards Series",
+   "type": "sports",
+   "date": "2027-05-07",
+   "time": null,
+   "venue": "Kansas Speedway",
+   "lat": 39.115812,
+   "lon": -94.830605,
+   "url": "https://www.kansasspeedway.com/calendar"
+  },
+  {
+   "id": "web-nascar-truck-series-and-indycar-doublehe-2027-05-08",
+   "title": "NASCAR Truck Series and IndyCar doubleheader",
+   "type": "sports",
+   "date": "2027-05-08",
+   "time": null,
+   "venue": "Kansas Speedway",
+   "lat": 39.115812,
+   "lon": -94.830605,
+   "url": "https://www.kansasspeedway.com/calendar"
+  },
+  {
+   "id": "web-nascar-cup-series-adventhealth-400-2027-05-09",
+   "title": "NASCAR Cup Series: AdventHealth 400",
+   "type": "sports",
+   "date": "2027-05-09",
+   "time": null,
+   "venue": "Kansas Speedway",
+   "lat": 39.115812,
+   "lon": -94.830605,
+   "url": "https://www.kansasspeedway.com/calendar"
+  },
+  {
+   "id": "web-san-diego-wave-fc-at-kansas-city-current-2027-05-09",
+   "title": "San Diego Wave FC at Kansas City Current",
+   "type": "sports",
+   "date": "2027-05-09",
+   "time": "11:30",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
   },
   {
    "id": "web-buena-vista-social-club-2027-05-11",
@@ -441,6 +617,17 @@
    "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
   },
   {
+   "id": "web-houston-dash-at-kansas-city-current-2027-05-28",
+   "title": "Houston Dash at Kansas City Current",
+   "type": "sports",
+   "date": "2027-05-28",
+   "time": "19:00",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
    "id": "web-metallica-m72-world-tour-2027-05-29",
    "title": "Metallica M72 World Tour",
    "type": "music",
@@ -463,6 +650,17 @@
    "url": "https://www.kctv5.com/2026/12/08/new-lawn-pass-option-offered-morton-amphitheaters-2027-concert-season"
   },
   {
+   "id": "web-north-carolina-courage-at-kansas-city-cu-2027-06-01",
+   "title": "North Carolina Courage at Kansas City Current",
+   "type": "sports",
+   "date": "2027-06-01",
+   "time": "18:30",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
    "id": "web-deftones-north-american-tour-2027-2027-06-02",
    "title": "Deftones - North American Tour 2027",
    "type": "music",
@@ -472,6 +670,17 @@
    "lat": 39.16247,
    "lon": -94.652326,
    "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
+  },
+  {
+   "id": "web-bay-fc-at-kansas-city-current-2027-06-05",
+   "title": "Bay FC at Kansas City Current",
+   "type": "sports",
+   "date": "2027-06-05",
+   "time": "15:00",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
   },
   {
    "id": "web-creed-with-shinedown-2027-06-09",
@@ -573,6 +782,17 @@
    "url": "https://www.kshb.com/news/local-news/kenny-chesney-to-take-over-kansas-citys-arrowhead-stadium-in-summer-2027"
   },
   {
+   "id": "web-washington-spirit-at-kansas-city-current-2027-08-07",
+   "title": "Washington Spirit at Kansas City Current",
+   "type": "sports",
+   "date": "2027-08-07",
+   "time": null,
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
    "id": "web-fall-out-boy-2027-08-07",
    "title": "Fall Out Boy",
    "type": "music",
@@ -584,6 +804,17 @@
    "url": "https://www.kmbc.com/article/fall-out-boy-kansas-city-morton-amphitheater-2027-tour/74378386"
   },
   {
+   "id": "web-angel-city-fc-at-kansas-city-current-2027-09-04",
+   "title": "Angel City FC at Kansas City Current",
+   "type": "sports",
+   "date": "2027-09-04",
+   "time": "17:30",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
    "id": "web-gabriel-fluffy-iglesias-jeff-dunham-2027-09-04",
    "title": "Gabriel \"Fluffy\" Iglesias & Jeff Dunham",
    "type": "music",
@@ -593,6 +824,83 @@
    "lat": 39.16247,
    "lon": -94.652326,
    "url": "https://www.ticketmaster.com/morton-amphitheater-tickets-kansas-city/venue/270560"
+  },
+  {
+   "id": "web-seattle-reign-fc-at-kansas-city-current-2027-09-11",
+   "title": "Seattle Reign FC at Kansas City Current",
+   "type": "sports",
+   "date": "2027-09-11",
+   "time": "17:30",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
+   "id": "web-chicago-stars-fc-at-kansas-city-current-2027-09-18",
+   "title": "Chicago Stars FC at Kansas City Current",
+   "type": "sports",
+   "date": "2027-09-18",
+   "time": "17:30",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
+   "id": "web-arca-menards-series-and-nascar-truck-ser-2027-10-01",
+   "title": "ARCA Menards Series and NASCAR Truck Series",
+   "type": "sports",
+   "date": "2027-10-01",
+   "time": null,
+   "venue": "Kansas Speedway",
+   "lat": 39.115812,
+   "lon": -94.830605,
+   "url": "https://www.kansasspeedway.com/calendar"
+  },
+  {
+   "id": "web-utah-royals-fc-at-kansas-city-current-2027-10-01",
+   "title": "Utah Royals FC at Kansas City Current",
+   "type": "sports",
+   "date": "2027-10-01",
+   "time": "19:00",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
+  },
+  {
+   "id": "web-nascar-o-reilly-auto-parts-series-2027-10-02",
+   "title": "NASCAR O'Reilly Auto Parts Series",
+   "type": "sports",
+   "date": "2027-10-02",
+   "time": null,
+   "venue": "Kansas Speedway",
+   "lat": 39.115812,
+   "lon": -94.830605,
+   "url": "https://www.kansasspeedway.com/calendar"
+  },
+  {
+   "id": "web-nascar-cup-series-chase-race-2027-10-03",
+   "title": "NASCAR Cup Series Chase race",
+   "type": "sports",
+   "date": "2027-10-03",
+   "time": null,
+   "venue": "Kansas Speedway",
+   "lat": 39.115812,
+   "lon": -94.830605,
+   "url": "https://www.kansasspeedway.com/calendar"
+  },
+  {
+   "id": "web-gotham-fc-at-kansas-city-current-2027-10-23",
+   "title": "Gotham FC at Kansas City Current",
+   "type": "sports",
+   "date": "2027-10-23",
+   "time": "17:30",
+   "venue": "CPKC Stadium",
+   "lat": 39.119379,
+   "lon": -94.566591,
+   "url": "https://www.kansascitycurrent.com/news/kansas-city-current-nwsl-unveils-2027-regular-season-schedul"
   }
  ],
  "skip": [

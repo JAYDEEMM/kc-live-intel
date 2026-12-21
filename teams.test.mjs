@@ -34,3 +34,8 @@ test('coverage line counts teams and names the last month', () => {
   assert.match(coverage(ev), /^Covers 1 KC-area team and local concert venues through Sep 2027,/);
   assert.equal(coverage([]), '');
 });
+
+test('the Utah Royals at the Current count as a Current game, not a Royals game', () => {
+  assert.equal(teamOf({ type: 'sports', title: 'Utah Royals FC at Kansas City Current' })?.id, 'current');
+  assert.equal(teamOf({ type: 'sports', title: 'Detroit Tigers at Kansas City Royals' })?.id, 'royals');
+});
