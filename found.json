@@ -408,6 +408,17 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
+   "id": "web-luke-combs-2027-05-15",
+   "title": "Luke Combs",
+   "type": "music",
+   "date": "2027-05-15",
+   "time": null,
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "lat": 39.0489,
+   "lon": -94.4839,
+   "url": "https://www.kctv5.com/2026/08/13/luke-combs-set-bring-my-kinda-saturday-night-tour-arrowhead-stadium-2027"
+  },
+  {
    "id": "web-buena-vista-social-club-2027-05-16",
    "title": "Buena Vista Social Club",
    "type": "music",
@@ -423,7 +434,7 @@
    "title": "Matchbox Twenty - 30",
    "type": "music",
    "date": "2027-05-20",
-   "time": null,
+   "time": "19:30",
    "venue": "Morton Amphitheater",
    "lat": 39.16247,
    "lon": -94.652326,
@@ -434,22 +445,55 @@
    "title": "Metallica M72 World Tour",
    "type": "music",
    "date": "2027-05-29",
-   "time": null,
+   "time": "18:00",
    "venue": "GEHA Field at Arrowhead Stadium",
    "lat": 39.0489,
    "lon": -94.4839,
    "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
   },
   {
+   "id": "web-megadeth-2027-05-31",
+   "title": "Megadeth",
+   "type": "music",
+   "date": "2027-05-31",
+   "time": "19:00",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.kctv5.com/2026/12/08/new-lawn-pass-option-offered-morton-amphitheaters-2027-concert-season"
+  },
+  {
    "id": "web-deftones-north-american-tour-2027-2027-06-02",
    "title": "Deftones - North American Tour 2027",
    "type": "music",
    "date": "2027-06-02",
-   "time": null,
+   "time": "19:00",
    "venue": "Morton Amphitheater",
    "lat": 39.16247,
    "lon": -94.652326,
    "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
+  },
+  {
+   "id": "web-creed-with-shinedown-2027-06-09",
+   "title": "Creed with Shinedown",
+   "type": "music",
+   "date": "2027-06-09",
+   "time": "19:00",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/creed-shinedown-third-eye-blind-163433241.html"
+  },
+  {
+   "id": "web-third-eye-blind-311-2027-06-26",
+   "title": "Third Eye Blind & 311",
+   "type": "music",
+   "date": "2027-06-26",
+   "time": "18:15",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.kctv5.com/2026/12/08/new-lawn-pass-option-offered-morton-amphitheaters-2027-concert-season"
   },
   {
    "id": "web-harry-potter-and-the-cursed-child-2027-07-13",
@@ -527,6 +571,28 @@
    "lat": 39.0489,
    "lon": -94.4839,
    "url": "https://www.kshb.com/news/local-news/kenny-chesney-to-take-over-kansas-citys-arrowhead-stadium-in-summer-2027"
+  },
+  {
+   "id": "web-fall-out-boy-2027-08-07",
+   "title": "Fall Out Boy",
+   "type": "music",
+   "date": "2027-08-07",
+   "time": "17:30",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.kmbc.com/article/fall-out-boy-kansas-city-morton-amphitheater-2027-tour/74378386"
+  },
+  {
+   "id": "web-gabriel-fluffy-iglesias-jeff-dunham-2027-09-04",
+   "title": "Gabriel \"Fluffy\" Iglesias & Jeff Dunham",
+   "type": "music",
+   "date": "2027-09-04",
+   "time": "19:30",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.ticketmaster.com/morton-amphitheater-tickets-kansas-city/venue/270560"
   }
  ],
  "skip": [
