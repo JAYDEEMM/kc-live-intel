@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:46:02.576Z",
+ "updated": "2026-12-21T22:50:35.216Z",
  "events": [
   {
    "id": "espn-401921016",
@@ -3725,6 +3725,17 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
+   "id": "web-luke-combs-2027-05-15",
+   "title": "Luke Combs",
+   "type": "music",
+   "date": "2027-05-15",
+   "time": null,
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "lat": 39.0489,
+   "lon": -94.4839,
+   "url": "https://www.kctv5.com/2026/08/13/luke-combs-set-bring-my-kinda-saturday-night-tour-arrowhead-stadium-2027"
+  },
+  {
    "id": "web-buena-vista-social-club-2027-05-16",
    "title": "Buena Vista Social Club",
    "type": "music",
@@ -3782,17 +3793,6 @@
    "price": null
   },
   {
-   "id": "web-matchbox-twenty-30-2027-05-20",
-   "title": "Matchbox Twenty - 30",
-   "type": "music",
-   "date": "2027-05-20",
-   "time": null,
-   "venue": "Morton Amphitheater",
-   "lat": 39.16247,
-   "lon": -94.652326,
-   "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
-  },
-  {
    "id": "mlb-853524",
    "title": "Washington Nationals at Kansas City Royals",
    "type": "sports",
@@ -3802,6 +3802,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853524"
+  },
+  {
+   "id": "web-matchbox-twenty-30-2027-05-20",
+   "title": "Matchbox Twenty - 30",
+   "type": "music",
+   "date": "2027-05-20",
+   "time": "19:30",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
   },
   {
    "id": "mlb-853522",
@@ -3889,7 +3900,7 @@
    "title": "Metallica M72 World Tour",
    "type": "music",
    "date": "2027-05-29",
-   "time": null,
+   "time": "18:00",
    "venue": "GEHA Field at Arrowhead Stadium",
    "lat": 39.0489,
    "lon": -94.4839,
@@ -3908,11 +3919,22 @@
    "url": "https://thegranada.com/event/tx2/"
   },
   {
+   "id": "web-megadeth-2027-05-31",
+   "title": "Megadeth",
+   "type": "music",
+   "date": "2027-05-31",
+   "time": "19:00",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.kctv5.com/2026/12/08/new-lawn-pass-option-offered-morton-amphitheaters-2027-concert-season"
+  },
+  {
    "id": "web-deftones-north-american-tour-2027-2027-06-02",
    "title": "Deftones - North American Tour 2027",
    "type": "music",
    "date": "2027-06-02",
-   "time": null,
+   "time": "19:00",
    "venue": "Morton Amphitheater",
    "lat": 39.16247,
    "lon": -94.652326,
@@ -4043,6 +4065,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853531"
+  },
+  {
+   "id": "web-creed-with-shinedown-2027-06-09",
+   "title": "Creed with Shinedown",
+   "type": "music",
+   "date": "2027-06-09",
+   "time": "19:00",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/creed-shinedown-third-eye-blind-163433241.html"
   },
   {
    "id": "bottleneck-2126-2027-06-10",
@@ -4209,6 +4242,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853517"
+  },
+  {
+   "id": "web-third-eye-blind-311-2027-06-26",
+   "title": "Third Eye Blind & 311",
+   "type": "music",
+   "date": "2027-06-26",
+   "time": "18:15",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.kctv5.com/2026/12/08/new-lawn-pass-option-offered-morton-amphitheaters-2027-concert-season"
   },
   {
    "id": "mlb-853508",
@@ -4675,6 +4719,17 @@
    "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
   },
   {
+   "id": "web-fall-out-boy-2027-08-07",
+   "title": "Fall Out Boy",
+   "type": "music",
+   "date": "2027-08-07",
+   "time": "17:30",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.kmbc.com/article/fall-out-boy-kansas-city-morton-amphitheater-2027-tour/74378386"
+  },
+  {
    "id": "star-mary-poppins-2027-08-07-2000",
    "title": "Disney's Mary Poppins",
    "type": "music",
@@ -4828,6 +4883,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853490"
+  },
+  {
+   "id": "web-gabriel-fluffy-iglesias-jeff-dunham-2027-09-04",
+   "title": "Gabriel \"Fluffy\" Iglesias & Jeff Dunham",
+   "type": "music",
+   "date": "2027-09-04",
+   "time": "19:30",
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.ticketmaster.com/morton-amphitheater-tickets-kansas-city/venue/270560"
   },
   {
    "id": "mlb-853480",
