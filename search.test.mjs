@@ -40,5 +40,8 @@ test('check spreads a run over each night, without times', () => {
   assert.deepEqual(check({ title: 'The Outsiders', venue: 'Music Hall', date: '2027-02-16', end: '2027-02-25', source: 1 }, sources, today), []);
   const list = [{ url: 'https://www.kmbc.com/list', title: 'Broadway', content: `“The Bodyguard” at Kauffman Center — Jan. 5-10, 2027${' '.repeat(200)}“Six” at Music Hall — Jan. 26-31, 2027` }];
   assert.equal(check({ title: 'The Bodyguard', venue: 'Kauffman Center for the Performing Arts', date: '2027-01-05', end: '2027-01-10', source: 0 }, list, today).length, 6);
+  const [six] = check({ title: '“Six” at Music Hall', venue: 'Music Hall', date: '2027-01-26', end: '2027-01-31', source: 0 }, list, today);
+  assert.equal(six.title, 'Six');
+  assert.equal(six.id, 'web-six-2027-01-26');
   assert.deepEqual(check({ title: 'The Bodyguard', venue: 'Kauffman Center for the Performing Arts', date: '2027-01-26', source: 0 }, list, today), []);
 });

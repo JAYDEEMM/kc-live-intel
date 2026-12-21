@@ -69,7 +69,7 @@ export function check(find, sources, today) {
   const run = find.end != null && find.end !== find.date;
   if (run && !(valid(find.end) && find.end > find.date && find.end <= addDays(find.date, 31))) return [];
   // Venue and dates must sit beside the title: list pages put many shows' dates on one page.
-  const text = `${src.title}\n${src.content}`;
+  const text = `${src.title}\n${src.content}`.replace(/\*/g, ''); // pages can arrive as markdown: **“Six”**
   const lower = text.toLowerCase();
   let near = null;
   for (let i = lower.indexOf(title.toLowerCase()); i >= 0 && !near; i = lower.indexOf(title.toLowerCase(), i + 1)) {
@@ -77,11 +77,14 @@ export function check(find, sources, today) {
     if (venue.name.test(w) && dateInText(find.date, w) && (!run || endInText(find.date, find.end, w))) near = w;
   }
   if (!near) return [];
+  // List pages write '“Six” at Music Hall': keep the show's name for the map.
+  const at = title.match(/^(.*?)\s+at\s+(.*)$/i);
+  const name = (at && venue.name.test(at[2]) ? at[1] : title).replace(/[“”"]/g, '').trim() || title;
   const end = run ? find.end : find.date;
   const time = run ? null : timeInText(find.time, near); // a run's page rarely gives each night's time
   const out = [];
   for (let date = find.date; date <= end; date = addDays(date, 1)) {
-    out.push({ id: `web-${slug(title)}-${date}`, title, type: 'music', date, time, venue: find.venue, lat: venue.lat, lon: venue.lon, url: src.url });
+    out.push({ id: `web-${slug(name)}-${date}`, title: name, type: 'music', date, time, venue: find.venue, lat: venue.lat, lon: venue.lon, url: src.url });
   }
   return out;
 }
@@ -135,8 +138,9 @@ async function main() {
   const sources = [...seen.values()];
   const finds = await gemini(GEMINI_API_KEY, GEMINI_MODEL, prompt(sources));
 
-  // Already listed: same day at the same venue, or the same title that day anywhere.
-  const listed = (e) => [...events, ...found.shows].some((x) => x.date === e.date && (x.venue === e.venue || x.title.toLowerCase().includes(e.title.toLowerCase())));
+  // Already listed: the same show that day. Not just the same venue: Kauffman Center has two halls.
+  const same = (a, b) => a.toLowerCase().includes(b.toLowerCase()) || b.toLowerCase().includes(a.toLowerCase());
+  const listed = (e) => [...events, ...found.shows].some((x) => x.date === e.date && same(x.title, e.title));
   const skip = new Set([...(found.skip ?? []), ...found.shows.map((s) => s.id)]);
   const fresh = [...new Map(finds.flatMap((f) => check(f, sources, today)).map((e) => [e.id, e])).values()]
     .filter((e) => !skip.has(e.id) && !listed(e));

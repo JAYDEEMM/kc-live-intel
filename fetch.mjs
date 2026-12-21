@@ -388,11 +388,12 @@ async function main() {
   for (const feed of VENUE_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => venueFeed(feed, today), previous));
   for (const feed of ARENA_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => arenaFeed(feed, today), previous));
   venues.push(...starlightSeason());
-  // Shows the weekly web search proposed and a person approved by merging its pull request (see search.mjs).
-  venues.push(...await readFile('found.json', 'utf8').then((t) => JSON.parse(t).shows).catch(() => []));
   const vkc = await soft('Visit KC', 'vkc-', () => visitKc(previous), previous);
   // Venue feeds before Visit KC: they carry show times, Visit KC doesn't.
-  const events = merge(tm, sg, sports, venues, vkc).filter((e) => e.date >= today && e.date <= '2027-12-31');
+  // Shows the weekly web search proposed and a person approved by merging its pull request (see search.mjs).
+  // Added after merge(): its same-venue rule would drop a Symphony night at Kauffman Center for a Broadway show next door.
+  const found = await readFile('found.json', 'utf8').then((t) => JSON.parse(t).shows).catch(() => []);
+  const events = [...merge(tm, sg, sports, venues, vkc), ...found].sort((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? ''))).filter((e) => e.date >= today && e.date <= '2027-12-31');
   await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), events }, null, 1) + '\n');
   console.log(`Ticketmaster ${tm.length}, SeatGeek ${sg.length}, MLB/ESPN ${sports.length}, venue sites ${venues.length}, Visit KC ${vkc.length}; saved ${events.length} after removing duplicates and past dates`);
 }
