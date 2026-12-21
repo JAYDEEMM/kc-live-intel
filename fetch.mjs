@@ -23,7 +23,14 @@ async function get(url) {
     return res;
   }
 }
-const getJSON = async (url) => (await get(url)).json();
+// Some sites (the Folly) now and then answer with an HTML page instead of JSON; one retry after a pause gets the data.
+export const getJSON = async (url) => {
+  try { return await (await get(url)).json(); } catch (err) {
+    if (!(err instanceof SyntaxError)) throw err;
+    await sleep(5000);
+    return (await get(url)).json();
+  }
+};
 
 const coords = (lat, lon) => {
   lat = Number(lat); lon = Number(lon);

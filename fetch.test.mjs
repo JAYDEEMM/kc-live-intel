@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, keepIds, starlightSeason, addFound, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
+import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, keepIds, starlightSeason, addFound, getJSON, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
 
 const tmEvent = {
   id: 'A1', name: 'Chiefs vs Broncos', url: 'https://tm.example/A1',
@@ -169,4 +169,11 @@ test('addFound drops a web find a feed already lists, but keeps a different show
   const found = [{ id: 'web-metallica', title: 'Metallica M72 World Tour', date: '2027-05-29', time: '18:00', ...at },
     { id: 'web-bodyguard', title: 'The Bodyguard', date: '2027-01-08', time: null, ...kc }];
   assert.deepEqual(addFound(feed, found).map((e) => e.id), ['web-bodyguard', 'vkc-1', 'sg-1']);
+});
+
+test('getJSON tries once more when a site answers with an HTML page', async () => {
+  const real = globalThis.fetch;
+  const replies = ['<!DOCTYPE html><html></html>', '{"events":[]}'];
+  globalThis.fetch = async () => new Response(replies.shift(), { status: 200 });
+  try { assert.deepEqual(await getJSON('https://example.test/feed'), { events: [] }); } finally { globalThis.fetch = real; }
 });
