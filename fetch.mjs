@@ -325,6 +325,15 @@ async function soft(name, prefix, run, previous) {
 
 // The same game or show often appears in more than one source. The first source listed wins.
 // shortcut: "same" = same day, same type, venues within ~300 m; two different shows at neighbouring venues on one night would merge. Upgrade to title matching if that shows up.
+// A web find (found.json) steps aside when a feed already has that show: same day, same spot, a shared title word.
+// Not same spot alone: Kauffman Center's two halls can hold a Broadway show and the Symphony the same night.
+const WORDS = (t) => new Set(t.toLowerCase().normalize('NFD').match(/[a-z0-9]{4,}/g) ?? []);
+export function addFound(events, found) {
+  const near = (a, b) => Math.abs(a.lat - b.lat) < 0.003 && Math.abs(a.lon - b.lon) < 0.004;
+  const dupe = (f) => events.some((e) => e.date === f.date && near(e, f) && [...WORDS(f.title)].some((w) => WORDS(e.title).has(w)));
+  return [...events, ...found.filter((f) => !dupe(f))].sort((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? '')));
+}
+
 export function merge(...sources) {
   const near = (a, b) => Math.abs(a.lat - b.lat) < 0.003 && Math.abs(a.lon - b.lon) < 0.004;
   const kept = new Map(); // date+type -> events kept so far
@@ -393,7 +402,7 @@ async function main() {
   // Shows the weekly web search proposed and a person approved by merging its pull request (see search.mjs).
   // Added after merge(): its same-venue rule would drop a Symphony night at Kauffman Center for a Broadway show next door.
   const found = await readFile('found.json', 'utf8').then((t) => JSON.parse(t).shows).catch(() => []);
-  const events = [...merge(tm, sg, sports, venues, vkc), ...found].sort((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? ''))).filter((e) => e.date >= today && e.date <= '2027-12-31');
+  const events = addFound(merge(tm, sg, sports, venues, vkc), found).filter((e) => e.date >= today && e.date <= '2027-12-31');
   await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), events }, null, 1) + '\n');
   console.log(`Ticketmaster ${tm.length}, SeatGeek ${sg.length}, MLB/ESPN ${sports.length}, venue sites ${venues.length}, Visit KC ${vkc.length}; saved ${events.length} after removing duplicates and past dates`);
 }

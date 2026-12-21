@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, keepIds, starlightSeason, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
+import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, keepIds, starlightSeason, addFound, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
 
 const tmEvent = {
   id: 'A1', name: 'Chiefs vs Broncos', url: 'https://tm.example/A1',
@@ -157,4 +157,14 @@ test('starlightSeason lists 8 performances a show, matinees on the weekend', () 
     '2027-06-19 14:00', '2027-06-19 20:00', '2027-06-20 14:00', '2027-06-20 20:00']);
   assert.equal(s.filter((e) => e.title === '& Juliet').at(-1).date, '2027-10-03');
   assert.equal(new Set(s.map((e) => e.id)).size, 32);
+});
+
+test('addFound drops a web find a feed already lists, but keeps a different show in the same building', () => {
+  const at = { lat: 39.0489, lon: -94.4839 };
+  const kc = { lat: 39.093669, lon: -94.588689 };
+  const feed = [{ id: 'sg-1', title: 'Metallica with Limp Bizkit and Avatar', date: '2027-05-29', time: '18:00', ...at },
+    { id: 'vkc-1', title: 'The Kansas City Symphony Presents: Tchaikovsky', date: '2027-01-08', time: '20:00', ...kc }];
+  const found = [{ id: 'web-metallica', title: 'Metallica M72 World Tour', date: '2027-05-29', time: '18:00', ...at },
+    { id: 'web-bodyguard', title: 'The Bodyguard', date: '2027-01-08', time: null, ...kc }];
+  assert.deepEqual(addFound(feed, found).map((e) => e.id), ['web-bodyguard', 'vkc-1', 'sg-1']);
 });
