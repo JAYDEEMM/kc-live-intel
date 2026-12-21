@@ -387,12 +387,13 @@ async function seatgeek(clientId) {
 
 async function main() {
   const { TICKETMASTER_KEY, SEATGEEK_CLIENT_ID } = process.env;
-  // A failed source throws, so events.json is never overwritten with partial data.
-  const tm = TICKETMASTER_KEY ? await ticketmaster(TICKETMASTER_KEY) : (console.warn('No TICKETMASTER_KEY, skipping Ticketmaster'), []);
-  const sg = SEATGEEK_CLIENT_ID ? await seatgeek(SEATGEEK_CLIENT_ID) : (console.warn('No SEATGEEK_CLIENT_ID, skipping SeatGeek'), []);
+  // A failed MLB/ESPN fetch throws, so events.json is never overwritten without the team schedules.
   const sports = await sportsSchedules();
   const today = central(new Date().toISOString()).date;
   const previous = await readFile(OUT, 'utf8').then((s) => JSON.parse(s).events).catch(() => []);
+  // Ticket APIs fail like websites do (a bad or unapproved key gives 403): keep their last good events, not the whole refresh.
+  const tm = TICKETMASTER_KEY ? await soft('Ticketmaster', 'tm-', () => ticketmaster(TICKETMASTER_KEY), previous) : (console.warn('No TICKETMASTER_KEY, skipping Ticketmaster'), []);
+  const sg = SEATGEEK_CLIENT_ID ? await soft('SeatGeek', 'sg-', () => seatgeek(SEATGEEK_CLIENT_ID), previous) : (console.warn('No SEATGEEK_CLIENT_ID, skipping SeatGeek'), []);
   const venues = [];
   for (const feed of VENUE_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => venueFeed(feed, today), previous));
   for (const feed of ARENA_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => arenaFeed(feed, today), previous));
