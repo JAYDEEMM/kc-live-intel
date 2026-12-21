@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:03:58.010Z",
+ "updated": "2026-12-21T21:51:32.035Z",
  "events": [
   {
    "id": "espn-401921016",
@@ -10,7 +10,7 @@
    "venue": "Swinney Center",
    "lat": 39.0335,
    "lon": -94.5786,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921016/siue-kansas-city"
+   "url": "https://www.espn.com/mens-college-basketball/game?gameId=401921016"
   },
   {
    "id": "espn-401873139",
@@ -3639,6 +3639,94 @@
    "url": "https://www.mlb.com/gameday/853528"
   },
   {
+   "id": "star-the-wiz-2027-06-15-2000",
+   "title": "The Wiz",
+   "type": "music",
+   "date": "2027-06-15",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-the-wiz-2027-06-16-2000",
+   "title": "The Wiz",
+   "type": "music",
+   "date": "2027-06-16",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-the-wiz-2027-06-17-2000",
+   "title": "The Wiz",
+   "type": "music",
+   "date": "2027-06-17",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-the-wiz-2027-06-18-2000",
+   "title": "The Wiz",
+   "type": "music",
+   "date": "2027-06-18",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-the-wiz-2027-06-19-1400",
+   "title": "The Wiz",
+   "type": "music",
+   "date": "2027-06-19",
+   "time": "14:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-the-wiz-2027-06-19-2000",
+   "title": "The Wiz",
+   "type": "music",
+   "date": "2027-06-19",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-the-wiz-2027-06-20-1400",
+   "title": "The Wiz",
+   "type": "music",
+   "date": "2027-06-20",
+   "time": "14:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-the-wiz-2027-06-20-2000",
+   "title": "The Wiz",
+   "type": "music",
+   "date": "2027-06-20",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
    "id": "mlb-853515",
    "title": "Baltimore Orioles at Kansas City Royals",
    "type": "sports",
@@ -3747,6 +3835,94 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853506"
+  },
+  {
+   "id": "star-les-miserables-2027-07-06-2000",
+   "title": "Les Misérables",
+   "type": "music",
+   "date": "2027-07-06",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-les-miserables-2027-07-07-2000",
+   "title": "Les Misérables",
+   "type": "music",
+   "date": "2027-07-07",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-les-miserables-2027-07-08-2000",
+   "title": "Les Misérables",
+   "type": "music",
+   "date": "2027-07-08",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-les-miserables-2027-07-09-2000",
+   "title": "Les Misérables",
+   "type": "music",
+   "date": "2027-07-09",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-les-miserables-2027-07-10-1400",
+   "title": "Les Misérables",
+   "type": "music",
+   "date": "2027-07-10",
+   "time": "14:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-les-miserables-2027-07-10-2000",
+   "title": "Les Misérables",
+   "type": "music",
+   "date": "2027-07-10",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-les-miserables-2027-07-11-1400",
+   "title": "Les Misérables",
+   "type": "music",
+   "date": "2027-07-11",
+   "time": "14:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-les-miserables-2027-07-11-2000",
+   "title": "Les Misérables",
+   "type": "music",
+   "date": "2027-07-11",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
   },
   {
    "id": "tmc-2162-2027-07-13-1900",
@@ -3894,6 +4070,17 @@
    "url": "https://www.mlb.com/gameday/853504"
   },
   {
+   "id": "star-mary-poppins-2027-08-03-2000",
+   "title": "Disney's Mary Poppins",
+   "type": "music",
+   "date": "2027-08-03",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
    "id": "mlb-853495",
    "title": "Colorado Rockies at Kansas City Royals",
    "type": "sports",
@@ -3905,6 +4092,17 @@
    "url": "https://www.mlb.com/gameday/853495"
   },
   {
+   "id": "star-mary-poppins-2027-08-04-2000",
+   "title": "Disney's Mary Poppins",
+   "type": "music",
+   "date": "2027-08-04",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
    "id": "mlb-853499",
    "title": "Colorado Rockies at Kansas City Royals",
    "type": "sports",
@@ -3914,6 +4112,72 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853499"
+  },
+  {
+   "id": "star-mary-poppins-2027-08-05-2000",
+   "title": "Disney's Mary Poppins",
+   "type": "music",
+   "date": "2027-08-05",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-mary-poppins-2027-08-06-2000",
+   "title": "Disney's Mary Poppins",
+   "type": "music",
+   "date": "2027-08-06",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-mary-poppins-2027-08-07-1400",
+   "title": "Disney's Mary Poppins",
+   "type": "music",
+   "date": "2027-08-07",
+   "time": "14:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-mary-poppins-2027-08-07-2000",
+   "title": "Disney's Mary Poppins",
+   "type": "music",
+   "date": "2027-08-07",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-mary-poppins-2027-08-08-1400",
+   "title": "Disney's Mary Poppins",
+   "type": "music",
+   "date": "2027-08-08",
+   "time": "14:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-mary-poppins-2027-08-08-2000",
+   "title": "Disney's Mary Poppins",
+   "type": "music",
+   "date": "2027-08-08",
+   "time": "20:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
   },
   {
    "id": "mlb-853502",
@@ -4124,6 +4388,94 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853486"
+  },
+  {
+   "id": "star-and-juliet-2027-09-28-1930",
+   "title": "& Juliet",
+   "type": "music",
+   "date": "2027-09-28",
+   "time": "19:30",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-and-juliet-2027-09-29-1930",
+   "title": "& Juliet",
+   "type": "music",
+   "date": "2027-09-29",
+   "time": "19:30",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-and-juliet-2027-09-30-1930",
+   "title": "& Juliet",
+   "type": "music",
+   "date": "2027-09-30",
+   "time": "19:30",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-and-juliet-2027-10-01-1930",
+   "title": "& Juliet",
+   "type": "music",
+   "date": "2027-10-01",
+   "time": "19:30",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-and-juliet-2027-10-02-1400",
+   "title": "& Juliet",
+   "type": "music",
+   "date": "2027-10-02",
+   "time": "14:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-and-juliet-2027-10-02-1930",
+   "title": "& Juliet",
+   "type": "music",
+   "date": "2027-10-02",
+   "time": "19:30",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-and-juliet-2027-10-03-1400",
+   "title": "& Juliet",
+   "type": "music",
+   "date": "2027-10-03",
+   "time": "14:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
+  },
+  {
+   "id": "star-and-juliet-2027-10-03-1930",
+   "title": "& Juliet",
+   "type": "music",
+   "date": "2027-10-03",
+   "time": "19:30",
+   "venue": "Starlight Theatre",
+   "lat": 39.006964,
+   "lon": -94.531507,
+   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
   },
   {
    "id": "tmc-2158-2027-11-15-1930",
