@@ -518,8 +518,8 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "web-music-america-the-songs-that-shaped-us-n-2027-07-24",
-   "title": "Music America: The Songs that Shaped Us – Night One",
+   "id": "web-kenny-chesney-2027-07-24",
+   "title": "Kenny Chesney",
    "type": "music",
    "date": "2027-07-24",
    "time": null,
@@ -527,73 +527,15 @@
    "lat": 39.0489,
    "lon": -94.4839,
    "url": "https://www.kshb.com/news/local-news/kenny-chesney-to-take-over-kansas-citys-arrowhead-stadium-in-summer-2027"
-  },
-  {
-   "id": "web-starlight-s-production-of-disney-s-mary--2027-08-03",
-   "title": "Starlight’s Production of Disney’s Mary Poppins",
-   "type": "music",
-   "date": "2027-08-03",
-   "time": null,
-   "venue": "Starlight Theatre",
-   "lat": 39.006964,
-   "lon": -94.531507,
-   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
-  },
-  {
-   "id": "web-starlight-s-production-of-disney-s-mary--2027-08-04",
-   "title": "Starlight’s Production of Disney’s Mary Poppins",
-   "type": "music",
-   "date": "2027-08-04",
-   "time": null,
-   "venue": "Starlight Theatre",
-   "lat": 39.006964,
-   "lon": -94.531507,
-   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
-  },
-  {
-   "id": "web-starlight-s-production-of-disney-s-mary--2027-08-05",
-   "title": "Starlight’s Production of Disney’s Mary Poppins",
-   "type": "music",
-   "date": "2027-08-05",
-   "time": null,
-   "venue": "Starlight Theatre",
-   "lat": 39.006964,
-   "lon": -94.531507,
-   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
-  },
-  {
-   "id": "web-starlight-s-production-of-disney-s-mary--2027-08-06",
-   "title": "Starlight’s Production of Disney’s Mary Poppins",
-   "type": "music",
-   "date": "2027-08-06",
-   "time": null,
-   "venue": "Starlight Theatre",
-   "lat": 39.006964,
-   "lon": -94.531507,
-   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
-  },
-  {
-   "id": "web-starlight-s-production-of-disney-s-mary--2027-08-07",
-   "title": "Starlight’s Production of Disney’s Mary Poppins",
-   "type": "music",
-   "date": "2027-08-07",
-   "time": null,
-   "venue": "Starlight Theatre",
-   "lat": 39.006964,
-   "lon": -94.531507,
-   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
-  },
-  {
-   "id": "web-starlight-s-production-of-disney-s-mary--2027-08-08",
-   "title": "Starlight’s Production of Disney’s Mary Poppins",
-   "type": "music",
-   "date": "2027-08-08",
-   "time": null,
-   "venue": "Starlight Theatre",
-   "lat": 39.006964,
-   "lon": -94.531507,
-   "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
   }
  ],
- "skip": []
+ "skip": [
+  "web-music-america-the-songs-that-shaped-us-n-2027-07-24",
+  "web-starlight-s-production-of-disney-s-mary--2027-08-03",
+  "web-starlight-s-production-of-disney-s-mary--2027-08-04",
+  "web-starlight-s-production-of-disney-s-mary--2027-08-05",
+  "web-starlight-s-production-of-disney-s-mary--2027-08-06",
+  "web-starlight-s-production-of-disney-s-mary--2027-08-07",
+  "web-starlight-s-production-of-disney-s-mary--2027-08-08"
+ ]
 }
