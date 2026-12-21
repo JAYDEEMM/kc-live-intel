@@ -36,6 +36,9 @@ test('check spreads a run over each night, without times', () => {
   const run = check({ title: 'SIX', venue: 'Music Hall', date: '2027-01-26', end: '2027-01-31', time: '19:30', source: 1 }, sources, today);
   assert.deepEqual(run.map((e) => e.date), ['2027-01-26', '2027-01-27', '2027-01-28', '2027-01-29', '2027-01-30', '2027-01-31']);
   assert.ok(run.every((e) => e.time === null));
-  // An end date the page doesn't give falls back to the one night.
-  assert.equal(check({ title: 'The Outsiders', venue: 'Music Hall', date: '2027-02-16', end: '2027-02-25', source: 1 }, sources, today).length, 1);
+  // An end date the page doesn't give drops the show, and so does a date that belongs to the next show on the page.
+  assert.deepEqual(check({ title: 'The Outsiders', venue: 'Music Hall', date: '2027-02-16', end: '2027-02-25', source: 1 }, sources, today), []);
+  const list = [{ url: 'https://www.kmbc.com/list', title: 'Broadway', content: `“The Bodyguard” at Kauffman Center — Jan. 5-10, 2027${' '.repeat(200)}“Six” at Music Hall — Jan. 26-31, 2027` }];
+  assert.equal(check({ title: 'The Bodyguard', venue: 'Kauffman Center for the Performing Arts', date: '2027-01-05', end: '2027-01-10', source: 0 }, list, today).length, 6);
+  assert.deepEqual(check({ title: 'The Bodyguard', venue: 'Kauffman Center for the Performing Arts', date: '2027-01-26', source: 0 }, list, today), []);
 });

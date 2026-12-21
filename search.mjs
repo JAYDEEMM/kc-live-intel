@@ -64,12 +64,21 @@ export function check(find, sources, today) {
   const venue = VENUES[find?.venue];
   const title = String(find?.title ?? '').trim();
   if (!src || !venue || !title || title.length > 120) return [];
-  const text = `${src.title}\n${src.content}`;
-  if (!venue.name.test(text) || !text.toLowerCase().includes(title.toLowerCase())) return [];
   const valid = (d) => /^\d{4}-\d\d-\d\d$/.test(d ?? '') && !Number.isNaN(Date.parse(d));
-  if (!valid(find.date) || find.date < today || find.date > addDays(today, 550) || !dateInText(find.date, text)) return [];
-  const end = valid(find.end) && find.end > find.date && find.end <= addDays(find.date, 31) && endInText(find.date, find.end, text) ? find.end : find.date;
-  const time = end === find.date ? timeInText(find.time, text) : null; // a run's page rarely gives each night's time
+  if (!valid(find.date) || find.date < today || find.date > addDays(today, 550)) return [];
+  const run = find.end != null && find.end !== find.date;
+  if (run && !(valid(find.end) && find.end > find.date && find.end <= addDays(find.date, 31))) return [];
+  // Venue and dates must sit beside the title: list pages put many shows' dates on one page.
+  const text = `${src.title}\n${src.content}`;
+  const lower = text.toLowerCase();
+  let near = null;
+  for (let i = lower.indexOf(title.toLowerCase()); i >= 0 && !near; i = lower.indexOf(title.toLowerCase(), i + 1)) {
+    const w = text.slice(Math.max(0, i - 150), i + title.length + 150);
+    if (venue.name.test(w) && dateInText(find.date, w) && (!run || endInText(find.date, find.end, w))) near = w;
+  }
+  if (!near) return [];
+  const end = run ? find.end : find.date;
+  const time = run ? null : timeInText(find.time, near); // a run's page rarely gives each night's time
   const out = [];
   for (let date = find.date; date <= end; date = addDays(date, 1)) {
     out.push({ id: `web-${slug(title)}-${date}`, title, type: 'music', date, time, venue: find.venue, lat: venue.lat, lon: venue.lon, url: src.url });
