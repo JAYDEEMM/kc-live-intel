@@ -45,7 +45,8 @@ export function fromSeatGeek(e) {
   const type = tax.includes('concert') ? 'music' : tax.includes('sports') ? 'sports' : null;
   const at = coords(e.venue?.location?.lat, e.venue?.location?.lon);
   const date = e.datetime_local?.slice(0, 10);
-  if (!type || !at || !date) return null;
+  // Add-ons sold as listings (tailgates, parking, deposits) are not shows.
+  if (!type || !at || !date || /tailgate|parking|deposit/i.test(e.title)) return null;
   return { id: `sg-${e.id}`, title: e.title, type, date, time: e.time_tbd ? null : e.datetime_local.slice(11, 16), venue: e.venue.name, ...at, url: e.url };
 }
 
@@ -383,7 +384,8 @@ async function seatgeek(clientId) {
       });
       const j = await getJSON(`https://api.seatgeek.com/2/events?${q}`);
       out.push(...(j.events ?? []).map(fromSeatGeek));
-      if (page * 500 >= (j.meta?.total ?? 0)) break;
+      // SeatGeek caps per_page at 100 whatever we ask, so step by the size it reports.
+      if (!j.events?.length || page * (j.meta?.per_page ?? 500) >= (j.meta?.total ?? 0)) break;
     }
   }
   return out.filter(Boolean);

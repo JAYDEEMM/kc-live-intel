@@ -26,6 +26,8 @@ test('drops events with no map location or an unknown category', () => {
   assert.equal(fromTicketmaster({ ...tmEvent, _embedded: { venues: [{ name: 'TBA', location: {} }] } }), null);
   assert.equal(fromTicketmaster({ ...tmEvent, classifications: [{ segment: { name: 'Miscellaneous' } }] }), null);
   assert.equal(fromSeatGeek({ ...sgEvent, taxonomies: [{ name: 'theater' }] }), null);
+  assert.equal(fromSeatGeek({ ...sgEvent, title: 'VIP Tailgate Party: San Francisco 49ers at Kansas City Chiefs' }), null);
+  assert.equal(fromSeatGeek({ ...sgEvent, title: '2027 Group/Suite Deposit' }), null);
 });
 
 test('parses a SeatGeek event and hides a time that is not set yet', () => {
