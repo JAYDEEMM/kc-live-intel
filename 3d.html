@@ -133,6 +133,7 @@
   <div class="row" id="teams" role="group" aria-label="Teams"></div>
   <p class="legend">Taller columns are bigger venues (unknown sizes get a medium column). <b>Gold arcs</b> link clashes: events starting within 3 hours of each other, at least one at a 5,000+ seat venue.</p>
   <p class="legend" id="coverage"></p>
+  <p class="legend">Concert data by <a href="https://www.jambase.com" target="_blank" rel="noopener nofollow">JamBase</a></p>
   <ol class="list" id="list" aria-label="Events in these dates"></ol>
   </div>
 </section>
@@ -189,7 +190,7 @@ const fmtDay = (d, year) => new Date(d + 'T12:00').toLocaleDateString('en-US', {
 const fmtTime = (t) => t ? new Date(`2000-01-01T${t}`).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) : 'time TBA';
 
 const map = new maplibregl.Map({ container: 'map', style: 'https://tiles.openfreemap.org/styles/dark', ...CAMERAS.metro, maxPitch: 75,
-  attributionControl: { compact: true, customAttribution: 'Events: MLB, ESPN, Visit KC, venue sites, Ticketmaster, SeatGeek' } });
+  attributionControl: { compact: true, customAttribution: 'Events: MLB, ESPN, Visit KC, venue sites, Ticketmaster, SeatGeek, JamBase' } });
 // Keep the view's centre clear of the top panel and bottom timeline.
 // Phones: collapse the filter panel behind a Filters button so the map stays visible.
 const toggle = $('toggle');
@@ -254,7 +255,7 @@ function render() {
   const clashing = new Set(pairs.flat());
   const sorted = shown.toSorted((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? '')));
   $('list').innerHTML = sorted.slice(0, 40).map((e) =>
-    `<li><div><time>${fmtDay(e.date)} · ${fmtTime(e.time)}${clashing.has(e) ? ' · <span class="tag">clash</span>' : ''}</time><b>${esc(e.title)}</b><small><button class="v" data-at="${e.lat},${e.lon}">${esc(e.venue)}</button>${e.price ? ` · ${esc(e.price)}` : ''} · <button class="share" data-id="${esc(e.id)}" aria-label="Copy a link to ${esc(e.title)}">Copy link</button></small></div>${e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener" aria-label="Details: ${esc(e.title)}">Details</a>` : ''}</li>`).join('')
+    `<li><div><time>${fmtDay(e.date)} · ${fmtTime(e.time)}${clashing.has(e) ? ' · <span class="tag">clash</span>' : ''}</time><b>${esc(e.title)}</b><small><button class="v" data-at="${e.lat},${e.lon}">${esc(e.venue)}</button>${e.price ? ` · ${esc(e.price)}` : ''} · <button class="share" data-id="${esc(e.id)}" aria-label="Copy a link to ${esc(e.title)}">Copy link</button></small></div>${e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener nofollow" aria-label="Details: ${esc(e.title)}">Details</a>` : ''}</li>`).join('')
     + (sorted.length > 40 ? `<li class="more-note">Showing the first 40 of ${sorted.length}. Pick fewer days to see the rest.</li>` : '');
   draw();
 
@@ -295,7 +296,7 @@ map.on('zoom', draw);
 
 // Venue or overlap card. Hover shows a preview; a click pins it with every event linked to its own page.
 function cardHtml(object, layer, pinned) {
-  const name = (e) => pinned && e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title);
+  const name = (e) => pinned && e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener nofollow">${esc(e.title)}</a>` : esc(e.title);
   if (layer.id === 'overlaps') {
     const [a, b] = object;
     return `<h2>Clash: same day, within 3 hours</h2><p>${fmtDay(a.date, true)}</p><ul>${[a, b].map((e) =>

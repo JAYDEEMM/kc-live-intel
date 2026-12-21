@@ -1,7 +1,7 @@
 // Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, keepIds, starlightSeason, addFound, getJSON, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
+import { fromTicketmaster, fromSeatGeek, fromMlb, fromEspn, fromTribe, fromArena, arenaPagePrice, fromVisitKc, keepIds, starlightSeason, addFound, getJSON, fromJamBase, visitKcPageTimes, visitKcPagePrice, priceFromText, cleanPrice, central, merge } from './fetch.mjs';
 
 const tmEvent = {
   id: 'A1', name: 'Chiefs vs Broncos', url: 'https://tm.example/A1',
@@ -176,4 +176,16 @@ test('getJSON tries once more when a site answers with an HTML page', async () =
   const replies = ['<!DOCTYPE html><html></html>', '{"events":[]}'];
   globalThis.fetch = async () => new Response(replies.shift(), { status: 200 });
   try { assert.deepEqual(await getJSON('https://example.test/feed'), { events: [] }); } finally { globalThis.fetch = real; }
+});
+
+test('parses a JamBase concert with its primary ticket link, and skips cancelled shows', () => {
+  const jb = { identifier: 'jambase:123', name: 'Remi Wolf', startDate: '2027-05-11T20:00:00', eventStatus: 'scheduled', url: 'https://www.jambase.com/show/remi-wolf',
+    location: { name: 'The Truman', geo: { latitude: 39.0876, longitude: -94.5761 } },
+    offers: [{ category: 'ticketingLinkSecondary', url: 'https://resale.example/x' },
+      { category: 'ticketingLinkPrimary', url: 'https://tickets.example/remi', priceSpecification: { minPrice: 35, maxPrice: 55 } }] };
+  assert.deepEqual(fromJamBase(jb), { id: 'jb-123', title: 'Remi Wolf', type: 'music', date: '2027-05-11', time: '20:00', price: '$35–$55',
+    venue: 'The Truman', lat: 39.0876, lon: -94.5761, url: 'https://tickets.example/remi' });
+  assert.equal(fromJamBase({ ...jb, offers: [] }).url, 'https://www.jambase.com/show/remi-wolf');
+  assert.equal(fromJamBase({ ...jb, startDate: '2027-05-11T00:00:00' }).time, null);
+  assert.equal(fromJamBase({ ...jb, eventStatus: 'cancelled' }), null);
 });

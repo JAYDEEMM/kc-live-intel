@@ -1,7 +1,7 @@
-// Pulls Kansas City-area music and sports events into events.json: Ticketmaster and SeatGeek when keys are set,
+// Pulls Kansas City-area music and sports events into events.json: Ticketmaster, SeatGeek and JamBase when keys are set,
 // keyless pro and college schedules from MLB and ESPN, and keyless concerts from Visit KC and venue websites
 // (including the T-Mobile Center and Cable Dahmer Arena calendars).
-// Usage: [TICKETMASTER_KEY=...] [SEATGEEK_CLIENT_ID=...] node fetch.mjs
+// Usage: [TICKETMASTER_KEY=...] [SEATGEEK_CLIENT_ID=...] [JAMBASE_KEY=...] node fetch.mjs
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
@@ -11,9 +11,9 @@ const END = new Date('2028-01-01T06:00:00Z'); // midnight Dec 31 2027, Central t
 const OUT = new URL('./events.json', import.meta.url);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function get(url) {
+async function get(url, headers = {}) {
   for (let attempt = 0; ; attempt++) {
-    const res = await fetch(url, { headers: { 'User-Agent': 'KCLiveIntel/1.0 (+https://github.com/JAYDEEMM/kc-live-intel)' } });
+    const res = await fetch(url, { headers: { 'User-Agent': 'KCLiveIntel/1.0 (+https://github.com/JAYDEEMM/kc-live-intel)', ...headers } });
     if (res.status === 429 && attempt < 3) { await sleep(2000 * (attempt + 1)); continue; }
     if (!res.ok) {
       // The start of the reply says why (bad key vs bot block); keys are cut out in case a reply echoes them.
@@ -24,11 +24,11 @@ async function get(url) {
   }
 }
 // Some sites (the Folly) now and then answer with an HTML page instead of JSON; one retry after a pause gets the data.
-export const getJSON = async (url) => {
-  try { return await (await get(url)).json(); } catch (err) {
+export const getJSON = async (url, headers) => {
+  try { return await (await get(url, headers)).json(); } catch (err) {
     if (!(err instanceof SyntaxError)) throw err;
     await sleep(5000);
-    return (await get(url)).json();
+    return (await get(url, headers)).json();
   }
 };
 
@@ -346,6 +346,36 @@ export function addFound(events, found) {
   return [...events, ...found.filter((f) => !dupe(f))].sort((a, b) => (a.date + (a.time ?? '')).localeCompare(b.date + (b.time ?? '')));
 }
 
+// JamBase (free non-commercial plan): its terms want each show linked to its primary ticket link, else its JamBase page.
+export function fromJamBase(e) {
+  const [date, clock] = (e.startDate ?? '').split('T');
+  const at = coords(e.location?.geo?.latitude, e.location?.geo?.longitude);
+  if (!/^\d{4}-\d\d-\d\d$/.test(date) || !at || e.eventStatus === 'cancelled') return null;
+  const p = (e.offers ?? []).find((o) => o.category === 'ticketingLinkPrimary');
+  const { minPrice: lo, maxPrice: hi } = p?.priceSpecification ?? {};
+  const price = lo ? (hi && hi !== lo ? `$${lo}–$${hi}` : `$${lo}`) : null;
+  return { id: `jb-${String(e.identifier).replace(/^jambase:/, '')}`, title: e.name, type: 'music', date,
+    time: !clock || clock.startsWith('00:00') ? null : clock.slice(0, 5), price, venue: e.location.name, ...at, url: p?.url ?? e.url };
+}
+
+// Calls past the free 1,000 a month are billed, so check what's left first and never use more than JAMBASE_MAX_PAGES a run.
+// shortcut: the free plan only lists 6 months ahead; later shows arrive as the window moves.
+const JAMBASE_MAX_PAGES = 8;
+async function jambase(key) {
+  const auth = { Authorization: `Bearer ${key}`, Accept: 'application/json' };
+  const q = await getJSON('https://api.data.jambase.com/v3/quota', auth); // free: doesn't count against the quota
+  if (q.remainingCalls !== null && q.remainingCalls < 100) throw new Error(`only ${q.remainingCalls} JamBase calls left this month`);
+  const out = [];
+  for (let page = 1; page <= JAMBASE_MAX_PAGES; page++) {
+    const params = new URLSearchParams({ geoLatitude: KC.lat, geoLongitude: KC.lon, geoRadiusAmount: RADIUS_MI, eventType: 'concert',
+      eventDateFrom: new Date().toISOString().slice(0, 10), perPage: 100, page });
+    const j = await getJSON(`https://api.data.jambase.com/v3/events?${params}`, auth);
+    out.push(...(j.events ?? []).map(fromJamBase));
+    if (page >= (j.pagination?.totalPages ?? 0)) break;
+  }
+  return out.filter(Boolean);
+}
+
 export function merge(...sources) {
   const near = (a, b) => Math.abs(a.lat - b.lat) < 0.003 && Math.abs(a.lon - b.lon) < 0.004;
   const kept = new Map(); // date+type -> events kept so far
@@ -399,7 +429,7 @@ async function seatgeek(clientId) {
 }
 
 async function main() {
-  const { TICKETMASTER_KEY, SEATGEEK_CLIENT_ID } = process.env;
+  const { TICKETMASTER_KEY, SEATGEEK_CLIENT_ID, JAMBASE_KEY } = process.env;
   // A failed MLB/ESPN fetch throws, so events.json is never overwritten without the team schedules.
   const sports = await sportsSchedules();
   const today = central(new Date().toISOString()).date;
@@ -407,6 +437,7 @@ async function main() {
   // Ticket APIs fail like websites do (a bad or unapproved key gives 403): keep their last good events, not the whole refresh.
   const tm = TICKETMASTER_KEY ? await soft('Ticketmaster', 'tm-', () => ticketmaster(TICKETMASTER_KEY), previous) : (console.warn('No TICKETMASTER_KEY, skipping Ticketmaster'), []);
   const sg = SEATGEEK_CLIENT_ID ? await soft('SeatGeek', 'sg-', () => seatgeek(SEATGEEK_CLIENT_ID), previous) : (console.warn('No SEATGEEK_CLIENT_ID, skipping SeatGeek'), []);
+  const jb = JAMBASE_KEY ? await soft('JamBase', 'jb-', () => jambase(JAMBASE_KEY), previous) : (console.warn('No JAMBASE_KEY, skipping JamBase'), []);
   const venues = [];
   for (const feed of VENUE_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => venueFeed(feed, today), previous));
   for (const feed of ARENA_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => arenaFeed(feed, today), previous));
@@ -416,9 +447,9 @@ async function main() {
   // Shows the weekly web search proposed and a person approved by merging its pull request (see search.mjs).
   // Added after merge(): its same-venue rule would drop a Symphony night at Kauffman Center for a Broadway show next door.
   const found = await readFile('found.json', 'utf8').then((t) => JSON.parse(t).shows).catch(() => []);
-  const events = addFound(merge(tm, sg, sports, venues, vkc), found).filter((e) => e.date >= today && e.date <= '2027-12-31');
+  const events = addFound(merge(tm, sg, jb, sports, venues, vkc), found).filter((e) => e.date >= today && e.date <= '2027-12-31');
   await writeFile(OUT, JSON.stringify({ updated: new Date().toISOString(), events }, null, 1) + '\n');
-  console.log(`Ticketmaster ${tm.length}, SeatGeek ${sg.length}, MLB/ESPN ${sports.length}, venue sites ${venues.length}, Visit KC ${vkc.length}; saved ${events.length} after removing duplicates and past dates`);
+  console.log(`Ticketmaster ${tm.length}, SeatGeek ${sg.length}, JamBase ${jb.length}, MLB/ESPN ${sports.length}, venue sites ${venues.length}, Visit KC ${vkc.length}; saved ${events.length} after removing duplicates and past dates`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {

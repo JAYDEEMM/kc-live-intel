@@ -124,6 +124,7 @@
   </div>
   <div class="row teams" id="teams" role="group" aria-label="Teams"></div>
   <p class="updated" id="coverage"></p>
+  <p class="updated">Concert data by <a href="https://www.jambase.com" target="_blank" rel="noopener nofollow">JamBase</a></p>
   <p class="updated" id="updated"></p>
   </div>
 </section>
@@ -141,7 +142,7 @@ const map = L.map('map', { zoomControl: false }).setView([39.0997, -94.5786], 10
 L.control.zoom({ position: 'bottomright' }).addTo(map);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 19,
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Events: MLB, ESPN, Visit KC, venue sites, Ticketmaster, SeatGeek',
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Events: MLB, ESPN, Visit KC, venue sites, Ticketmaster, SeatGeek, JamBase',
 }).addTo(map);
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -198,7 +199,7 @@ function render() {
     // Month headings, and only the next 5 events until "Show all" (Kauffman Stadium has 80+).
     let month = '';
     const rows = list.map((e, i) => {
-      const name = e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : `<span class="t">${esc(e.title)}</span>`;
+      const name = e.url?.startsWith('https://') ? `<a href="${esc(e.url)}" target="_blank" rel="noopener nofollow">${esc(e.title)}</a>` : `<span class="t">${esc(e.title)}</span>`;
       const extra = i >= 5 ? ' extra' : '';
       const head = e.date.slice(0, 7) !== month ? `<li class="mh${extra}">${fmtMonth(month = e.date.slice(0, 7))}</li>` : '';
       return `${head}<li class="${extra}" data-id="${esc(e.id)}" style="--c: var(--${e.type})"><time datetime="${esc(e.date)}">${fmtDay(e.date)}<br>${fmtTime(e.time)}</time><div>${name}${e.price ? `<span class="price">${esc(e.price)}</span>` : ''}<button class="share" data-id="${esc(e.id)}" aria-label="Copy a link to ${esc(e.title)}">Copy link</button></div></li>`;

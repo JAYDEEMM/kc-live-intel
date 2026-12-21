@@ -35,6 +35,7 @@ jobs:
         env:
           TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
           SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
+          JAMBASE_KEY: ${{ secrets.JAMBASE_KEY }}
 
       - name: Save new data
         if: steps.fetch.outcome == 'success'
