@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-20T15:58:05.607Z",
+ "updated": "2026-12-21T20:03:58.010Z",
  "events": [
-  {
-   "id": "espn-401922860",
-   "title": "Oklahoma State Cowgirls at Kansas Jayhawks",
-   "type": "sports",
-   "date": "2026-12-20",
-   "time": "14:00",
-   "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922860/oklahoma-st-kansas"
-  },
-  {
-   "id": "vkc-109243-2026-12-20",
-   "title": "Christmas Festival with The Kansas City Symphony",
-   "type": "music",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/christmas-festival-with-the-kansas-city-symphony/",
-   "lat": 39.093669,
-   "lon": -94.588689,
-   "price": "$45"
-  },
   {
    "id": "espn-401921016",
    "title": "SIU Edwardsville Cougars at Kansas City Roos",
@@ -92,6 +69,18 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$75"
+  },
+  {
+   "id": "bottleneck-2288-2026-12-23",
+   "title": "Dorothy & The Dolls Present: Haus of Boots – Deck the Dolls",
+   "type": "music",
+   "date": "2026-12-23",
+   "time": "21:00",
+   "price": "$8",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/dorothy-the-dolls-present-haus-of-boots-deck-the-dolls/"
   },
   {
    "id": "vkc-109248-2026-12-24",
@@ -3448,7 +3437,7 @@
    "title": "Atlanta Braves at Kansas City Royals",
    "type": "sports",
    "date": "2027-05-23",
-   "time": "13:10",
+   "time": "18:45",
    "venue": "Kauffman Stadium",
    "lat": 39.0517,
    "lon": -94.4803,
@@ -3810,7 +3799,7 @@
    "title": "St. Louis Cardinals at Kansas City Royals",
    "type": "sports",
    "date": "2027-07-18",
-   "time": "13:10",
+   "time": "12:15",
    "venue": "Kauffman Stadium",
    "lat": 39.0517,
    "lon": -94.4803,
