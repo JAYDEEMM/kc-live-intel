@@ -15,7 +15,11 @@ async function get(url) {
   for (let attempt = 0; ; attempt++) {
     const res = await fetch(url, { headers: { 'User-Agent': 'KCLiveIntel/1.0 (+https://github.com/JAYDEEMM/kc-live-intel)' } });
     if (res.status === 429 && attempt < 3) { await sleep(2000 * (attempt + 1)); continue; }
-    if (!res.ok) throw new Error(`HTTP ${res.status} from ${url.split('?')[0]}`); // never log the key
+    if (!res.ok) {
+      // The start of the reply says why (bad key vs bot block); keys are cut out in case a reply echoes them.
+      const why = (await res.text().catch(() => '')).replace(/(client_id|apikey|key)=[^&"\s]*/gi, '$1=…').replace(/\s+/g, ' ').slice(0, 200);
+      throw new Error(`HTTP ${res.status} from ${url.split('?')[0]}: ${why}`); // never log the key
+    }
     return res;
   }
 }
