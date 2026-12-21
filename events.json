@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:42:14.947Z",
+ "updated": "2026-12-21T22:46:02.576Z",
  "events": [
   {
    "id": "espn-401921016",
@@ -306,6 +306,28 @@
    "price": null
   },
   {
+   "id": "web-the-bodyguard-2027-01-05",
+   "title": "The Bodyguard",
+   "type": "music",
+   "date": "2027-01-05",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "web-the-bodyguard-2027-01-06",
+   "title": "The Bodyguard",
+   "type": "music",
+   "date": "2027-01-06",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "espn-401922881",
    "title": "Arizona Wildcats at Kansas Jayhawks",
    "type": "sports",
@@ -329,6 +351,17 @@
    "price": null
   },
   {
+   "id": "web-the-bodyguard-2027-01-07",
+   "title": "The Bodyguard",
+   "type": "music",
+   "date": "2027-01-07",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "espn-401905700",
    "title": "South Dakota State Jackrabbits at Kansas City Roos",
    "type": "sports",
@@ -338,6 +371,17 @@
    "lat": 39.0335,
    "lon": -94.5786,
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905700/s-dakota-st-kansas-city"
+  },
+  {
+   "id": "web-the-bodyguard-2027-01-08",
+   "title": "The Bodyguard",
+   "type": "music",
+   "date": "2027-01-08",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "granada-1372-2027-01-08",
@@ -375,6 +419,17 @@
    "url": "https://www.espn.com/nfl/game/_/gameId/401873178/raiders-chiefs"
   },
   {
+   "id": "web-the-bodyguard-2027-01-09",
+   "title": "The Bodyguard",
+   "type": "music",
+   "date": "2027-01-09",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "espn-401905702",
    "title": "South Dakota Coyotes at Kansas City Roos",
    "type": "sports",
@@ -407,6 +462,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$35 and up"
+  },
+  {
+   "id": "web-the-bodyguard-2027-01-10",
+   "title": "The Bodyguard",
+   "type": "music",
+   "date": "2027-01-10",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "vkc-115454-2027-01-10",
@@ -872,6 +938,28 @@
    "url": "https://follytheater.org/event/aha-cabaret-thanks-well-call-you/2027-01-24/"
   },
   {
+   "id": "web-six-2027-01-26",
+   "title": "Six",
+   "type": "music",
+   "date": "2027-01-26",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "web-six-2027-01-27",
+   "title": "Six",
+   "type": "music",
+   "date": "2027-01-27",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "espn-401922925",
    "title": "Arizona State Sun Devils at Kansas Jayhawks",
    "type": "sports",
@@ -893,6 +981,17 @@
    "lat": 39.08243,
    "lon": -94.582573,
    "price": null
+  },
+  {
+   "id": "web-six-2027-01-28",
+   "title": "Six",
+   "type": "music",
+   "date": "2027-01-28",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "vkc-115466-2027-01-28",
@@ -929,6 +1028,17 @@
    "lat": 38.9617,
    "lon": -95.2361,
    "url": "https://thegranada.com/event/casey-donahew/"
+  },
+  {
+   "id": "web-six-2027-01-29",
+   "title": "Six",
+   "type": "music",
+   "date": "2027-01-29",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "vkc-115469-2027-01-29",
@@ -1001,6 +1111,17 @@
    "lat": 38.9252624,
    "lon": -94.7279145,
    "price": "Free"
+  },
+  {
+   "id": "web-six-2027-01-30",
+   "title": "Six",
+   "type": "music",
+   "date": "2027-01-30",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "espn-401922699",
@@ -1095,6 +1216,17 @@
    "lat": 38.9252624,
    "lon": -94.7279145,
    "price": "$25–$47"
+  },
+  {
+   "id": "web-six-2027-01-31",
+   "title": "Six",
+   "type": "music",
+   "date": "2027-01-31",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "espn-401922938",
@@ -1523,6 +1655,17 @@
    "url": "https://thebottlenecklive.com/event/the-back-alley-back-at-home-tour-2027/"
   },
   {
+   "id": "web-the-outsiders-2027-02-16",
+   "title": "The Outsiders",
+   "type": "music",
+   "date": "2027-02-16",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "espn-401922971",
    "title": "UCF Knights at Kansas Jayhawks",
    "type": "sports",
@@ -1532,6 +1675,17 @@
    "lat": 38.9544,
    "lon": -95.2525,
    "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922971/ucf-kansas"
+  },
+  {
+   "id": "web-the-outsiders-2027-02-17",
+   "title": "The Outsiders",
+   "type": "music",
+   "date": "2027-02-17",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "espn-401922732",
@@ -1545,6 +1699,17 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922732/baylor-kansas"
   },
   {
+   "id": "web-the-outsiders-2027-02-18",
+   "title": "The Outsiders",
+   "type": "music",
+   "date": "2027-02-18",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "vkc-99241-2027-02-19",
    "title": "Marvel Studios’ ‘Black Panther in Concert’ The North American Tour",
    "type": "music",
@@ -1555,6 +1720,17 @@
    "lat": 38.9252624,
    "lon": -94.7279145,
    "price": "$25–$60"
+  },
+  {
+   "id": "web-the-outsiders-2027-02-19",
+   "title": "The Outsiders",
+   "type": "music",
+   "date": "2027-02-19",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "bottleneck-2253-2027-02-19",
@@ -1593,6 +1769,17 @@
    "price": "$45 and up"
   },
   {
+   "id": "web-the-outsiders-2027-02-20",
+   "title": "The Outsiders",
+   "type": "music",
+   "date": "2027-02-20",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "cda-367-2027-02-20-1805",
    "title": "Kansas City Mavericks",
    "type": "sports",
@@ -1603,6 +1790,17 @@
    "lon": -94.3575,
    "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
    "price": null
+  },
+  {
+   "id": "web-the-outsiders-2027-02-21",
+   "title": "The Outsiders",
+   "type": "music",
+   "date": "2027-02-21",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "vkc-115495-2027-02-21",
@@ -1639,6 +1837,17 @@
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/jonathan-richman-live-on-stage/"
+  },
+  {
+   "id": "web-dancing-with-the-stars-live-2027-tour-2027-02-24",
+   "title": "Dancing with the Stars: Live! - 2027 Tour",
+   "type": "music",
+   "date": "2027-02-24",
+   "time": null,
+   "venue": "T-Mobile Center",
+   "lat": 39.097171,
+   "lon": -94.581025,
+   "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
   },
   {
    "id": "cda-389-2027-02-24-1830",
@@ -1746,6 +1955,17 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920527/iowa-state-kansas"
   },
   {
+   "id": "web-boop-the-musical-2027-03-02",
+   "title": "Boop! The Musical",
+   "type": "music",
+   "date": "2027-03-02",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "vkc-109253-2027-03-02",
    "title": "Samara Joy",
    "type": "music",
@@ -1768,6 +1988,17 @@
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/noah-gundersen-rites-of-spring-tour/"
+  },
+  {
+   "id": "web-boop-the-musical-2027-03-03",
+   "title": "Boop! The Musical",
+   "type": "music",
+   "date": "2027-03-03",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "tmc-2168-2027-03-03-1100",
@@ -1806,6 +2037,17 @@
    "price": null
   },
   {
+   "id": "web-boop-the-musical-2027-03-04",
+   "title": "Boop! The Musical",
+   "type": "music",
+   "date": "2027-03-04",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "tmc-2168-2027-03-04-1100",
    "title": "2027 Big 12 Women’s Basketball Tournament",
    "type": "sports",
@@ -1840,6 +2082,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$111"
+  },
+  {
+   "id": "web-boop-the-musical-2027-03-05",
+   "title": "Boop! The Musical",
+   "type": "music",
+   "date": "2027-03-05",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "tmc-2168-2027-03-05-1100",
@@ -1950,6 +2203,17 @@
    "price": "$25–$80"
   },
   {
+   "id": "web-boop-the-musical-2027-03-06",
+   "title": "Boop! The Musical",
+   "type": "music",
+   "date": "2027-03-06",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "vkc-99896-2027-03-06",
    "title": "MTC Kids Jam – Kadesh Flow, Dinosaur O’Dell, and the Jazz Astronauts",
    "type": "music",
@@ -2020,6 +2284,17 @@
    "lat": 38.9252624,
    "lon": -94.7279145,
    "price": "$25–$80"
+  },
+  {
+   "id": "web-boop-the-musical-2027-03-07",
+   "title": "Boop! The Musical",
+   "type": "music",
+   "date": "2027-03-07",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "vkc-115506-2027-03-07",
@@ -2534,6 +2809,17 @@
    "url": "https://www.mlb.com/gameday/853555"
   },
   {
+   "id": "web-water-for-elephants-2027-03-30",
+   "title": "Water for Elephants",
+   "type": "music",
+   "date": "2027-03-30",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "mlb-853551",
    "title": "Chicago White Sox at Kansas City Royals",
    "type": "sports",
@@ -2545,6 +2831,17 @@
    "url": "https://www.mlb.com/gameday/853551"
   },
   {
+   "id": "web-water-for-elephants-2027-03-31",
+   "title": "Water for Elephants",
+   "type": "music",
+   "date": "2027-03-31",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "mlb-853548",
    "title": "Chicago White Sox at Kansas City Royals",
    "type": "sports",
@@ -2554,6 +2851,28 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853548"
+  },
+  {
+   "id": "web-water-for-elephants-2027-04-01",
+   "title": "Water for Elephants",
+   "type": "music",
+   "date": "2027-04-01",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "web-water-for-elephants-2027-04-02",
+   "title": "Water for Elephants",
+   "type": "music",
+   "date": "2027-04-02",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "cda-338-2027-04-02-1900",
@@ -2578,6 +2897,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$35 and up"
+  },
+  {
+   "id": "web-water-for-elephants-2027-04-03",
+   "title": "Water for Elephants",
+   "type": "music",
+   "date": "2027-04-03",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "cda-367-2027-04-03-1805",
@@ -2614,6 +2944,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$35 and up"
+  },
+  {
+   "id": "web-water-for-elephants-2027-04-04",
+   "title": "Water for Elephants",
+   "type": "music",
+   "date": "2027-04-04",
+   "time": null,
+   "venue": "Kauffman Center for the Performing Arts",
+   "lat": 39.093669,
+   "lon": -94.588689,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "vkc-115527-2027-04-04",
@@ -3098,6 +3439,17 @@
    "price": null
   },
   {
+   "id": "web-james-taylor-2027-04-27",
+   "title": "James Taylor",
+   "type": "music",
+   "date": "2027-04-27",
+   "time": null,
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/james-taylor-announces-kansas-city-173052441.html"
+  },
+  {
    "id": "mlb-853536",
    "title": "New York Yankees at Kansas City Royals",
    "type": "sports",
@@ -3294,6 +3646,39 @@
    "url": "https://www.mlb.com/gameday/853540"
   },
   {
+   "id": "web-buena-vista-social-club-2027-05-11",
+   "title": "Buena Vista Social Club",
+   "type": "music",
+   "date": "2027-05-11",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "web-buena-vista-social-club-2027-05-12",
+   "title": "Buena Vista Social Club",
+   "type": "music",
+   "date": "2027-05-12",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "web-buena-vista-social-club-2027-05-13",
+   "title": "Buena Vista Social Club",
+   "type": "music",
+   "date": "2027-05-13",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "vkc-122617-2027-05-14",
    "title": "Foo Fighters",
    "type": "music",
@@ -3306,6 +3691,17 @@
    "price": null
   },
   {
+   "id": "web-buena-vista-social-club-2027-05-14",
+   "title": "Buena Vista Social Club",
+   "type": "music",
+   "date": "2027-05-14",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "vkc-119746-2027-05-14",
    "title": "The Kansas City Symphony Presents: Schubert’s Ninth",
    "type": "music",
@@ -3316,6 +3712,28 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": null
+  },
+  {
+   "id": "web-buena-vista-social-club-2027-05-15",
+   "title": "Buena Vista Social Club",
+   "type": "music",
+   "date": "2027-05-15",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "web-buena-vista-social-club-2027-05-16",
+   "title": "Buena Vista Social Club",
+   "type": "music",
+   "date": "2027-05-16",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "vkc-99930-2027-05-16",
@@ -3362,6 +3780,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": null
+  },
+  {
+   "id": "web-matchbox-twenty-30-2027-05-20",
+   "title": "Matchbox Twenty - 30",
+   "type": "music",
+   "date": "2027-05-20",
+   "time": null,
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
   },
   {
    "id": "mlb-853524",
@@ -3456,6 +3885,17 @@
    "price": null
   },
   {
+   "id": "web-metallica-m72-world-tour-2027-05-29",
+   "title": "Metallica M72 World Tour",
+   "type": "music",
+   "date": "2027-05-29",
+   "time": null,
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "lat": 39.0489,
+   "lon": -94.4839,
+   "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
+  },
+  {
    "id": "granada-1401-2027-05-30",
    "title": "TX2",
    "type": "music",
@@ -3466,6 +3906,17 @@
    "lat": 38.9617,
    "lon": -95.2361,
    "url": "https://thegranada.com/event/tx2/"
+  },
+  {
+   "id": "web-deftones-north-american-tour-2027-2027-06-02",
+   "title": "Deftones - North American Tour 2027",
+   "type": "music",
+   "date": "2027-06-02",
+   "time": null,
+   "venue": "Morton Amphitheater",
+   "lat": 39.16247,
+   "lon": -94.652326,
+   "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
   },
   {
    "id": "vkc-120033-2027-06-03",
@@ -3925,6 +4376,17 @@
    "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
   },
   {
+   "id": "web-harry-potter-and-the-cursed-child-2027-07-13",
+   "title": "Harry Potter and the Cursed Child",
+   "type": "music",
+   "date": "2027-07-13",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "tmc-2162-2027-07-13-1900",
    "title": "Greta Van Fleet",
    "type": "music",
@@ -3935,6 +4397,39 @@
    "lon": -94.581025,
    "url": "https://www.t-mobilecenter.com/events/detail/gvf2027",
    "price": null
+  },
+  {
+   "id": "web-harry-potter-and-the-cursed-child-2027-07-14",
+   "title": "Harry Potter and the Cursed Child",
+   "type": "music",
+   "date": "2027-07-14",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "web-harry-potter-and-the-cursed-child-2027-07-15",
+   "title": "Harry Potter and the Cursed Child",
+   "type": "music",
+   "date": "2027-07-15",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "web-harry-potter-and-the-cursed-child-2027-07-16",
+   "title": "Harry Potter and the Cursed Child",
+   "type": "music",
+   "date": "2027-07-16",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "vkc-122619-2027-07-16",
@@ -3960,6 +4455,17 @@
    "url": "https://www.mlb.com/gameday/853514"
   },
   {
+   "id": "web-harry-potter-and-the-cursed-child-2027-07-17",
+   "title": "Harry Potter and the Cursed Child",
+   "type": "music",
+   "date": "2027-07-17",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
    "id": "mlb-853507",
    "title": "St. Louis Cardinals at Kansas City Royals",
    "type": "sports",
@@ -3969,6 +4475,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853507"
+  },
+  {
+   "id": "web-harry-potter-and-the-cursed-child-2027-07-18",
+   "title": "Harry Potter and the Cursed Child",
+   "type": "music",
+   "date": "2027-07-18",
+   "time": null,
+   "venue": "Music Hall",
+   "lat": 39.098514,
+   "lon": -94.586706,
+   "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
    "id": "mlb-853512",
@@ -4013,6 +4530,17 @@
    "lat": 39.0517,
    "lon": -94.4803,
    "url": "https://www.mlb.com/gameday/853496"
+  },
+  {
+   "id": "web-kenny-chesney-2027-07-24",
+   "title": "Kenny Chesney",
+   "type": "music",
+   "date": "2027-07-24",
+   "time": null,
+   "venue": "GEHA Field at Arrowhead Stadium",
+   "lat": 39.0489,
+   "lon": -94.4839,
+   "url": "https://www.kshb.com/news/local-news/kenny-chesney-to-take-over-kansas-citys-arrowhead-stadium-in-summer-2027"
   },
   {
    "id": "mlb-853493",
