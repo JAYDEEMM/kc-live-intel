@@ -388,6 +388,8 @@ async function main() {
   for (const feed of VENUE_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => venueFeed(feed, today), previous));
   for (const feed of ARENA_FEEDS) venues.push(...await soft(feed.venue, `${feed.id}-`, () => arenaFeed(feed, today), previous));
   venues.push(...starlightSeason());
+  // Shows the weekly web search proposed and a person approved by merging its pull request (see search.mjs).
+  venues.push(...await readFile('found.json', 'utf8').then((t) => JSON.parse(t).shows).catch(() => []));
   const vkc = await soft('Visit KC', 'vkc-', () => visitKc(previous), previous);
   // Venue feeds before Visit KC: they carry show times, Visit KC doesn't.
   const events = merge(tm, sg, sports, venues, vkc).filter((e) => e.date >= today && e.date <= '2027-12-31');

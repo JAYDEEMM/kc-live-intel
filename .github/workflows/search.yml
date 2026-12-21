@@ -1,0 +1,48 @@
+# Once a week, search the web for big KC shows the daily refresh misses and propose them in a pull request.
+# Nothing reaches the map until a person merges that pull request (see search.mjs).
+name: Weekly web search
+
+on:
+  schedule:
+    - cron: '0 13 * * 1' # Monday morning in Kansas City
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Search
+        run: node search.mjs
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PR_BODY: ${{ runner.temp }}/pr-body.md
+
+      # One open pull request at a time: each week's run replaces the branch and updates the same pull request.
+      - name: Propose new shows
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_BODY: ${{ runner.temp }}/pr-body.md
+        run: |
+          git diff --quiet found.json && { echo "No new shows"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C web-finds
+          git commit -qam "Propose shows found on the web"
+          git push -qf origin web-finds
+          if [ "$(gh pr list --head web-finds --state open --json number -q length)" = "0" ]; then
+            gh pr create --head web-finds --base main --title "Shows found on the web" --body-file "$PR_BODY"
+          else
+            gh pr edit web-finds --body-file "$PR_BODY"
+          fi
