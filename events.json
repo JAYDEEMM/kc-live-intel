@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:31:55.432Z",
+ "updated": "2026-12-21T23:43:16.128Z",
  "events": [
   {
    "id": "espn-401921016",
@@ -1451,17 +1451,6 @@
    "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-01-29-7-05-pm/18244596"
   },
   {
-   "id": "sg-18841858",
-   "title": "Marty Stuart and His Fabulous Superlatives",
-   "type": "music",
-   "date": "2027-01-29",
-   "time": "19:30",
-   "venue": "Muriel Kauffman Theatre at Kauffman Center for the Performing Arts",
-   "lat": 39.0943,
-   "lon": -94.5883,
-   "url": "https://seatgeek.com/marty-stuart-tickets/kansas-city-missouri-muriel-kauffman-theatre-at-kauffman-center-for-the-performing-arts-2027-01-29-7-30-pm/concert/18841858"
-  },
-  {
    "id": "sg-18879131",
    "title": "Julian Lage",
    "type": "music",
@@ -1471,6 +1460,17 @@
    "lat": 39.1003,
    "lon": -94.5872,
    "url": "https://seatgeek.com/julian-lage-tickets/kansas-city-missouri-folly-theater-2027-01-29-7-30-pm/concert/18879131"
+  },
+  {
+   "id": "sg-18841858",
+   "title": "Marty Stuart and His Fabulous Superlatives",
+   "type": "music",
+   "date": "2027-01-29",
+   "time": "19:30",
+   "venue": "Muriel Kauffman Theatre at Kauffman Center for the Performing Arts",
+   "lat": 39.0943,
+   "lon": -94.5883,
+   "url": "https://seatgeek.com/marty-stuart-tickets/kansas-city-missouri-muriel-kauffman-theatre-at-kauffman-center-for-the-performing-arts-2027-01-29-7-30-pm/concert/18841858"
   },
   {
    "id": "vkc-123350-2027-01-29",
@@ -3506,17 +3506,6 @@
    "url": "https://seatgeek.com/wynton-marsalis-tickets/kansas-city-missouri-muriel-kauffman-theatre-at-kauffman-center-for-the-performing-arts-2027-03-09-7-pm/concert/18740086"
   },
   {
-   "id": "sg-18780215",
-   "title": "Comehelpglo",
-   "type": "music",
-   "date": "2027-03-09",
-   "time": "20:00",
-   "venue": "Warehouse On Broadway",
-   "lat": 39.0549,
-   "lon": -94.5906,
-   "url": "https://seatgeek.com/comehelpglo-tickets/kansas-city-missouri-warehouse-on-broadway-2027-03-09-8-pm/concert/18780215"
-  },
-  {
    "id": "sg-18572803",
    "title": "Brooke Alexx",
    "type": "music",
@@ -3539,15 +3528,15 @@
    "url": "https://seatgeek.com/the-strike-tickets/lawrence-kansas-bottleneck-2027-03-09-8-pm/concert/18785027"
   },
   {
-   "id": "sg-18951230",
-   "title": "comehelpglo",
+   "id": "sg-18780215",
+   "title": "Comehelpglo",
    "type": "music",
    "date": "2027-03-09",
    "time": "20:00",
-   "venue": "The Truman",
-   "lat": 39.0953,
-   "lon": -94.5761,
-   "url": "https://seatgeek.com/comehelpglo-tickets/kansas-city-missouri-the-truman-2027-03-09-8-pm/concert/18951230"
+   "venue": "Warehouse On Broadway",
+   "lat": 39.0549,
+   "lon": -94.5906,
+   "url": "https://seatgeek.com/comehelpglo-tickets/kansas-city-missouri-warehouse-on-broadway-2027-03-09-8-pm/concert/18780215"
   },
   {
    "id": "sg-18738950",
@@ -3559,6 +3548,17 @@
    "lat": 39.058,
    "lon": -94.5862,
    "url": "https://seatgeek.com/pepper-tickets/kansas-city-missouri-madrid-theatre-1-2027-03-09-8-pm/concert/18738950"
+  },
+  {
+   "id": "sg-18951230",
+   "title": "comehelpglo",
+   "type": "music",
+   "date": "2027-03-09",
+   "time": "20:00",
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/comehelpglo-tickets/kansas-city-missouri-the-truman-2027-03-09-8-pm/concert/18951230"
   },
   {
    "id": "sg-18744751",
@@ -4242,17 +4242,6 @@
    "url": "https://seatgeek.com/j-roddy-walston-tickets/kansas-city-missouri-recordbar-2027-03-24-7-pm/concert/18938575"
   },
   {
-   "id": "sg-18900091",
-   "title": "Jackopierce",
-   "type": "music",
-   "date": "2027-03-24",
-   "time": "19:30",
-   "venue": "Knuckleheads",
-   "lat": 39.12051,
-   "lon": -94.5488,
-   "url": "https://seatgeek.com/jackopierce-tickets/kansas-city-missouri-knuckleheads-4-2027-03-24-7-30-pm/concert/18900091"
-  },
-  {
    "id": "sg-18869806",
    "title": "Mod Sun",
    "type": "music",
@@ -4262,6 +4251,17 @@
    "lat": 39.0549,
    "lon": -94.5906,
    "url": "https://seatgeek.com/mod-sun-tickets/kansas-city-missouri-warehouse-on-broadway-2027-03-24-7-30-pm/concert/18869806"
+  },
+  {
+   "id": "sg-18900091",
+   "title": "Jackopierce",
+   "type": "music",
+   "date": "2027-03-24",
+   "time": "19:30",
+   "venue": "Knuckleheads",
+   "lat": 39.12051,
+   "lon": -94.5488,
+   "url": "https://seatgeek.com/jackopierce-tickets/kansas-city-missouri-knuckleheads-4-2027-03-24-7-30-pm/concert/18900091"
   },
   {
    "id": "sg-18951221",
