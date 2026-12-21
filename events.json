@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:21:46.855Z",
+ "updated": "2026-12-21T23:26:36.357Z",
  "events": [
   {
    "id": "espn-401921016",
@@ -13,26 +13,37 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921016/siue-kansas-city"
   },
   {
-   "id": "espn-401873139",
+   "id": "sg-18014282",
    "title": "New England Patriots at Kansas City Chiefs",
    "type": "sports",
    "date": "2026-12-21",
    "time": "19:15",
-   "venue": "GEHA Field at Arrowhead Stadium",
+   "venue": "Arrowhead Stadium",
    "lat": 39.0489,
    "lon": -94.4839,
-   "url": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs"
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/12-21-2026-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18014282"
   },
   {
-   "id": "espn-401909794",
-   "title": "Indiana State Sycamores at Kansas Jayhawks",
+   "id": "sg-18596132",
+   "title": "Lindenwood Lions at Kansas City Roos Womens Basketball",
+   "type": "sports",
+   "date": "2026-12-22",
+   "time": "14:00",
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-womens-basketball-tickets/ncaa-womens-basketball/2026-12-22-2-pm/18596132"
+  },
+  {
+   "id": "sg-18281996",
+   "title": "Indiana State Sycamores at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2026-12-22",
    "time": "17:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909794/indiana-st-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2026-12-22-5-pm/18281996"
   },
   {
    "id": "vkc-121928-2026-12-22",
@@ -107,51 +118,114 @@
    "price": "Free"
   },
   {
-   "id": "cda-367-2026-12-26-1805",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244580",
+   "title": "Wichita Thunder at Kansas City Mavericks",
    "type": "sports",
    "date": "2026-12-26",
    "time": "18:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2026-12-26-6-05-pm/18244580"
   },
   {
-   "id": "espn-401873153",
+   "id": "sg-18970842",
+   "title": "Capochino",
+   "type": "music",
+   "date": "2026-12-26",
+   "time": "21:30",
+   "venue": "Aura Kansas City Nightclub",
+   "lat": 39.0572,
+   "lon": -94.5864,
+   "url": "https://seatgeek.com/capochino-tickets/kansas-city-missouri-aura-kansas-city-nightclub-2026-12-26-9-30-pm/concert/18970842"
+  },
+  {
+   "id": "sg-18266836",
+   "title": "VIP Tailgate Party: San Francisco 49ers at Kansas City Chiefs",
+   "type": "sports",
+   "date": "2026-12-27",
+   "time": "11:25",
+   "venue": "Arrowhead Stadium",
+   "lat": 39.0489,
+   "lon": -94.4839,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tailgates-tickets/12-27-2026-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18266836"
+  },
+  {
+   "id": "sg-18014286",
    "title": "San Francisco 49ers at Kansas City Chiefs",
    "type": "sports",
    "date": "2026-12-27",
    "time": "15:25",
-   "venue": "GEHA Field at Arrowhead Stadium",
+   "venue": "Arrowhead Stadium",
    "lat": 39.0489,
    "lon": -94.4839,
-   "url": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs"
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/12-27-2026-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18014286"
   },
   {
-   "id": "cda-367-2026-12-27-1605",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18392313",
+   "title": "Mannheim Steamroller Christmas",
+   "type": "music",
+   "date": "2026-12-27",
+   "time": "15:30",
+   "venue": "Muriel Kauffman Theatre at Kauffman Center for the Performing Arts",
+   "lat": 39.0943,
+   "lon": -94.5883,
+   "url": "https://seatgeek.com/mannheim-steamroller-christmas-tickets/kansas-city-missouri-muriel-kauffman-theatre-at-kauffman-center-for-the-performing-arts-2026-12-27-3-30-pm/concert/18392313"
+  },
+  {
+   "id": "sg-18244582",
+   "title": "Wichita Thunder at Kansas City Mavericks",
    "type": "sports",
    "date": "2026-12-27",
    "time": "16:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2026-12-27-4-05-pm/18244582"
   },
   {
-   "id": "tmc-2153-2026-12-29-1500",
+   "id": "sg-18709849",
+   "title": "Mannheim Steamroller Christmas",
+   "type": "music",
+   "date": "2026-12-27",
+   "time": "19:30",
+   "venue": "Muriel Kauffman Theatre at Kauffman Center for the Performing Arts",
+   "lat": 39.0943,
+   "lon": -94.5883,
+   "url": "https://seatgeek.com/mannheim-steamroller-christmas-tickets/kansas-city-missouri-muriel-kauffman-theatre-at-kauffman-center-for-the-performing-arts-2026-12-27-7-30-pm/concert/18709849"
+  },
+  {
+   "id": "sg-18239937",
+   "title": "DJ Heather",
+   "type": "music",
+   "date": "2026-12-27",
+   "time": "20:00",
+   "venue": "Warehouse On Broadway",
+   "lat": 39.0549,
+   "lon": -94.5906,
+   "url": "https://seatgeek.com/dj-heather-tickets/kansas-city-missouri-warehouse-on-broadway-2026-12-27-8-pm/concert/18239937"
+  },
+  {
+   "id": "sg-18865593",
+   "title": "Guilt Trip",
+   "type": "music",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "venue": "Bottleneck - Lawrence",
+   "lat": 38.969837,
+   "lon": -95.235054,
+   "url": "https://seatgeek.com/guilt-trip-tickets/lawrence-kansas-bottleneck-2026-12-28-7-pm/concert/18865593"
+  },
+  {
+   "id": "sg-18573521",
    "title": "Trans-Siberian Orchestra",
    "type": "music",
    "date": "2026-12-29",
    "time": "15:00",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/tso2026",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-3-pm/concert/18573521"
   },
   {
    "id": "vkc-121940-2026-12-29",
@@ -166,50 +240,59 @@
    "price": null
   },
   {
-   "id": "espn-401909795",
-   "title": "LSU New Orleans Privateers at Kansas Jayhawks",
+   "id": "sg-18281998",
+   "title": "New Orleans Privateers at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2026-12-29",
    "time": "19:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909795/lsu-n-orleans-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2026-12-29-7-pm/18281998"
   },
   {
-   "id": "tmc-2153-2026-12-29-1930",
+   "id": "sg-18573526",
    "title": "Trans-Siberian Orchestra",
    "type": "music",
    "date": "2026-12-29",
    "time": "19:30",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/tso2026",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-7-30-pm/concert/18573526"
   },
   {
-   "id": "cda-338-2026-12-30-1900",
-   "title": "Kansas City Comets",
+   "id": "sg-18596133",
+   "title": "Saint Mary Spires at Kansas City Roos Womens Basketball",
    "type": "sports",
    "date": "2026-12-30",
-   "time": "19:00",
-   "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
-   "price": null
+   "time": "17:30",
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-womens-basketball-tickets/ncaa-womens-basketball/2026-12-30-5-30-pm/18596133"
   },
   {
-   "id": "espn-401921017",
-   "title": "Lincoln (MO) Blue Tigers at Kansas City Roos",
+   "id": "sg-18674690",
+   "title": "St. Louis Ambush at Kansas City Comets",
+   "type": "sports",
+   "date": "2026-12-30",
+   "time": "19:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-comets-tickets/soccer/2026-12-30-7-05-pm/18674690"
+  },
+  {
+   "id": "sg-18999089",
+   "title": "Lincoln (MO) Blue Tigers at Kansas City Roos Mens Basketball",
    "type": "sports",
    "date": "2026-12-30",
    "time": "19:30",
-   "venue": "Swinney Center",
-   "lat": 39.0335,
-   "lon": -94.5786,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921017/lincoln-mo-kansas-city"
+   "venue": "Municipal Auditorium - Kansas City",
+   "lat": 39.0979,
+   "lon": -94.5863,
+   "url": "https://seatgeek.com/kansas-city-roos-mens-basketball-tickets/ncaa-basketball/2026-12-30-7-30-pm/18999089"
   },
   {
    "id": "bottleneck-2279-2026-12-30",
@@ -236,16 +319,37 @@
    "url": "https://thebottlenecklive.com/event/new-years-eve-with-neon-dance-party/"
   },
   {
-   "id": "cda-367-2026-12-31-1905",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244585",
+   "title": "Tulsa Oilers at Kansas City Mavericks",
    "type": "sports",
    "date": "2026-12-31",
    "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2026-12-31-7-05-pm/18244585"
+  },
+  {
+   "id": "sg-18792149",
+   "title": "The Elders",
+   "type": "music",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "venue": "Uptown Theater - KC",
+   "lat": 39.0611,
+   "lon": -94.5908,
+   "url": "https://seatgeek.com/the-elders-tickets/kansas-city-missouri-uptown-theater-kc-2026-12-31-8-pm/concert/18792149"
+  },
+  {
+   "id": "sg-18884532",
+   "title": "Split Lip Rayfield",
+   "type": "music",
+   "date": "2026-12-31",
+   "time": "20:30",
+   "venue": "The Granada",
+   "lat": 38.9648,
+   "lon": -95.2356,
+   "url": "https://seatgeek.com/split-lip-rayfield-tickets/lawrence-kansas-the-granada-2-2026-12-31-8-30-pm/concert/18884532"
   },
   {
    "id": "granada-1340-2026-12-31",
@@ -260,27 +364,59 @@
    "url": "https://thegranada.com/event/split-lip-rayfield/"
   },
   {
-   "id": "cda-367-2027-01-01-1905",
-   "title": "Kansas City Mavericks",
+   "id": "sg-19043257",
+   "title": "Astro",
+   "type": "music",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "venue": "Warehouse On Broadway",
+   "lat": 39.0549,
+   "lon": -94.5906,
+   "url": "https://seatgeek.com/astro-tickets/kansas-city-missouri-warehouse-on-broadway-2026-12-31-9-pm/concert/19043257"
+  },
+  {
+   "id": "sg-18637787",
+   "title": "Cyclops",
+   "type": "music",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "venue": "Madrid Theatre - Kansas City",
+   "lat": 39.058,
+   "lon": -94.5862,
+   "url": "https://seatgeek.com/cyclops-tickets/kansas-city-missouri-madrid-theatre-1-2026-12-31-9-pm/concert/18637787"
+  },
+  {
+   "id": "sg-18244588",
+   "title": "Tulsa Oilers at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-01",
    "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-01-01-7-05-pm/18244588"
   },
   {
-   "id": "espn-401922776",
-   "title": "West Virginia Mountaineers at Kansas Jayhawks",
+   "id": "sg-18603019",
+   "title": "West Virginia Mountaineers at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2027-01-02",
    "time": "12:30",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922776/west-virginia-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2027-01-02-12-30-pm/18603019"
+  },
+  {
+   "id": "sg-18999090",
+   "title": "Spurgeon University Knights at Kansas City Roos Mens Basketball",
+   "type": "sports",
+   "date": "2027-01-02",
+   "time": "14:00",
+   "venue": "Municipal Auditorium - Kansas City",
+   "lat": 39.0979,
+   "lon": -94.5863,
+   "url": "https://seatgeek.com/kansas-city-roos-mens-basketball-tickets/ncaa-basketball/2027-01-02-2-pm/18999090"
   },
   {
    "id": "espn-401921018",
@@ -306,6 +442,17 @@
    "price": null
   },
   {
+   "id": "sg-19003905",
+   "title": "The Westerlies",
+   "type": "music",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "venue": "recordBar",
+   "lat": 39.095,
+   "lon": -94.5815,
+   "url": "https://seatgeek.com/the-westerlies-tickets/kansas-city-missouri-recordbar-2027-01-02-7-30-pm/concert/19003905"
+  },
+  {
    "id": "web-the-bodyguard-2027-01-05",
    "title": "The Bodyguard",
    "type": "music",
@@ -328,27 +475,26 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "espn-401922881",
-   "title": "Arizona Wildcats at Kansas Jayhawks",
+   "id": "sg-18602131",
+   "title": "Arizona Wildcats at Kansas Jayhawks Womens Basketball",
    "type": "sports",
    "date": "2027-01-06",
    "time": "18:30",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922881/arizona-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-womens-basketball-tickets/ncaa-womens-basketball/2027-01-06-6-30-pm/18602131"
   },
   {
-   "id": "cda-367-2027-01-06-1905",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244590",
+   "title": "Wichita Thunder at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-06",
    "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-01-06-7-05-pm/18244590"
   },
   {
    "id": "web-the-bodyguard-2027-01-07",
@@ -362,6 +508,17 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
+   "id": "sg-18999092",
+   "title": "South Dakota State Jackrabbits at Kansas City Roos Mens Basketball",
+   "type": "sports",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "venue": "Municipal Auditorium - Kansas City",
+   "lat": 39.0979,
+   "lon": -94.5863,
+   "url": "https://seatgeek.com/kansas-city-roos-mens-basketball-tickets/ncaa-basketball/2027-01-07-7-pm/18999092"
+  },
+  {
    "id": "espn-401905700",
    "title": "South Dakota State Jackrabbits at Kansas City Roos",
    "type": "sports",
@@ -373,6 +530,17 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905700/s-dakota-st-kansas-city"
   },
   {
+   "id": "sg-18973848",
+   "title": "Open Mic",
+   "type": "music",
+   "date": "2027-01-07",
+   "time": "21:30",
+   "venue": "The Comedy Club of Kansas City",
+   "lat": 38.9425,
+   "lon": -94.6063,
+   "url": "https://seatgeek.com/open-mic-tickets/kansas-city-missouri-the-comedy-club-of-kansas-city-2027-01-07-9-30-pm/concert/18973848"
+  },
+  {
    "id": "web-the-bodyguard-2027-01-08",
    "title": "The Bodyguard",
    "type": "music",
@@ -382,6 +550,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "sg-18859814",
+   "title": "boy 2000",
+   "type": "music",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "venue": "Encore at The Uptown Theater",
+   "lat": 39.0608,
+   "lon": -94.5912,
+   "url": "https://seatgeek.com/boy-2000-tickets/kansas-city-missouri-encore-at-the-uptown-theater-2027-01-08-8-pm/concert/18859814"
   },
   {
    "id": "granada-1372-2027-01-08",
@@ -430,6 +609,17 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
+   "id": "sg-18999093",
+   "title": "South Dakota Coyotes at Kansas City Roos Mens Basketball",
+   "type": "sports",
+   "date": "2027-01-09",
+   "time": "14:00",
+   "venue": "Municipal Auditorium - Kansas City",
+   "lat": 39.0979,
+   "lon": -94.5863,
+   "url": "https://seatgeek.com/kansas-city-roos-mens-basketball-tickets/ncaa-basketball/2027-01-09-2-pm/18999093"
+  },
+  {
    "id": "espn-401905702",
    "title": "South Dakota Coyotes at Kansas City Roos",
    "type": "sports",
@@ -441,15 +631,15 @@
    "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905702/south-dakota-kansas-city"
   },
   {
-   "id": "espn-401922890",
-   "title": "Baylor Bears at Kansas Jayhawks",
+   "id": "sg-18602133",
+   "title": "Baylor Bears at Kansas Jayhawks Womens Basketball",
    "type": "sports",
    "date": "2027-01-09",
    "time": "19:30",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922890/baylor-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-womens-basketball-tickets/ncaa-womens-basketball/2027-01-09-7-30-pm/18602133"
   },
   {
    "id": "vkc-115452-2027-01-09",
@@ -462,6 +652,39 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$35 and up"
+  },
+  {
+   "id": "sg-18910088",
+   "title": "Candlelight: Neo-Soul Favorites",
+   "type": "music",
+   "date": "2027-01-09",
+   "time": "20:45",
+   "venue": "Unity Temple on the Plaza",
+   "lat": 39.0395,
+   "lon": -94.5913,
+   "url": "https://seatgeek.com/candlelight-neo-soul-favorites-tickets/kansas-city-missouri-unity-temple-on-the-plaza-2027-01-09-8-45-pm/concert/18910088"
+  },
+  {
+   "id": "sg-18280591",
+   "title": "VIP Tailgate Party: Las Vegas Raiders at Kansas City Chiefs",
+   "type": "sports",
+   "date": "2027-01-10",
+   "time": null,
+   "venue": "Arrowhead Stadium",
+   "lat": 39.0489,
+   "lon": -94.4839,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tailgates-tickets/1-10-2027-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18280591"
+  },
+  {
+   "id": "sg-18014272",
+   "title": "Las Vegas Raiders at Kansas City Chiefs",
+   "type": "sports",
+   "date": "2027-01-10",
+   "time": null,
+   "venue": "Arrowhead Stadium",
+   "lat": 39.0489,
+   "lon": -94.4839,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/1-10-2027-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18014272"
   },
   {
    "id": "web-the-bodyguard-2027-01-10",
@@ -487,15 +710,48 @@
    "price": "$35 and up"
   },
   {
-   "id": "espn-401922799",
-   "title": "Colorado Buffaloes at Kansas Jayhawks",
+   "id": "sg-18752614",
+   "title": "Lorraine",
+   "type": "music",
+   "date": "2027-01-12",
+   "time": "19:30",
+   "venue": "The Rino",
+   "lat": 39.1423,
+   "lon": -94.5765,
+   "url": "https://seatgeek.com/lorraine-tickets/north-kansas-city-missouri-the-rino-2027-01-12-7-30-pm/concert/18752614"
+  },
+  {
+   "id": "sg-18603017",
+   "title": "Colorado Buffaloes at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2027-01-13",
    "time": "20:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922799/colorado-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2027-01-13-8-pm/18603017"
+  },
+  {
+   "id": "sg-18412302",
+   "title": "North Dakota State Bison at Kansas City Roos Womens Basketball",
+   "type": "sports",
+   "date": "2027-01-14",
+   "time": "19:00",
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-womens-basketball-tickets/ncaa-womens-basketball/2027-01-14-7-pm/18412302"
+  },
+  {
+   "id": "sg-18951234",
+   "title": "Nardo Wick",
+   "type": "music",
+   "date": "2027-01-14",
+   "time": "20:00",
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/nardo-wick-tickets/kansas-city-missouri-the-truman-2027-01-14-8-pm/concert/18951234"
   },
   {
    "id": "vkc-115456-2027-01-14",
@@ -522,6 +778,17 @@
    "price": "$10"
   },
   {
+   "id": "sg-18581852",
+   "title": "Monster Jam",
+   "type": "sports",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/monster-jam-tickets/monster-truck/2027-01-15-7-pm/18581852"
+  },
+  {
    "id": "vkc-123547-2027-01-15",
    "title": "Blues Kitchen Live! – The Genius of Leadbelly",
    "type": "music",
@@ -534,16 +801,15 @@
    "price": "$20; $10 under 21"
   },
   {
-   "id": "cda-367-2027-01-15-1905",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244591",
+   "title": "Toledo Walleye at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-15",
    "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-01-15-7-05-pm/18244591"
   },
   {
    "id": "vkc-115459-2027-01-15",
@@ -558,15 +824,37 @@
    "price": "$35 and up"
   },
   {
-   "id": "espn-401922802",
-   "title": "UCF Knights at Kansas Jayhawks",
+   "id": "sg-18581854",
+   "title": "Monster Jam",
+   "type": "sports",
+   "date": "2027-01-16",
+   "time": "12:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/monster-jam-tickets/monster-truck/2027-01-16-12-pm/18581854"
+  },
+  {
+   "id": "sg-18603020",
+   "title": "UCF Knights at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2027-01-16",
    "time": "13:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922802/ucf-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2027-01-16-1-pm/18603020"
+  },
+  {
+   "id": "sg-18412301",
+   "title": "North Dakota Fighting Hawks at Kansas City Roos Womens Basketball",
+   "type": "sports",
+   "date": "2027-01-16",
+   "time": "14:00",
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-womens-basketball-tickets/ncaa-womens-basketball/2027-01-16-2-pm/18412301"
   },
   {
    "id": "bottleneck-2226-2027-01-16",
@@ -581,16 +869,37 @@
    "url": "https://thebottlenecklive.com/event/jacki-becker-fuck-cancer-benefit-show-night-1/"
   },
   {
-   "id": "cda-367-2027-01-16-1805",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18581856",
+   "title": "Monster Jam",
+   "type": "sports",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/monster-jam-tickets/monster-truck/2027-01-16-6-pm/18581856"
+  },
+  {
+   "id": "sg-18244594",
+   "title": "Toledo Walleye at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-16",
    "time": "18:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-01-16-6-05-pm/18244594"
+  },
+  {
+   "id": "sg-19007441",
+   "title": "Extreme Dwarfanators Wrestling",
+   "type": "sports",
+   "date": "2027-01-16",
+   "time": "20:00",
+   "venue": "Shawnee Civic Centre",
+   "lat": 39.02084,
+   "lon": -94.74604,
+   "url": "https://seatgeek.com/extreme-dwarfanators-wrestling-tickets/wrestling/2027-01-16-8-pm/19007441"
   },
   {
    "id": "vkc-115462-2027-01-16",
@@ -617,6 +926,28 @@
    "url": "https://thegranada.com/event/latino-landia-pala-calle/"
   },
   {
+   "id": "sg-18727100",
+   "title": "TBD at Kansas City Chiefs - AFC Wild Card",
+   "type": "sports",
+   "date": "2027-01-17",
+   "time": null,
+   "venue": "Arrowhead Stadium",
+   "lat": 39.0489,
+   "lon": -94.4839,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/1-17-2027-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18727100"
+  },
+  {
+   "id": "sg-18581857",
+   "title": "Monster Jam",
+   "type": "sports",
+   "date": "2027-01-17",
+   "time": "12:00",
+   "venue": "T-Mobile Center",
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/monster-jam-tickets/monster-truck/2027-01-17-12-pm/18581857"
+  },
+  {
    "id": "vkc-115464-2027-01-17",
    "title": "The Kansas City Symphony Presents: Dvořák’s Eighth and Mozart with Blake Pouliot",
    "type": "music",
@@ -629,16 +960,15 @@
    "price": "$35 and up"
   },
   {
-   "id": "cda-338-2027-01-17-1600",
-   "title": "Kansas City Comets",
+   "id": "sg-18674692",
+   "title": "Tacoma Stars at Kansas City Comets",
    "type": "sports",
    "date": "2027-01-17",
-   "time": "16:00",
+   "time": "16:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-comets-tickets/soccer/2027-01-17-4-05-pm/18674692"
   },
   {
    "id": "bottleneck-2229-2027-01-17",
@@ -653,27 +983,48 @@
    "url": "https://thebottlenecklive.com/event/jacki-becker-fuck-cancer-benefit-show-night-2/"
   },
   {
-   "id": "vkc-123320-2027-01-17",
-   "title": "An Evening With Kenny G",
+   "id": "sg-18599384",
+   "title": "Kenny G",
    "type": "music",
    "date": "2027-01-17",
    "time": "19:00",
-   "venue": "The Midland Theatre",
-   "url": "https://www.visitkc.com/events/an-evening-with-kenny-g/",
-   "lat": 39.098852,
-   "lon": -94.58346,
-   "price": null
+   "venue": "The Midland Theatre - MO",
+   "lat": 39.0989,
+   "lon": -94.5838,
+   "url": "https://seatgeek.com/kenny-g-tickets/kansas-city-missouri-the-midland-theatre-mo-2027-01-17-7-pm/concert/18599384"
   },
   {
-   "id": "espn-401922915",
-   "title": "Iowa State Cyclones at Kansas Jayhawks",
+   "id": "sg-18693218",
+   "title": "Raynes",
+   "type": "music",
+   "date": "2027-01-17",
+   "time": "20:00",
+   "venue": "recordBar",
+   "lat": 39.095,
+   "lon": -94.5815,
+   "url": "https://seatgeek.com/raynes-tickets/kansas-city-missouri-recordbar-2027-01-17-8-pm/concert/18693218"
+  },
+  {
+   "id": "sg-18593678",
+   "title": "Smith & Myers with Brian Dunne",
+   "type": "music",
+   "date": "2027-01-19",
+   "time": "19:30",
+   "venue": "Uptown Theater - KC",
+   "lat": 39.0611,
+   "lon": -94.5908,
+   "url": "https://seatgeek.com/smith-myers-tickets/kansas-city-missouri-uptown-theater-kc-2027-01-19-7-30-pm/concert/18593678"
+  },
+  {
+   "id": "sg-18602130",
+   "title": "Iowa State Cyclones at Kansas Jayhawks Womens Basketball",
    "type": "sports",
    "date": "2027-01-20",
    "time": "18:30",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922915/iowa-state-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-womens-basketball-tickets/ncaa-womens-basketball/2027-01-20-6-30-pm/18602130"
   },
   {
    "id": "vkc-123335-2027-01-20",
@@ -686,6 +1037,28 @@
    "lat": 39.08243,
    "lon": -94.582573,
    "price": null
+  },
+  {
+   "id": "sg-18406437",
+   "title": "Madds Buckley",
+   "type": "music",
+   "date": "2027-01-20",
+   "time": "20:00",
+   "venue": "Encore at The Uptown Theater",
+   "lat": 39.0608,
+   "lon": -94.5912,
+   "url": "https://seatgeek.com/madds-buckley-tickets/kansas-city-missouri-encore-at-the-uptown-theater-2027-01-20-8-pm/concert/18406437"
+  },
+  {
+   "id": "sg-18999094",
+   "title": "Omaha Mavericks at Kansas City Roos Mens Basketball",
+   "type": "sports",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "venue": "Municipal Auditorium - Kansas City",
+   "lat": 39.0979,
+   "lon": -94.5863,
+   "url": "https://seatgeek.com/kansas-city-roos-mens-basketball-tickets/ncaa-basketball/2027-01-21-7-pm/18999094"
   },
   {
    "id": "espn-401905714",
@@ -711,16 +1084,15 @@
    "price": null
   },
   {
-   "id": "bottleneck-2135-2027-01-21",
+   "id": "sg-18694991",
    "title": "Lotus",
    "type": "music",
    "date": "2027-01-21",
    "time": "20:00",
-   "price": "$30–$35",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/lotus/"
+   "venue": "Bottleneck - Lawrence",
+   "lat": 38.969837,
+   "lon": -95.235054,
+   "url": "https://seatgeek.com/lotus-tickets/lawrence-kansas-bottleneck-2027-01-21-8-pm/concert/18694991"
   },
   {
    "id": "folly-10000089-2027-01-22",
@@ -747,16 +1119,26 @@
    "price": null
   },
   {
-   "id": "bottleneck-2219-2027-01-22",
-   "title": "William Elliott Whitmore & Will Hoge",
+   "id": "sg-19072599",
+   "title": "J. Worra",
    "type": "music",
    "date": "2027-01-22",
    "time": "20:00",
-   "price": "$22–$25",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/william-elliott-whitmore-will-hoge/"
+   "venue": "Mosaic",
+   "lat": 39.0979,
+   "lon": -94.5819,
+   "url": "https://seatgeek.com/j-worra-tickets/kansas-city-missouri-mosaic-2027-01-22-8-pm/concert/19072599"
+  },
+  {
+   "id": "sg-19046612",
+   "title": "William Elliott Whitmore",
+   "type": "music",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "venue": "Bottleneck - Lawrence",
+   "lat": 38.969837,
+   "lon": -95.235054,
+   "url": "https://seatgeek.com/william-elliott-whitmore-tickets/lawrence-kansas-bottleneck-2027-01-22-8-pm/concert/19046612"
   },
   {
    "id": "vkc-122767-2027-01-22",
@@ -771,18 +1153,6 @@
    "price": "$35 and up"
   },
   {
-   "id": "vkc-121832-2027-01-22",
-   "title": "J. WORRA",
-   "type": "music",
-   "date": "2027-01-22",
-   "time": "20:00",
-   "venue": "Mosaic Ultra Lounge",
-   "url": "https://www.visitkc.com/events/j-worra/",
-   "lat": 39.09781,
-   "lon": -94.582172,
-   "price": null
-  },
-  {
    "id": "folly-10000090-2027-01-23",
    "title": "Aha! Cabaret: Thanks, We’ll Call You",
    "type": "music",
@@ -795,18 +1165,6 @@
    "url": "https://follytheater.org/event/aha-cabaret-thanks-well-call-you/2027-01-23/1/"
   },
   {
-   "id": "cda-338-2027-01-23-1800",
-   "title": "Kansas City Comets",
-   "type": "sports",
-   "date": "2027-01-23",
-   "time": "18:00",
-   "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
-   "price": null
-  },
-  {
    "id": "tmc-2172-2027-01-23-1800",
    "title": "Winter Jam",
    "type": "music",
@@ -817,6 +1175,39 @@
    "lon": -94.581025,
    "url": "https://www.t-mobilecenter.com/events/detail/wj2027",
    "price": "$15 donation at the door"
+  },
+  {
+   "id": "sg-18674694",
+   "title": "Empire Strykers at Kansas City Comets",
+   "type": "sports",
+   "date": "2027-01-23",
+   "time": "18:05",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-comets-tickets/soccer/2027-01-23-6-05-pm/18674694"
+  },
+  {
+   "id": "sg-18917613",
+   "title": "Chinese New Year Gala",
+   "type": "music",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "venue": "Muriel Kauffman Theatre at Kauffman Center for the Performing Arts",
+   "lat": 39.0943,
+   "lon": -94.5883,
+   "url": "https://seatgeek.com/chinese-new-year-gala-tickets/kansas-city-missouri-muriel-kauffman-theatre-at-kauffman-center-for-the-performing-arts-2027-01-23-7-pm/music-festival/18917613"
+  },
+  {
+   "id": "sg-18999101",
+   "title": "St. Thomas Tommies at Kansas City Roos Mens Basketball",
+   "type": "sports",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "venue": "Municipal Auditorium - Kansas City",
+   "lat": 39.0979,
+   "lon": -94.5863,
+   "url": "https://seatgeek.com/kansas-city-roos-mens-basketball-tickets/ncaa-basketball/2027-01-23-7-pm/18999101"
   },
   {
    "id": "espn-401905717",
@@ -854,28 +1245,15 @@
    "price": null
   },
   {
-   "id": "bottleneck-2107-2027-01-23",
+   "id": "sg-18894526",
    "title": "Jon Spencer",
    "type": "music",
    "date": "2027-01-23",
    "time": "20:00",
-   "price": "$25",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/jon-spencer/"
-  },
-  {
-   "id": "vkc-122770-2027-01-23",
-   "title": "Classical Celebration: Mozart and Haydn with The Kansas City Symphony",
-   "type": "music",
-   "date": "2027-01-23",
-   "time": "20:00",
-   "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/classical-celebration-mozart-and-haydn-with-the-kansas-city-symphony/",
-   "lat": 39.093669,
-   "lon": -94.588689,
-   "price": "$35 and up"
+   "venue": "Bottleneck - Lawrence",
+   "lat": 38.969837,
+   "lon": -95.235054,
+   "url": "https://seatgeek.com/jon-spencer-tickets/lawrence-kansas-bottleneck-2027-01-23-8-pm/concert/18894526"
   },
   {
    "id": "granada-1355-2027-01-23",
@@ -890,16 +1268,15 @@
    "url": "https://thegranada.com/event/i-heart-rb/"
   },
   {
-   "id": "vkc-99226-2027-01-24",
-   "title": "Skerryvore",
-   "type": "music",
+   "id": "sg-18727098",
+   "title": "TBD at Kansas City Chiefs - AFC Divisional Round",
+   "type": "sports",
    "date": "2027-01-24",
    "time": null,
-   "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/skerryvore/",
-   "lat": 38.9252624,
-   "lon": -94.7279145,
-   "price": "$25–$45"
+   "venue": "Arrowhead Stadium",
+   "lat": 39.0489,
+   "lon": -94.4839,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/1-24-2027-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18727098"
   },
   {
    "id": "vkc-122772-2027-01-24",
@@ -938,6 +1315,17 @@
    "url": "https://follytheater.org/event/aha-cabaret-thanks-well-call-you/2027-01-24/"
   },
   {
+   "id": "sg-18932876",
+   "title": "Skerryvore",
+   "type": "music",
+   "date": "2027-01-24",
+   "time": "19:00",
+   "venue": "Midwest Trust Center at Johnson County Community College",
+   "lat": 38.9238,
+   "lon": -94.7306,
+   "url": "https://seatgeek.com/skerryvore-tickets/overland-park-kansas-midwest-trust-center-at-johnson-county-community-college-2027-01-24-7-pm/concert/18932876"
+  },
+  {
    "id": "web-six-2027-01-26",
    "title": "Six",
    "type": "music",
@@ -960,15 +1348,15 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "espn-401922925",
-   "title": "Arizona State Sun Devils at Kansas Jayhawks",
+   "id": "sg-18602132",
+   "title": "Arizona State Sun Devils at Kansas Jayhawks Womens Basketball",
    "type": "sports",
    "date": "2027-01-27",
    "time": "18:30",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922925/arizona-st-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-womens-basketball-tickets/ncaa-womens-basketball/2027-01-27-6-30-pm/18602132"
   },
   {
    "id": "vkc-123346-2027-01-27",
@@ -992,6 +1380,17 @@
    "lat": 39.098514,
    "lon": -94.586706,
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "sg-18973790",
+   "title": "Dave Hill",
+   "type": "music",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "venue": "The Comedy Club of Kansas City",
+   "lat": 38.9425,
+   "lon": -94.6063,
+   "url": "https://seatgeek.com/dave-hill-tickets/kansas-city-missouri-the-comedy-club-of-kansas-city-2027-01-28-7-pm/concert/18973790"
   },
   {
    "id": "vkc-115466-2027-01-28",
@@ -1018,6 +1417,17 @@
    "price": null
   },
   {
+   "id": "sg-18884536",
+   "title": "Casey Donahew",
+   "type": "music",
+   "date": "2027-01-28",
+   "time": "20:00",
+   "venue": "The Granada",
+   "lat": 38.9648,
+   "lon": -95.2356,
+   "url": "https://seatgeek.com/casey-donahew-tickets/lawrence-kansas-the-granada-2-2027-01-28-8-pm/concert/18884536"
+  },
+  {
    "id": "granada-1337-2027-01-28",
    "title": "Casey Donahew",
    "type": "music",
@@ -1041,40 +1451,48 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "vkc-115469-2027-01-29",
-   "title": "The Kansas City Symphony Presents: Harry Potter and the Prisoner of Azkaban in Concert",
+   "id": "sg-18973792",
+   "title": "Dave Hill",
    "type": "music",
    "date": "2027-01-29",
-   "time": "19:00",
-   "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-harry-potter-and-the-prisoner-of-azkaban-in-concert/",
-   "lat": 39.093669,
-   "lon": -94.588689,
-   "price": "$61 and up"
+   "time": "18:00",
+   "venue": "The Comedy Club of Kansas City",
+   "lat": 38.9425,
+   "lon": -94.6063,
+   "url": "https://seatgeek.com/dave-hill-tickets/kansas-city-missouri-the-comedy-club-of-kansas-city-2027-01-29-6-pm/concert/18973792"
   },
   {
-   "id": "cda-367-2027-01-29-1905",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244596",
+   "title": "Rapid City Rush at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-29",
    "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-01-29-7-05-pm/18244596"
   },
   {
-   "id": "folly-1390-2027-01-29",
+   "id": "sg-18841858",
+   "title": "Marty Stuart and His Fabulous Superlatives",
+   "type": "music",
+   "date": "2027-01-29",
+   "time": "19:30",
+   "venue": "Muriel Kauffman Theatre at Kauffman Center for the Performing Arts",
+   "lat": 39.0943,
+   "lon": -94.5883,
+   "url": "https://seatgeek.com/marty-stuart-tickets/kansas-city-missouri-muriel-kauffman-theatre-at-kauffman-center-for-the-performing-arts-2027-01-29-7-30-pm/concert/18841858"
+  },
+  {
+   "id": "sg-18879131",
    "title": "Julian Lage",
    "type": "music",
    "date": "2027-01-29",
    "time": "19:30",
-   "price": "$29.50–$69.50",
    "venue": "Folly Theater",
-   "lat": 39.0997,
-   "lon": -94.5867,
-   "url": "https://follytheater.org/event/julian-lage/"
+   "lat": 39.1003,
+   "lon": -94.5872,
+   "url": "https://seatgeek.com/julian-lage-tickets/kansas-city-missouri-folly-theater-2027-01-29-7-30-pm/concert/18879131"
   },
   {
    "id": "vkc-123350-2027-01-29",
@@ -1087,6 +1505,28 @@
    "lat": 39.08243,
    "lon": -94.582573,
    "price": null
+  },
+  {
+   "id": "sg-18754379",
+   "title": "Neil Forever",
+   "type": "music",
+   "date": "2027-01-29",
+   "time": "20:00",
+   "venue": "Uptown Theater - KC",
+   "lat": 39.0611,
+   "lon": -94.5908,
+   "url": "https://seatgeek.com/neil-forever-tickets/kansas-city-missouri-uptown-theater-kc-2027-01-29-8-pm/concert/18754379"
+  },
+  {
+   "id": "sg-18973793",
+   "title": "Dave Hill",
+   "type": "music",
+   "date": "2027-01-29",
+   "time": "20:30",
+   "venue": "The Comedy Club of Kansas City",
+   "lat": 38.9425,
+   "lon": -94.6063,
+   "url": "https://seatgeek.com/dave-hill-tickets/kansas-city-missouri-the-comedy-club-of-kansas-city-2027-01-29-8-30-pm/concert/18973793"
   },
   {
    "id": "vkc-99229-2027-01-30",
@@ -1124,15 +1564,15 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "espn-401922699",
-   "title": "Oklahoma State Cowboys at Kansas Jayhawks",
+   "id": "sg-18603018",
+   "title": "Oklahoma State Cowboys at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2027-01-30",
    "time": "11:30",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922699/oklahoma-st-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2027-01-30-11-30-am/18603018"
   },
   {
    "id": "vkc-115473-2027-01-30",
@@ -1147,27 +1587,26 @@
    "price": "$61 and up"
   },
   {
-   "id": "cda-367-2027-01-30-1805",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18973794",
+   "title": "Dave Hill",
+   "type": "music",
+   "date": "2027-01-30",
+   "time": "18:00",
+   "venue": "The Comedy Club of Kansas City",
+   "lat": 38.9425,
+   "lon": -94.6063,
+   "url": "https://seatgeek.com/dave-hill-tickets/kansas-city-missouri-the-comedy-club-of-kansas-city-2027-01-30-6-pm/concert/18973794"
+  },
+  {
+   "id": "sg-18244595",
+   "title": "Rapid City Rush at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-30",
    "time": "18:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
-  },
-  {
-   "id": "espn-401905723",
-   "title": "Oral Roberts Golden Eagles at Kansas City Roos",
-   "type": "sports",
-   "date": "2027-01-30",
-   "time": "19:00",
-   "venue": "Swinney Center",
-   "lat": 39.0335,
-   "lon": -94.5786,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905723/oral-roberts-kansas-city"
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-01-30-6-05-pm/18244595"
   },
   {
    "id": "folly-8491-2027-01-30",
@@ -1182,6 +1621,28 @@
    "url": "https://follytheater.org/event/art-of-the-piano-sir-stephen-hough/"
   },
   {
+   "id": "sg-18999102",
+   "title": "Oral Roberts Golden Eagles at Kansas City Roos Mens Basketball",
+   "type": "sports",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "venue": "Municipal Auditorium - Kansas City",
+   "lat": 39.0979,
+   "lon": -94.5863,
+   "url": "https://seatgeek.com/kansas-city-roos-mens-basketball-tickets/ncaa-basketball/2027-01-30-7-pm/18999102"
+  },
+  {
+   "id": "espn-401905723",
+   "title": "Oral Roberts Golden Eagles at Kansas City Roos",
+   "type": "sports",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "venue": "Swinney Center",
+   "lat": 39.0335,
+   "lon": -94.5786,
+   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905723/oral-roberts-kansas-city"
+  },
+  {
    "id": "vkc-123352-2027-01-30",
    "title": "Lady Day: The Music of Billie Holiday",
    "type": "music",
@@ -1194,6 +1655,28 @@
    "price": null
   },
   {
+   "id": "sg-18973795",
+   "title": "Dave Hill",
+   "type": "music",
+   "date": "2027-01-30",
+   "time": "20:30",
+   "venue": "The Comedy Club of Kansas City",
+   "lat": 38.9425,
+   "lon": -94.6063,
+   "url": "https://seatgeek.com/dave-hill-tickets/kansas-city-missouri-the-comedy-club-of-kansas-city-2027-01-30-8-30-pm/concert/18973795"
+  },
+  {
+   "id": "sg-19101007",
+   "title": "Reggaeton Rave (18+)",
+   "type": "music",
+   "date": "2027-01-30",
+   "time": "21:00",
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/reggaeton-rave-tickets/kansas-city-missouri-the-truman-2027-01-30-9-pm/concert/19101007"
+  },
+  {
    "id": "bottleneck-2158-2027-01-30",
    "title": "Crimewave: A Darkwave Party",
    "type": "music",
@@ -1204,6 +1687,17 @@
    "lat": 38.9692,
    "lon": -95.2338,
    "url": "https://thebottlenecklive.com/event/crimewave-a-darkwave-party-2/"
+  },
+  {
+   "id": "sg-18727097",
+   "title": "TBD at Kansas City Chiefs - AFC Championship",
+   "type": "sports",
+   "date": "2027-01-31",
+   "time": null,
+   "venue": "Arrowhead Stadium",
+   "lat": 39.0489,
+   "lon": -94.4839,
+   "url": "https://seatgeek.com/kansas-city-chiefs-tickets/1-31-2027-kansas-city-missouri-geha-field-at-arrowhead-stadium/nfl/18727097"
   },
   {
    "id": "vkc-99232-2027-01-31",
@@ -1229,15 +1723,15 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "espn-401922938",
-   "title": "Kansas State Wildcats at Kansas Jayhawks",
+   "id": "sg-18602134",
+   "title": "Kansas State Wildcats at Kansas Jayhawks Womens Basketball",
    "type": "sports",
    "date": "2027-01-31",
    "time": "14:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922938/kansas-st-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-womens-basketball-tickets/ncaa-womens-basketball/2027-01-31-2-pm/18602134"
   },
   {
    "id": "vkc-123354-2027-01-31",
@@ -1252,16 +1746,26 @@
    "price": null
   },
   {
-   "id": "cda-367-2027-01-31-1605",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244600",
+   "title": "Rapid City Rush at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-01-31",
    "time": "16:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-01-31-4-05-pm/18244600"
+  },
+  {
+   "id": "sg-18743130",
+   "title": "2027 Group/Suite Deposit",
+   "type": "sports",
+   "date": "2027-02-02",
+   "time": null,
+   "venue": "Sporting Park",
+   "lat": 39.1216,
+   "lon": -94.8232,
+   "url": "https://seatgeek.com/sporting-kansas-city-tickets/mls/2027-02-02-3-30-am/18743130"
   },
   {
    "id": "tmc-2164-2027-02-03-1130",
@@ -1276,16 +1780,37 @@
    "price": null
   },
   {
-   "id": "cda-367-2027-02-03-1905",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244602",
+   "title": "Wichita Thunder at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-02-03",
    "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-02-03-7-05-pm/18244602"
+  },
+  {
+   "id": "sg-18683989",
+   "title": "Richard Thompson",
+   "type": "music",
+   "date": "2027-02-03",
+   "time": "20:00",
+   "venue": "Liberty Hall",
+   "lat": 38.9715,
+   "lon": -95.2357,
+   "url": "https://seatgeek.com/richard-thompson-tickets/lawrence-kansas-liberty-hall-2027-02-03-8-pm/concert/18683989"
+  },
+  {
+   "id": "sg-18884527",
+   "title": "Randy Rogers Band",
+   "type": "music",
+   "date": "2027-02-03",
+   "time": "20:00",
+   "venue": "The Granada",
+   "lat": 38.9648,
+   "lon": -95.2356,
+   "url": "https://seatgeek.com/randy-rogers-band-tickets/lawrence-kansas-the-granada-2-2027-02-03-8-pm/concert/18884527"
   },
   {
    "id": "granada-1320-2027-02-03",
@@ -1300,40 +1825,92 @@
    "url": "https://thegranada.com/event/randy-rogers-band/"
   },
   {
-   "id": "vkc-122343-2027-02-04",
-   "title": "Alastair Greene",
+   "id": "sg-18609098",
+   "title": "Atmosphere with Souls Of Mischief, Mac Lethal, Blueprint (21+)",
+   "type": "music",
+   "date": "2027-02-04",
+   "time": "19:00",
+   "venue": "VooDoo Lounge at Harrah's Casino North Kansas City",
+   "lat": 39.14844,
+   "lon": -94.53532,
+   "url": "https://seatgeek.com/atmosphere-tickets/kansas-city-missouri-voodoo-lounge-at-harrah-s-casino-north-kansas-city-2027-02-04-7-pm/concert/18609098"
+  },
+  {
+   "id": "sg-18412306",
+   "title": "South Dakota Coyotes at Kansas City Roos Womens Basketball",
+   "type": "sports",
+   "date": "2027-02-04",
+   "time": "19:00",
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-womens-basketball-tickets/ncaa-womens-basketball/2027-02-04-7-pm/18412306"
+  },
+  {
+   "id": "sg-18900074",
+   "title": "Wade Bowen",
    "type": "music",
    "date": "2027-02-04",
    "time": "19:30",
    "venue": "Knuckleheads",
-   "url": "https://www.visitkc.com/events/alastair-greene/",
-   "lat": 39.12054,
-   "lon": -94.5486505,
-   "price": "$20"
+   "lat": 39.12051,
+   "lon": -94.5488,
+   "url": "https://seatgeek.com/wade-bowen-tickets/kansas-city-missouri-knuckleheads-4-2027-02-04-7-30-pm/concert/18900074"
   },
   {
-   "id": "cda-338-2027-02-05-1900",
-   "title": "Kansas City Comets",
+   "id": "sg-18674697",
+   "title": "Utica City FC at Kansas City Comets",
    "type": "sports",
    "date": "2027-02-05",
-   "time": "19:00",
+   "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-comets-tickets/soccer/2027-02-05-7-05-pm/18674697"
   },
   {
-   "id": "folly-2029-2027-02-05",
+   "id": "sg-18879160",
    "title": "Michael Cavanaugh",
    "type": "music",
    "date": "2027-02-05",
    "time": "19:30",
-   "price": "$45–$75",
    "venue": "Folly Theater",
-   "lat": 39.0997,
-   "lon": -94.5867,
-   "url": "https://follytheater.org/event/michael-cavanaugh/"
+   "lat": 39.1003,
+   "lon": -94.5872,
+   "url": "https://seatgeek.com/michael-cavanaugh-tickets/kansas-city-missouri-folly-theater-2027-02-05-7-30-pm/concert/18879160"
+  },
+  {
+   "id": "sg-18281629",
+   "title": "Revisiting Creedence (Rescheduled from 9/18/2026)",
+   "type": "music",
+   "date": "2027-02-05",
+   "time": "20:00",
+   "venue": "VooDoo Lounge at Harrah's Casino North Kansas City",
+   "lat": 39.14844,
+   "lon": -94.53532,
+   "url": "https://seatgeek.com/revisiting-creedence-tickets/kansas-city-missouri-voodoo-lounge-at-harrah-s-casino-north-kansas-city-2027-02-05-8-pm/concert/18281629"
+  },
+  {
+   "id": "sg-19003907",
+   "title": "Nat & Alex Wolff",
+   "type": "music",
+   "date": "2027-02-05",
+   "time": "20:00",
+   "venue": "recordBar",
+   "lat": 39.095,
+   "lon": -94.5815,
+   "url": "https://seatgeek.com/nat-alex-wolff-tickets/kansas-city-missouri-recordbar-2027-02-05-8-pm/concert/19003907"
+  },
+  {
+   "id": "sg-18683869",
+   "title": "Josh Meloy",
+   "type": "music",
+   "date": "2027-02-05",
+   "time": "20:00",
+   "venue": "Uptown Theater - KC",
+   "lat": 39.0611,
+   "lon": -94.5908,
+   "url": "https://seatgeek.com/josh-meloy-tickets/kansas-city-missouri-uptown-theater-kc-2027-02-05-8-pm/concert/18683869"
   },
   {
    "id": "vkc-115475-2027-02-05",
@@ -1348,6 +1925,39 @@
    "price": "$35 and up"
   },
   {
+   "id": "sg-18629421",
+   "title": "Hairball",
+   "type": "music",
+   "date": "2027-02-05",
+   "time": "20:30",
+   "venue": "Ameristar Casino & Hotel - Kansas City",
+   "lat": 39.1505,
+   "lon": -94.4848,
+   "url": "https://seatgeek.com/hairball-tickets/kansas-city-missouri-ameristar-casino-hotel-kansas-city-2027-02-05-8-30-pm/concert/18629421"
+  },
+  {
+   "id": "sg-18784675",
+   "title": "Luh Kel",
+   "type": "music",
+   "date": "2027-02-05",
+   "time": "20:30",
+   "venue": "Warehouse On Broadway",
+   "lat": 39.0549,
+   "lon": -94.5906,
+   "url": "https://seatgeek.com/luh-kel-tickets/kansas-city-missouri-warehouse-on-broadway-2027-02-05-8-30-pm/concert/18784675"
+  },
+  {
+   "id": "sg-19072597",
+   "title": "Jackie Hollander",
+   "type": "music",
+   "date": "2027-02-05",
+   "time": "22:00",
+   "venue": "Mosaic",
+   "lat": 39.0979,
+   "lon": -94.5819,
+   "url": "https://seatgeek.com/jackie-hollander-tickets/kansas-city-missouri-mosaic-2027-02-05-10-pm/concert/19072597"
+  },
+  {
    "id": "vkc-99235-2027-02-06",
    "title": "Cultural Crossroads: Dvořák in America",
    "type": "music",
@@ -1360,51 +1970,81 @@
    "price": "$25–$45"
   },
   {
-   "id": "espn-401922712",
-   "title": "Texas Tech Red Raiders at Kansas Jayhawks",
+   "id": "sg-18603022",
+   "title": "Texas Tech Red Raiders at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2027-02-06",
    "time": "11:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922712/texas-tech-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2027-02-06-11-am/18603022"
   },
   {
-   "id": "folly-8494-2027-02-06",
-   "title": "Espressivo! Piano Quartet",
+   "id": "sg-18412305",
+   "title": "South Dakota State Jackrabbits at Kansas City Roos Womens Basketball",
+   "type": "sports",
+   "date": "2027-02-06",
+   "time": "14:00",
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-womens-basketball-tickets/ncaa-womens-basketball/2027-02-06-2-pm/18412305"
+  },
+  {
+   "id": "sg-18879162",
+   "title": "Espressivo",
    "type": "music",
    "date": "2027-02-06",
    "time": "19:00",
-   "price": null,
    "venue": "Folly Theater",
-   "lat": 39.0997,
-   "lon": -94.5867,
-   "url": "https://follytheater.org/event/espressivo-piano-quartet/"
+   "lat": 39.1003,
+   "lon": -94.5872,
+   "url": "https://seatgeek.com/espressivo-tickets/kansas-city-missouri-folly-theater-2027-02-06-7-pm/concert/18879162"
   },
   {
-   "id": "vkc-117522-2027-02-06",
-   "title": "Classic Albums Live: The Eagles – Hotel California",
+   "id": "sg-19103029",
+   "title": "Fac Mma 38",
+   "type": "sports",
+   "date": "2027-02-06",
+   "time": "19:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/shamrock-fc-mixed-martial-arts-tickets/mma/2027-02-06-7-pm/19103029"
+  },
+  {
+   "id": "sg-18750490",
+   "title": "Classic Albums Live: The Eagles - Hotel California",
    "type": "music",
    "date": "2027-02-06",
    "time": "19:30",
-   "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/classic-albums-live-the-eagles-hotel-california/",
-   "lat": 39.093669,
-   "lon": -94.588689,
-   "price": null
+   "venue": "Muriel Kauffman Theatre at Kauffman Center for the Performing Arts",
+   "lat": 39.0943,
+   "lon": -94.5883,
+   "url": "https://seatgeek.com/classic-albums-live-tickets/kansas-city-missouri-muriel-kauffman-theatre-at-kauffman-center-for-the-performing-arts-2027-02-06-7-30-pm/concert/18750490"
   },
   {
-   "id": "vkc-115478-2027-02-06",
-   "title": "The Kansas City Symphony Presents Beethoven & Beyond: Piano Concerto No. 4",
+   "id": "sg-18728281",
+   "title": "Bumpin Uglies",
    "type": "music",
    "date": "2027-02-06",
    "time": "20:00",
-   "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/the-kansas-city-symphony-presents-beethoven-beyond-piano-concerto-no-4/",
-   "lat": 39.093669,
-   "lon": -94.588689,
-   "price": "$35 and up"
+   "venue": "Knuckleheads",
+   "lat": 39.12051,
+   "lon": -94.5488,
+   "url": "https://seatgeek.com/bumpin-uglies-tickets/kansas-city-missouri-knuckleheads-4-2027-02-06-8-pm/concert/18728281"
+  },
+  {
+   "id": "sg-19103949",
+   "title": "Josh Fawaz",
+   "type": "music",
+   "date": "2027-02-07",
+   "time": null,
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/josh-fawaz-tickets/kansas-city-missouri-the-truman-2027-02-07-3-30-am/concert/19103949"
   },
   {
    "id": "vkc-115480-2027-02-07",
@@ -1419,16 +2059,15 @@
    "price": "$35 and up"
   },
   {
-   "id": "cda-367-2027-02-07-1605",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244604",
+   "title": "Allen Americans at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-02-07",
    "time": "16:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-02-07-4-05-pm/18244604"
   },
   {
    "id": "vkc-109250-2027-02-07",
@@ -1443,15 +2082,15 @@
    "price": null
   },
   {
-   "id": "espn-401922714",
-   "title": "Arizona State Sun Devils at Kansas Jayhawks",
+   "id": "sg-18603021",
+   "title": "Arizona State Sun Devils at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2027-02-09",
    "time": "20:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922714/arizona-st-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2027-02-09-8-pm/18603021"
   },
   {
    "id": "vkc-115482-2027-02-10",
@@ -1466,38 +2105,37 @@
    "price": "$45 and up"
   },
   {
-   "id": "espn-401922961",
-   "title": "TCU Horned Frogs at Kansas Jayhawks",
+   "id": "sg-18602138",
+   "title": "TCU Horned Frogs at Kansas Jayhawks Womens Basketball",
    "type": "sports",
    "date": "2027-02-10",
    "time": "20:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922961/tcu-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-womens-basketball-tickets/ncaa-womens-basketball/2027-02-10-8-pm/18602138"
   },
   {
-   "id": "espn-401905733",
-   "title": "North Dakota Fighting Hawks at Kansas City Roos",
+   "id": "sg-18412113",
+   "title": "North Dakota Fighting Hawks at Kansas City Roos Mens Basketball",
    "type": "sports",
    "date": "2027-02-11",
    "time": "19:00",
-   "venue": "Swinney Center",
-   "lat": 39.0335,
-   "lon": -94.5786,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905733/north-dakota-kansas-city"
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-mens-basketball-tickets/ncaa-basketball/2027-02-11-7-pm/18412113"
   },
   {
-   "id": "cda-391-2027-02-12-1600",
-   "title": "MASL Women's National Challenge Cup",
-   "type": "sports",
-   "date": "2027-02-12",
-   "time": "16:00",
-   "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/maslwomens",
-   "price": null
+   "id": "sg-18711010",
+   "title": "Bianca Del Rio (16+)",
+   "type": "music",
+   "date": "2027-02-11",
+   "time": "20:00",
+   "venue": "The Midland Theatre - MO",
+   "lat": 39.0989,
+   "lon": -94.5838,
+   "url": "https://seatgeek.com/bianca-del-rio-tickets/kansas-city-missouri-the-midland-theatre-mo-2027-02-11-8-pm/concert/18711010"
   },
   {
    "id": "granada-1398-2027-02-12",
@@ -1512,16 +2150,37 @@
    "url": "https://thegranada.com/event/a-tribute-to-lilith-fair/"
   },
   {
-   "id": "cda-338-2027-02-12-1900",
-   "title": "Kansas City Comets",
+   "id": "sg-18674698",
+   "title": "Milwaukee Wave at Kansas City Comets",
    "type": "sports",
    "date": "2027-02-12",
-   "time": "19:00",
+   "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-comets-tickets/soccer/2027-02-12-7-05-pm/18674698"
+  },
+  {
+   "id": "sg-18687244",
+   "title": "Winona Fighter",
+   "type": "music",
+   "date": "2027-02-12",
+   "time": "20:00",
+   "venue": "recordBar",
+   "lat": 39.095,
+   "lon": -94.5815,
+   "url": "https://seatgeek.com/winona-fighter-tickets/kansas-city-missouri-recordbar-2027-02-12-8-pm/concert/18687244"
+  },
+  {
+   "id": "sg-19035067",
+   "title": "Houndmouth",
+   "type": "music",
+   "date": "2027-02-12",
+   "time": "20:00",
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/houndmouth-tickets/kansas-city-missouri-the-truman-2027-02-12-8-pm/concert/19035067"
   },
   {
    "id": "bottleneck-2256-2027-02-12",
@@ -1548,6 +2207,17 @@
    "price": "$50 and up"
   },
   {
+   "id": "sg-18990012",
+   "title": "Yachtley Crew",
+   "type": "music",
+   "date": "2027-02-12",
+   "time": "20:30",
+   "venue": "Ameristar Casino & Hotel - Kansas City",
+   "lat": 39.1505,
+   "lon": -94.4848,
+   "url": "https://seatgeek.com/yachtley-crew-tickets/kansas-city-missouri-ameristar-casino-hotel-kansas-city-2027-02-12-8-30-pm/concert/18990012"
+  },
+  {
    "id": "vkc-99238-2027-02-13",
    "title": "Rising Tide: The Crossroads Project",
    "type": "music",
@@ -1560,51 +2230,70 @@
    "price": "$25–$45"
   },
   {
-   "id": "espn-401905736",
-   "title": "North Dakota State Bison at Kansas City Roos",
+   "id": "sg-18412122",
+   "title": "North Dakota State Bison at Kansas City Roos Mens Basketball",
    "type": "sports",
    "date": "2027-02-13",
    "time": "14:00",
-   "venue": "Swinney Center",
-   "lat": 39.0335,
-   "lon": -94.5786,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401905736/n-dakota-st-kansas-city"
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-mens-basketball-tickets/ncaa-basketball/2027-02-13-2-pm/18412122"
   },
   {
-   "id": "tmc-2174-2027-02-13-1700",
+   "id": "sg-19037654",
    "title": "LOVB All-Star Match",
    "type": "sports",
    "date": "2027-02-13",
    "time": "17:00",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/lovb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/lovb-league-one-volleyball-tickets/volleyball/2027-02-13-5-pm/19037654"
   },
   {
-   "id": "cda-367-2027-02-13-1805",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244607",
+   "title": "Tulsa Oilers at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-02-13",
    "time": "18:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-02-13-6-05-pm/18244607"
   },
   {
-   "id": "folly-1383-2027-02-13",
-   "title": "Ambrose Akinmusire Quartet",
+   "id": "sg-18879133",
+   "title": "Ambrose Akinmusire",
    "type": "music",
    "date": "2027-02-13",
    "time": "19:30",
-   "price": "$29.50–$69.50",
    "venue": "Folly Theater",
-   "lat": 39.0997,
-   "lon": -94.5867,
-   "url": "https://follytheater.org/event/ambrose-akinmusire/"
+   "lat": 39.1003,
+   "lon": -94.5872,
+   "url": "https://seatgeek.com/ambrose-akinmusire-tickets/kansas-city-missouri-folly-theater-2027-02-13-7-30-pm/concert/18879133"
+  },
+  {
+   "id": "sg-18601022",
+   "title": "Marian Hill with Terror Jr",
+   "type": "music",
+   "date": "2027-02-13",
+   "time": "20:00",
+   "venue": "recordBar",
+   "lat": 39.095,
+   "lon": -94.5815,
+   "url": "https://seatgeek.com/marian-hill-tickets/kansas-city-missouri-recordbar-2027-02-13-8-pm/concert/18601022"
+  },
+  {
+   "id": "sg-19051905",
+   "title": "Keyshia Cole",
+   "type": "music",
+   "date": "2027-02-13",
+   "time": "20:00",
+   "venue": "The Midland Theatre - MO",
+   "lat": 39.0989,
+   "lon": -94.5838,
+   "url": "https://seatgeek.com/keyshia-cole-tickets/kansas-city-missouri-the-midland-theatre-mo-2027-02-13-8-pm/concert/19051905"
   },
   {
    "id": "vkc-115488-2027-02-13",
@@ -1617,6 +2306,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$50 and up"
+  },
+  {
+   "id": "sg-19070932",
+   "title": "Dumb Nathan Fielder Rave",
+   "type": "music",
+   "date": "2027-02-13",
+   "time": "21:30",
+   "venue": "The Granada",
+   "lat": 38.9648,
+   "lon": -95.2356,
+   "url": "https://seatgeek.com/dumb-nathan-fielder-rave-tickets/lawrence-kansas-the-granada-2-2027-02-13-9-30-pm/concert/19070932"
   },
   {
    "id": "granada-1366-2027-02-13",
@@ -1643,16 +2343,26 @@
    "price": "$50 and up"
   },
   {
-   "id": "bottleneck-2162-2027-02-15",
-   "title": "The Back Alley – Back At Home Tour 2027",
+   "id": "sg-18951244",
+   "title": "Public Image Ltd",
    "type": "music",
    "date": "2027-02-15",
    "time": "20:00",
-   "price": "$20–$25",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/the-back-alley-back-at-home-tour-2027/"
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/public-image-ltd-tickets/kansas-city-missouri-the-truman-2027-02-15-8-pm/concert/18951244"
+  },
+  {
+   "id": "sg-18894539",
+   "title": "The Back Alley",
+   "type": "music",
+   "date": "2027-02-15",
+   "time": "20:00",
+   "venue": "Bottleneck - Lawrence",
+   "lat": 38.969837,
+   "lon": -95.235054,
+   "url": "https://seatgeek.com/the-back-alley-tickets/lawrence-kansas-bottleneck-2027-02-15-8-pm/concert/18894539"
   },
   {
    "id": "web-the-outsiders-2027-02-16",
@@ -1666,15 +2376,37 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "espn-401922971",
-   "title": "UCF Knights at Kansas Jayhawks",
+   "id": "sg-18602139",
+   "title": "UCF Knights at Kansas Jayhawks Womens Basketball",
    "type": "sports",
    "date": "2027-02-16",
    "time": "18:30",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922971/ucf-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-womens-basketball-tickets/ncaa-womens-basketball/2027-02-16-6-30-pm/18602139"
+  },
+  {
+   "id": "sg-18782284",
+   "title": "Rhiannon Giddens",
+   "type": "music",
+   "date": "2027-02-16",
+   "time": "19:30",
+   "venue": "Lawrence Arts Center",
+   "lat": 38.9665,
+   "lon": -95.2344,
+   "url": "https://seatgeek.com/rhiannon-giddens-tickets/lawrence-kansas-lawrence-arts-center-2027-02-16-7-30-pm/concert/18782284"
+  },
+  {
+   "id": "sg-18683868",
+   "title": "Trombone Shorty",
+   "type": "music",
+   "date": "2027-02-16",
+   "time": "20:00",
+   "venue": "Uptown Theater - KC",
+   "lat": 39.0611,
+   "lon": -94.5908,
+   "url": "https://seatgeek.com/trombone-shorty-tickets/kansas-city-missouri-uptown-theater-kc-2027-02-16-8-pm/concert/18683868"
   },
   {
    "id": "web-the-outsiders-2027-02-17",
@@ -1688,15 +2420,15 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "espn-401922732",
-   "title": "Baylor Bears at Kansas Jayhawks",
+   "id": "sg-18603029",
+   "title": "Baylor Bears at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2027-02-17",
    "time": "20:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922732/baylor-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2027-02-17-8-pm/18603029"
   },
   {
    "id": "web-the-outsiders-2027-02-18",
@@ -1708,6 +2440,39 @@
    "lat": 39.098514,
    "lon": -94.586706,
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
+  },
+  {
+   "id": "sg-18412304",
+   "title": "St. Thomas Tommies at Kansas City Roos Womens Basketball",
+   "type": "sports",
+   "date": "2027-02-18",
+   "time": "19:00",
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-womens-basketball-tickets/ncaa-womens-basketball/2027-02-18-7-pm/18412304"
+  },
+  {
+   "id": "sg-18900097",
+   "title": "Tophouse",
+   "type": "music",
+   "date": "2027-02-18",
+   "time": "19:30",
+   "venue": "Knuckleheads",
+   "lat": 39.12051,
+   "lon": -94.5488,
+   "url": "https://seatgeek.com/tophouse-tickets/kansas-city-missouri-knuckleheads-4-2027-02-18-7-30-pm/concert/18900097"
+  },
+  {
+   "id": "sg-18723926",
+   "title": "Wynonna Judd",
+   "type": "music",
+   "date": "2027-02-18",
+   "time": "20:00",
+   "venue": "Uptown Theater - KC",
+   "lat": 39.0611,
+   "lon": -94.5908,
+   "url": "https://seatgeek.com/wynonna-judd-tickets/kansas-city-missouri-uptown-theater-kc-2027-02-18-8-pm/concert/18723926"
   },
   {
    "id": "vkc-99241-2027-02-19",
@@ -1733,28 +2498,48 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "bottleneck-2253-2027-02-19",
-   "title": "Maylene & The Sons Of Disaster x He Is Legend",
-   "type": "music",
-   "date": "2027-02-19",
-   "time": "18:30",
-   "price": "$25–$30",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/maylene-the-sons-of-disaster-x-he-is-legend/"
-  },
-  {
-   "id": "cda-338-2027-02-19-1900",
-   "title": "Kansas City Comets",
+   "id": "sg-18674701",
+   "title": "Baltimore Blast at Kansas City Comets",
    "type": "sports",
    "date": "2027-02-19",
-   "time": "19:00",
+   "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-comets-tickets/soccer/2027-02-19-7-05-pm/18674701"
+  },
+  {
+   "id": "sg-18991768",
+   "title": "Never Easy",
+   "type": "music",
+   "date": "2027-02-19",
+   "time": "19:30",
+   "venue": "The Rino",
+   "lat": 39.1423,
+   "lon": -94.5765,
+   "url": "https://seatgeek.com/never-easy-tickets/north-kansas-city-missouri-the-rino-2027-02-19-7-30-pm/concert/18991768"
+  },
+  {
+   "id": "sg-19012502",
+   "title": "Diamante",
+   "type": "music",
+   "date": "2027-02-19",
+   "time": "20:00",
+   "venue": "recordBar",
+   "lat": 39.095,
+   "lon": -94.5815,
+   "url": "https://seatgeek.com/diamante-tickets/kansas-city-missouri-recordbar-2027-02-19-8-pm/concert/19012502"
+  },
+  {
+   "id": "sg-18756362",
+   "title": "Conor Oberst",
+   "type": "music",
+   "date": "2027-02-19",
+   "time": "20:00",
+   "venue": "Liberty Hall",
+   "lat": 38.9715,
+   "lon": -95.2357,
+   "url": "https://seatgeek.com/conor-oberst-tickets/lawrence-kansas-liberty-hall-2027-02-19-8-pm/concert/18756362"
   },
   {
    "id": "vkc-115492-2027-02-19",
@@ -1780,16 +2565,103 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "cda-367-2027-02-20-1805",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18756219",
+   "title": "Invisible Boy",
+   "type": "music",
+   "date": "2027-02-20",
+   "time": "11:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.00766,
+   "lon": -94.53311,
+   "url": "https://seatgeek.com/invisible-boy-tickets/kansas-city-missouri-starlight-theatre-2027-02-20-11-am/concert/18756219"
+  },
+  {
+   "id": "sg-18992621",
+   "title": "Invisible Boy",
+   "type": "music",
+   "date": "2027-02-20",
+   "time": "14:00",
+   "venue": "Starlight Theatre",
+   "lat": 39.00766,
+   "lon": -94.53311,
+   "url": "https://seatgeek.com/invisible-boy-tickets/kansas-city-missouri-starlight-theatre-2027-02-20-2-pm/concert/18992621"
+  },
+  {
+   "id": "sg-18412303",
+   "title": "Omaha Mavericks at Kansas City Roos Womens Basketball",
+   "type": "sports",
+   "date": "2027-02-20",
+   "time": "14:00",
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-womens-basketball-tickets/ncaa-womens-basketball/2027-02-20-2-pm/18412303"
+  },
+  {
+   "id": "sg-19006008",
+   "title": "Bryce Alakai",
+   "type": "music",
+   "date": "2027-02-20",
+   "time": "18:00",
+   "venue": "Kansas City Live!",
+   "lat": 39.1146,
+   "lon": -94.5788,
+   "url": "https://seatgeek.com/bryce-alakai-tickets/kansas-city-missouri-kansas-city-live-1-2027-02-20-6-pm/concert/19006008"
+  },
+  {
+   "id": "sg-18244606",
+   "title": "Tulsa Oilers at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-02-20",
    "time": "18:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-02-20-6-05-pm/18244606"
+  },
+  {
+   "id": "sg-18724639",
+   "title": "Meshuggah with Testament and Blood Incantation",
+   "type": "music",
+   "date": "2027-02-20",
+   "time": "19:00",
+   "venue": "The Midland Theatre - MO",
+   "lat": 39.0989,
+   "lon": -94.5838,
+   "url": "https://seatgeek.com/meshuggah-tickets/kansas-city-missouri-the-midland-theatre-mo-2027-02-20-7-pm/concert/18724639"
+  },
+  {
+   "id": "sg-18672937",
+   "title": "Shamrock FC Mixed Martial Arts",
+   "type": "sports",
+   "date": "2027-02-20",
+   "time": "19:30",
+   "venue": "Ameristar Casino & Hotel - Kansas City",
+   "lat": 39.1505,
+   "lon": -94.4848,
+   "url": "https://seatgeek.com/shamrock-fc-mixed-martial-arts-tickets/sports/2027-02-20-7-30-pm/18672937"
+  },
+  {
+   "id": "sg-18612681",
+   "title": "Elton Dan and the Rocket Band",
+   "type": "music",
+   "date": "2027-02-20",
+   "time": "20:00",
+   "venue": "VooDoo Lounge at Harrah's Casino North Kansas City",
+   "lat": 39.14844,
+   "lon": -94.53532,
+   "url": "https://seatgeek.com/elton-dan-and-the-rocket-band-tickets/kansas-city-missouri-voodoo-lounge-at-harrah-s-casino-north-kansas-city-2027-02-20-8-pm/concert/18612681"
+  },
+  {
+   "id": "sg-18951237",
+   "title": "Rumours ATL - A Fleetwood Mac Tribute",
+   "type": "music",
+   "date": "2027-02-20",
+   "time": "20:00",
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/rumours-atl-a-fleetwood-mac-tribute-tickets/kansas-city-missouri-the-truman-2027-02-20-8-pm/concert/18951237"
   },
   {
    "id": "web-the-outsiders-2027-02-21",
@@ -1815,16 +2687,15 @@
    "price": "$45 and up"
   },
   {
-   "id": "cda-367-2027-02-21-1605",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244608",
+   "title": "Tulsa Oilers at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-02-21",
    "time": "16:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-02-21-4-05-pm/18244608"
   },
   {
    "id": "bottleneck-2189-2027-02-21",
@@ -1839,6 +2710,17 @@
    "url": "https://thebottlenecklive.com/event/jonathan-richman-live-on-stage/"
   },
   {
+   "id": "sg-18621528",
+   "title": "NEEDTOBREATHE with Conner Smith",
+   "type": "music",
+   "date": "2027-02-23",
+   "time": "19:00",
+   "venue": "The Midland Theatre - MO",
+   "lat": 39.0989,
+   "lon": -94.5838,
+   "url": "https://seatgeek.com/needtobreathe-tickets/kansas-city-missouri-the-midland-theatre-mo-2027-02-23-7-pm/concert/18621528"
+  },
+  {
    "id": "web-dancing-with-the-stars-live-2027-tour-2027-02-24",
    "title": "Dancing with the Stars: Live! - 2027 Tour",
    "type": "music",
@@ -1848,6 +2730,17 @@
    "lat": 39.097171,
    "lon": -94.581025,
    "url": "https://www.ticketmaster.com/discover/kansas-city-mo?categoryId=KZFzniwnSyZfZ7v7nJ"
+  },
+  {
+   "id": "sg-19085475",
+   "title": "All Elite Wrestling Presents DYNAMITE",
+   "type": "sports",
+   "date": "2027-02-24",
+   "time": "18:30",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/all-elite-wrestling-tickets/wrestling/2027-02-24-6-30-pm/19085475"
   },
   {
    "id": "cda-389-2027-02-24-1830",
@@ -1862,62 +2755,125 @@
    "price": null
   },
   {
-   "id": "tmc-2169-2027-02-26-1930",
-   "title": "Phoebe Bridgers",
+   "id": "sg-18723927",
+   "title": "Bethel Music",
+   "type": "music",
+   "date": "2027-02-25",
+   "time": "19:00",
+   "venue": "Uptown Theater - KC",
+   "lat": 39.0611,
+   "lon": -94.5908,
+   "url": "https://seatgeek.com/bethel-music-tickets/kansas-city-missouri-uptown-theater-kc-2027-02-25-7-pm/concert/18723927"
+  },
+  {
+   "id": "sg-19081665",
+   "title": "Psychostick",
+   "type": "music",
+   "date": "2027-02-25",
+   "time": "19:30",
+   "venue": "recordBar",
+   "lat": 39.095,
+   "lon": -94.5815,
+   "url": "https://seatgeek.com/psychostick-tickets/kansas-city-missouri-recordbar-2027-02-25-7-30-pm/concert/19081665"
+  },
+  {
+   "id": "sg-18755537",
+   "title": "Grace Potter and The Trespassers with Langhorne Slim",
+   "type": "music",
+   "date": "2027-02-25",
+   "time": "20:00",
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/kansas-city-missouri-the-truman-2027-02-25-8-pm/concert/18755537"
+  },
+  {
+   "id": "sg-18760622",
+   "title": "Phoebe Bridgers with Paper Wings",
    "type": "music",
    "date": "2027-02-26",
    "time": "19:30",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/pbridgers2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/phoebe-bridgers-tickets/kansas-city-missouri-t-mobile-center-2027-02-26-7-30-pm/concert/18760622"
   },
   {
-   "id": "vkc-99888-2027-02-27",
-   "title": "Chicken Wire Empire",
+   "id": "sg-19094791",
+   "title": "Sawyer Hill",
    "type": "music",
-   "date": "2027-02-27",
-   "time": null,
-   "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/chicken-wire-empire/",
-   "lat": 38.9252624,
-   "lon": -94.7279145,
-   "price": "$25–$45"
+   "date": "2027-02-26",
+   "time": "20:00",
+   "venue": "recordBar",
+   "lat": 39.095,
+   "lon": -94.5815,
+   "url": "https://seatgeek.com/sawyer-hill-tickets/kansas-city-missouri-recordbar-2027-02-26-8-pm/concert/19094791"
   },
   {
-   "id": "espn-401922753",
-   "title": "Kansas State Wildcats at Kansas Jayhawks",
+   "id": "sg-18294744",
+   "title": "Wheeler Walker Jr.",
+   "type": "music",
+   "date": "2027-02-26",
+   "time": "20:00",
+   "venue": "Uptown Theater - KC",
+   "lat": 39.0611,
+   "lon": -94.5908,
+   "url": "https://seatgeek.com/wheeler-walker-jr-tickets/kansas-city-missouri-uptown-theater-kc-2027-02-26-8-pm/concert/18294744"
+  },
+  {
+   "id": "sg-18603030",
+   "title": "Kansas State Wildcats at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2027-02-27",
    "time": "13:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922753/kansas-st-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2027-02-27-1-pm/18603030"
   },
   {
-   "id": "web-vancouver-whitecaps-fc-at-sporting-kansa-2027-02-27",
+   "id": "sg-18412313",
+   "title": "Oral Roberts Golden Eagles at Kansas City Roos Womens Basketball",
+   "type": "sports",
+   "date": "2027-02-27",
+   "time": "14:00",
+   "venue": "Swinney Recreation Center",
+   "lat": 39.0356,
+   "lon": -94.5797,
+   "url": "https://seatgeek.com/kansas-city-roos-womens-basketball-tickets/ncaa-womens-basketball/2027-02-27-2-pm/18412313"
+  },
+  {
+   "id": "sg-18702266",
    "title": "Vancouver Whitecaps FC at Sporting Kansas City",
    "type": "sports",
    "date": "2027-02-27",
    "time": "15:00",
    "venue": "Sporting Park",
-   "lat": 39.121644,
-   "lon": -94.823352,
-   "url": "https://www.sportingkc.com/news/mls-announces-2027-sprint-season-schedule"
+   "lat": 39.1216,
+   "lon": -94.8232,
+   "url": "https://seatgeek.com/sporting-kansas-city-tickets/mls/2027-02-27-3-pm/18702266"
   },
   {
-   "id": "cda-338-2027-02-27-1800",
-   "title": "Kansas City Comets",
+   "id": "sg-18674702",
+   "title": "Milwaukee Wave at Kansas City Comets",
    "type": "sports",
    "date": "2027-02-27",
-   "time": "18:00",
+   "time": "18:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-comets-tickets/soccer/2027-02-27-6-05-pm/18674702"
+  },
+  {
+   "id": "sg-18970009",
+   "title": "SEU Worship",
+   "type": "music",
+   "date": "2027-02-27",
+   "time": "19:00",
+   "venue": "City Center Church",
+   "lat": 38.973,
+   "lon": -94.7895,
+   "url": "https://seatgeek.com/seu-worship-tickets/lenexa-kansas-city-center-church-2027-02-27-7-pm/concert/18970009"
   },
   {
    "id": "folly-384-2027-02-27",
@@ -1932,6 +2888,28 @@
    "url": "https://follytheater.org/event/grand-kyiv-ballet/"
   },
   {
+   "id": "sg-18932869",
+   "title": "Chicken Wire Empire",
+   "type": "music",
+   "date": "2027-02-27",
+   "time": "19:30",
+   "venue": "Midwest Trust Center at Johnson County Community College",
+   "lat": 38.9238,
+   "lon": -94.7306,
+   "url": "https://seatgeek.com/chicken-wire-empire-tickets/overland-park-kansas-midwest-trust-center-at-johnson-county-community-college-2027-02-27-7-30-pm/concert/18932869"
+  },
+  {
+   "id": "sg-18876155",
+   "title": "Lorrie Morgan",
+   "type": "music",
+   "date": "2027-02-27",
+   "time": "20:30",
+   "venue": "Ameristar Casino & Hotel - Kansas City",
+   "lat": 39.1505,
+   "lon": -94.4848,
+   "url": "https://seatgeek.com/lorrie-morgan-tickets/kansas-city-missouri-ameristar-casino-hotel-kansas-city-2027-02-27-8-30-pm/concert/18876155"
+  },
+  {
    "id": "bottleneck-2285-2027-02-27",
    "title": "Preacher’s Daughters: Ethel vs. Lisbeth Dance Party",
    "type": "music",
@@ -1944,26 +2922,26 @@
    "url": "https://thebottlenecklive.com/event/preachers-daughters-ethel-vs-lisbeth-dance-party/"
   },
   {
-   "id": "espn-401922999",
-   "title": "Texas Tech Lady Raiders at Kansas Jayhawks",
+   "id": "sg-18602140",
+   "title": "Texas Tech Lady Raiders at Kansas Jayhawks Womens Basketball",
    "type": "sports",
    "date": "2027-02-28",
    "time": "14:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922999/texas-tech-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-womens-basketball-tickets/ncaa-womens-basketball/2027-02-28-2-pm/18602140"
   },
   {
-   "id": "espn-401920527",
-   "title": "Iowa State Cyclones at Kansas Jayhawks",
+   "id": "sg-18589072",
+   "title": "Iowa State Cyclones at Kansas Jayhawks Mens Basketball",
    "type": "sports",
    "date": "2027-03-01",
    "time": "20:00",
    "venue": "Allen Fieldhouse",
-   "lat": 38.9544,
-   "lon": -95.2525,
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920527/iowa-state-kansas"
+   "lat": 38.9541,
+   "lon": -95.2528,
+   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2027-03-01-8-pm/18589072"
   },
   {
    "id": "web-boop-the-musical-2027-03-02",
@@ -1977,28 +2955,70 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "vkc-109253-2027-03-02",
+   "id": "sg-18741851",
    "title": "Samara Joy",
    "type": "music",
    "date": "2027-03-02",
    "time": "19:00",
-   "venue": "Kauffman Center for the Performing Arts",
-   "url": "https://www.visitkc.com/events/samara-joy/",
-   "lat": 39.093669,
-   "lon": -94.588689,
-   "price": null
+   "venue": "Helzberg Hall at Kauffman Center for the Performing Arts",
+   "lat": 39.0942,
+   "lon": -94.5877,
+   "url": "https://seatgeek.com/samara-joy-tickets/kansas-city-missouri-helzberg-hall-at-kauffman-center-for-the-performing-arts-2027-03-02-7-pm/concert/18741851"
   },
   {
-   "id": "bottleneck-2165-2027-03-02",
-   "title": "Noah Gundersen – Rites of Spring Tour",
+   "id": "sg-19093250",
+   "title": "lespecial",
+   "type": "music",
+   "date": "2027-03-02",
+   "time": "19:00",
+   "venue": "Knuckleheads",
+   "lat": 39.12051,
+   "lon": -94.5488,
+   "url": "https://seatgeek.com/lespecial-tickets/kansas-city-missouri-knuckleheads-4-2027-03-02-7-pm/concert/19093250"
+  },
+  {
+   "id": "sg-18540452",
+   "title": "Dinosaur Jr.",
    "type": "music",
    "date": "2027-03-02",
    "time": "20:00",
-   "price": "$25–$30",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/noah-gundersen-rites-of-spring-tour/"
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/dinosaur-jr-tickets/kansas-city-missouri-the-truman-2027-03-02-8-pm/concert/18540452"
+  },
+  {
+   "id": "sg-18762358",
+   "title": "Noah Gundersen",
+   "type": "music",
+   "date": "2027-03-02",
+   "time": "20:00",
+   "venue": "Bottleneck - Lawrence",
+   "lat": 38.969837,
+   "lon": -95.235054,
+   "url": "https://seatgeek.com/noah-gundersen-tickets/lawrence-kansas-bottleneck-2027-03-02-8-pm/concert/18762358"
+  },
+  {
+   "id": "sg-18634110",
+   "title": "Youth Fountain with Not My Weekend",
+   "type": "music",
+   "date": "2027-03-02",
+   "time": "20:00",
+   "venue": "recordBar",
+   "lat": 39.095,
+   "lon": -94.5815,
+   "url": "https://seatgeek.com/youth-fountain-tickets/kansas-city-missouri-recordbar-2027-03-02-8-pm/concert/18634110"
+  },
+  {
+   "id": "sg-18738103",
+   "title": "Big 12 Womens Basketball Tournament - All Sessions",
+   "type": "sports",
+   "date": "2027-03-03",
+   "time": null,
+   "venue": "T-Mobile Center",
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-03-3-30-am/18738103"
   },
   {
    "id": "web-boop-the-musical-2027-03-03",
@@ -2012,40 +3032,37 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "tmc-2168-2027-03-03-1100",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "id": "sg-18738105",
+   "title": "Big 12 Womens Basketball Tournament - Session 1",
    "type": "sports",
    "date": "2027-03-03",
    "time": "11:00",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-03-11-am/18738105"
   },
   {
-   "id": "tmc-2168-2027-03-03-1730",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "id": "sg-18738107",
+   "title": "Big 12 Womens Basketball Tournament - Session 2",
    "type": "sports",
    "date": "2027-03-03",
    "time": "17:30",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-03-5-30-pm/18738107"
   },
   {
-   "id": "cda-367-2027-03-03-1905",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244612",
+   "title": "Wichita Thunder at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-03-03",
    "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-03-03-7-05-pm/18244612"
   },
   {
    "id": "web-boop-the-musical-2027-03-04",
@@ -2059,28 +3076,48 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "tmc-2168-2027-03-04-1100",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "id": "sg-18738109",
+   "title": "Big 12 Womens Basketball Tournament - Session 3",
    "type": "sports",
    "date": "2027-03-04",
    "time": "11:00",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-04-11-am/18738109"
   },
   {
-   "id": "tmc-2168-2027-03-04-1730",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "id": "sg-18738111",
+   "title": "Big 12 Womens Basketball Tournament - Session 4",
    "type": "sports",
    "date": "2027-03-04",
    "time": "17:30",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-04-5-30-pm/18738111"
+  },
+  {
+   "id": "sg-18748439",
+   "title": "Liquid Stranger with Sully, Twopercent",
+   "type": "music",
+   "date": "2027-03-04",
+   "time": "20:00",
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/liquid-stranger-tickets/kansas-city-missouri-the-truman-2027-03-04-8-pm/concert/18748439"
+  },
+  {
+   "id": "sg-18744498",
+   "title": "Hayden Coffman",
+   "type": "music",
+   "date": "2027-03-04",
+   "time": "20:00",
+   "venue": "Encore at The Uptown Theater",
+   "lat": 39.0608,
+   "lon": -94.5912,
+   "url": "https://seatgeek.com/hayden-coffman-tickets/kansas-city-missouri-encore-at-the-uptown-theater-2027-03-04-8-pm/concert/18744498"
   },
   {
    "id": "vkc-115498-2027-03-04",
@@ -2106,40 +3143,48 @@
    "url": "https://www.kmbc.com/article/pnc-broadway-kansas-city-productions-2026-2027/70237961"
   },
   {
-   "id": "tmc-2168-2027-03-05-1100",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "id": "sg-18738113",
+   "title": "Big 12 Womens Basketball Tournament - Session 5",
    "type": "sports",
    "date": "2027-03-05",
    "time": "11:00",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-05-11-am/18738113"
   },
   {
-   "id": "tmc-2168-2027-03-05-1730",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "id": "sg-18738115",
+   "title": "Big 12 Womens Basketball Tournament - Session 6",
    "type": "sports",
    "date": "2027-03-05",
    "time": "17:30",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-05-5-30-pm/18738115"
   },
   {
-   "id": "cda-367-2027-03-05-1905",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244613",
+   "title": "Idaho Steelheads at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-03-05",
    "time": "19:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-03-05-7-05-pm/18244613"
+  },
+  {
+   "id": "sg-19081248",
+   "title": "Aaron Watson",
+   "type": "music",
+   "date": "2027-03-05",
+   "time": "19:30",
+   "venue": "Ottawa Memorial Auditorium",
+   "lat": 38.6141,
+   "lon": -95.2668,
+   "url": "https://seatgeek.com/aaron-watson-tickets/ottawa-kansas-ottawa-memorial-auditorium-2027-03-05-7-30-pm/concert/19081248"
   },
   {
    "id": "bottleneck-2195-2027-03-05",
@@ -2154,16 +3199,15 @@
    "url": "https://thebottlenecklive.com/event/capstan/"
   },
   {
-   "id": "folly-9736-2027-03-05",
-   "title": "Ailey II",
+   "id": "sg-18870933",
+   "title": "Flans",
    "type": "music",
    "date": "2027-03-05",
-   "time": "19:30",
-   "price": "$35–$75",
-   "venue": "Folly Theater",
-   "lat": 39.0997,
-   "lon": -94.5867,
-   "url": "https://follytheater.org/event/ailey-ii/"
+   "time": "20:00",
+   "venue": "The Midland Theatre - MO",
+   "lat": 39.0989,
+   "lon": -94.5838,
+   "url": "https://seatgeek.com/flans-tickets/kansas-city-missouri-the-midland-theatre-mo-2027-03-05-8-pm/concert/18870933"
   },
   {
    "id": "granada-1378-2027-03-05",
@@ -2188,6 +3232,17 @@
    "lat": 39.093669,
    "lon": -94.588689,
    "price": "$35 and up"
+  },
+  {
+   "id": "sg-19094726",
+   "title": "Susan",
+   "type": "music",
+   "date": "2027-03-05",
+   "time": "22:00",
+   "venue": "Mosaic",
+   "lat": 39.0979,
+   "lon": -94.5819,
+   "url": "https://seatgeek.com/susan-tickets/kansas-city-missouri-mosaic-2027-03-05-10-pm/concert/19094726"
   },
   {
    "id": "bottleneck-2275-2027-03-06",
@@ -2237,39 +3292,59 @@
    "price": "Free"
   },
   {
-   "id": "tmc-2168-2027-03-06-1500",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "id": "sg-18738117",
+   "title": "Big 12 Womens Basketball Tournament - Session 7",
    "type": "sports",
    "date": "2027-03-06",
    "time": "15:00",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-06-3-pm/18738117"
   },
   {
-   "id": "cda-367-2027-03-06-1805",
-   "title": "Kansas City Mavericks",
+   "id": "sg-18244616",
+   "title": "Idaho Steelheads at Kansas City Mavericks",
    "type": "sports",
    "date": "2027-03-06",
    "time": "18:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kcmavericks-1",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-03-06-6-05-pm/18244616"
   },
   {
-   "id": "web-minnesota-united-fc-at-sporting-kansas-c-2027-03-06",
-   "title": "Minnesota United FC at Sporting Kansas City",
+   "id": "sg-18723928",
+   "title": "AmeriFloyd",
+   "type": "music",
+   "date": "2027-03-06",
+   "time": "19:00",
+   "venue": "Uptown Theater - KC",
+   "lat": 39.0611,
+   "lon": -94.5908,
+   "url": "https://seatgeek.com/ameri-floyd-tickets/kansas-city-missouri-uptown-theater-kc-2027-03-06-7-pm/concert/18723928"
+  },
+  {
+   "id": "sg-18702280",
+   "title": "Minnesota United at Sporting Kansas City",
    "type": "sports",
    "date": "2027-03-06",
    "time": "19:00",
    "venue": "Sporting Park",
-   "lat": 39.121644,
-   "lon": -94.823352,
-   "url": "https://www.sportingkc.com/news/mls-announces-2027-sprint-season-schedule"
+   "lat": 39.1216,
+   "lon": -94.8232,
+   "url": "https://seatgeek.com/sporting-kansas-city-tickets/mls/2027-03-06-7-pm/18702280"
+  },
+  {
+   "id": "sg-18884522",
+   "title": "Mico",
+   "type": "music",
+   "date": "2027-03-06",
+   "time": "20:00",
+   "venue": "The Granada",
+   "lat": 38.9648,
+   "lon": -95.2356,
+   "url": "https://seatgeek.com/mico-tickets/lawrence-kansas-the-granada-2-2027-03-06-8-pm/concert/18884522"
   },
   {
    "id": "granada-1307-2027-03-06",
@@ -2296,16 +3371,15 @@
    "price": "$35 and up"
   },
   {
-   "id": "vkc-99894-2027-03-07",
-   "title": "Winterlude Jazz Festival featuring Mardi Gras Mambo – The Dirty Dozen Brass Band with Nathan & The Zydeco Cha Chas",
+   "id": "sg-18700645",
+   "title": "Rick Springfield",
    "type": "music",
-   "date": "2027-03-07",
-   "time": null,
-   "venue": "Midwest Trust Center",
-   "url": "https://www.visitkc.com/events/winterlude-jazz-festival-featuring-mardi-gras-mambo-the-dirty-dozen-brass-band-with-nathan-the-zydeco-cha-chas/",
-   "lat": 38.9252624,
-   "lon": -94.7279145,
-   "price": "$25–$80"
+   "date": "2027-03-06",
+   "time": "20:30",
+   "venue": "Ameristar Casino & Hotel - Kansas City",
+   "lat": 39.1505,
+   "lon": -94.4848,
+   "url": "https://seatgeek.com/rick-springfield-tickets/kansas-city-missouri-ameristar-casino-hotel-kansas-city-2027-03-06-8-30-pm/concert/18700645"
   },
   {
    "id": "web-boop-the-musical-2027-03-07",
@@ -2331,28 +3405,26 @@
    "price": "$35 and up"
   },
   {
-   "id": "tmc-2168-2027-03-07-1600",
-   "title": "2027 Big 12 Women’s Basketball Tournament",
+   "id": "sg-18738119",
+   "title": "Big 12 Womens Basketball Tournament - Session 8",
    "type": "sports",
    "date": "2027-03-07",
    "time": "16:00",
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12wbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-womens-basketball-tournament-2-tickets/ncaa-womens-basketball/2027-03-07-4-pm/18738119"
   },
   {
-   "id": "cda-338-2027-03-07-1600",
-   "title": "Kansas City Comets",
+   "id": "sg-18674703",
+   "title": "Lehigh Valley Spirits at Kansas City Comets",
    "type": "sports",
    "date": "2027-03-07",
-   "time": "16:00",
+   "time": "16:05",
    "venue": "Cable Dahmer Arena",
-   "lat": 39.03986,
-   "lon": -94.3575,
-   "url": "https://www.cabledahmerarena.com/events/detail/kccomets",
-   "price": null
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/kansas-city-comets-tickets/soccer/2027-03-07-4-05-pm/18674703"
   },
   {
    "id": "folly-1384-2027-03-07",
@@ -2367,6 +3439,17 @@
    "url": "https://follytheater.org/event/billy-childs/"
   },
   {
+   "id": "sg-18813689",
+   "title": "Dirty Dozen Brass Band",
+   "type": "music",
+   "date": "2027-03-07",
+   "time": "19:00",
+   "venue": "Midwest Trust Center at Johnson County Community College",
+   "lat": 38.9238,
+   "lon": -94.7306,
+   "url": "https://seatgeek.com/dirty-dozen-brass-band-tickets/overland-park-kansas-midwest-trust-center-at-johnson-county-community-college-2027-03-07-7-pm/concert/18813689"
+  },
+  {
    "id": "bottleneck-2271-2027-03-07",
    "title": "Combat",
    "type": "music",
@@ -2379,16 +3462,48 @@
    "url": "https://thebottlenecklive.com/event/combat/"
   },
   {
-   "id": "tmc-2173-2027-03-09-1900",
-   "title": "Big 12 Men’s Basketball Tournament",
+   "id": "sg-18782286",
+   "title": "Emmet Cohen Trio",
+   "type": "music",
+   "date": "2027-03-08",
+   "time": "19:30",
+   "venue": "Lawrence Arts Center",
+   "lat": 38.9665,
+   "lon": -95.2344,
+   "url": "https://seatgeek.com/emmet-cohen-trio-tickets/lawrence-kansas-lawrence-arts-center-2027-03-08-7-30-pm/concert/18782286"
+  },
+  {
+   "id": "sg-18744749",
+   "title": "Big 12 Mens Basketball Tournament  - Session 2",
    "type": "sports",
    "date": "2027-03-09",
-   "time": "19:00",
+   "time": null,
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-09-3-30-am/18744749"
+  },
+  {
+   "id": "sg-18744747",
+   "title": "Big 12 Mens Basketball Tournament  - Session 1",
+   "type": "sports",
+   "date": "2027-03-09",
+   "time": null,
+   "venue": "T-Mobile Center",
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-09-3-30-am/18744747"
+  },
+  {
+   "id": "sg-18323947",
+   "title": "Big 12 Mens Basketball Tournament - All Sessions",
+   "type": "sports",
+   "date": "2027-03-09",
+   "time": null,
+   "venue": "T-Mobile Center",
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-09-3-30-am/18323947"
   },
   {
    "id": "bottleneck-2210-2027-03-09",
@@ -2403,16 +3518,26 @@
    "url": "https://thebottlenecklive.com/event/the-strike/"
   },
   {
-   "id": "tmc-2173-2027-03-10-1900",
-   "title": "Big 12 Men’s Basketball Tournament",
+   "id": "sg-18744751",
+   "title": "Big 12 Mens Basketball Tournament  - Session 3",
    "type": "sports",
    "date": "2027-03-10",
-   "time": "19:00",
+   "time": null,
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-10-3-30-am/18744751"
+  },
+  {
+   "id": "sg-18744753",
+   "title": "Big 12 Mens Basketball Tournament  - Session 4",
+   "type": "sports",
+   "date": "2027-03-10",
+   "time": null,
+   "venue": "T-Mobile Center",
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-10-3-30-am/18744753"
   },
   {
    "id": "vkc-109256-2027-03-10",
@@ -2427,16 +3552,37 @@
    "price": null
   },
   {
-   "id": "tmc-2173-2027-03-11-1900",
-   "title": "Big 12 Men’s Basketball Tournament",
+   "id": "sg-18744755",
+   "title": "Big 12 Mens Basketball Tournament  - Session 5",
    "type": "sports",
    "date": "2027-03-11",
-   "time": "19:00",
+   "time": null,
    "venue": "T-Mobile Center",
-   "lat": 39.097171,
-   "lon": -94.581025,
-   "url": "https://www.t-mobilecenter.com/events/detail/big12mbb2027",
-   "price": null
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-11-3-30-am/18744755"
+  },
+  {
+   "id": "sg-18744757",
+   "title": "Big 12 Mens Basketball Tournament  - Session 6",
+   "type": "sports",
+   "date": "2027-03-11",
+   "time": null,
+   "venue": "T-Mobile Center",
+   "lat": 39.0974,
+   "lon": -94.58,
+   "url": "https://seatgeek.com/big-12-mens-basketball-tournament-tickets/ncaa-basketball/2027-03-11-3-30-am/18744757"
+  },
+  {
+   "id": "sg-18839722",
+   "title": "Omaha Mavericks at Kansas Jayhawks Baseball",
+   "type": "sports",
+   "date": "2027-03-11",
+   "time": "15:00",
+   "venue": "Hoglund Ballpark",
+   "lat": 38.9535,
+   "lon": -95.2532,
+   "url": "https://seatgeek.com/kansas-jayhawks-baseball-tickets/ncaa-baseball/2027-03-11-3-pm/18839722"
   },
   {
    "id": "tmc-2173-2027-03-12-1900",
