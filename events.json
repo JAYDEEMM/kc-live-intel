@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:05:27.429Z",
+ "updated": "2026-12-22T00:12:03.721Z",
  "events": [
   {
    "id": "espn-401921016",
@@ -146,7 +146,7 @@
    "type": "music",
    "date": "2026-12-26",
    "time": "19:00",
-   "price": "$10.00–$20.00",
+   "price": "$10–$20",
    "venue": "The Ship",
    "lat": 39.1022,
    "lon": -94.5992,
@@ -1501,7 +1501,7 @@
    "type": "music",
    "date": "2027-01-24",
    "time": "19:30",
-   "price": "$18.00–$22.00",
+   "price": "$18–$22",
    "venue": "The Rino",
    "lat": 39.1423,
    "lon": -94.5765,
@@ -1592,7 +1592,7 @@
    "type": "music",
    "date": "2027-01-28",
    "time": "19:30",
-   "price": "$17.00–$20.00",
+   "price": "$17–$20",
    "venue": "The Rino",
    "lat": 39.1423,
    "lon": -94.5765,
@@ -2428,7 +2428,7 @@
    "venue": "Knuckleheads Saloon",
    "lat": 39.1205,
    "lon": -94.5487,
-   "url": "http://www.knuckleheadshonkytonk.com/?utm_source=jambase"
+   "url": "https://www.jambase.com/show/lydia-loveless-knuckleheads-saloon-20270211"
   },
   {
    "id": "jb-17670720",
@@ -2733,7 +2733,7 @@
    "type": "music",
    "date": "2027-02-15",
    "time": "20:00",
-   "price": "$17.00–$20.00",
+   "price": "$17–$20",
    "venue": "The Rino",
    "lat": 39.1423,
    "lon": -94.5765,
@@ -2794,7 +2794,7 @@
    "venue": "Lied Center",
    "lat": 38.955,
    "lon": -95.2627,
-   "url": "http://lied.ku.edu?utm_source=jambase"
+   "url": "https://www.jambase.com/show/rhiannon-giddens-lied-center-20270216"
   },
   {
    "id": "sg-18683868",
@@ -2883,7 +2883,7 @@
    "venue": "Knuckleheads Saloon",
    "lat": 39.1205,
    "lon": -94.5487,
-   "url": "http://www.knuckleheadshonkytonk.com/?utm_source=jambase"
+   "url": "https://www.jambase.com/show/kelsey-waldon-knuckleheads-saloon-20270219"
   },
   {
    "id": "vkc-99241-2027-02-19",
@@ -4676,7 +4676,7 @@
    "type": "music",
    "date": "2027-03-20",
    "time": "19:00",
-   "price": "$40.00–$160.00",
+   "price": "$40–$160",
    "venue": "Harrah’s VooDoo Lounge",
    "lat": 39.1425,
    "lon": -94.5435,
@@ -5024,7 +5024,7 @@
    "type": "music",
    "date": "2027-03-27",
    "time": "21:00",
-   "price": "$13.00–$29.50",
+   "price": "$13–$29.50",
    "venue": "The Diesel Shop at Incline",
    "lat": 39.1046,
    "lon": -94.6024,
@@ -5824,7 +5824,7 @@
    "venue": "Knuckleheads Saloon",
    "lat": 39.1205,
    "lon": -94.5487,
-   "url": "http://www.knuckleheadshonkytonk.com/?utm_source=jambase"
+   "url": "https://www.jambase.com/show/pink-talking-fish-knuckleheads-saloon-20270410"
   },
   {
    "id": "sg-18813690",
@@ -5887,7 +5887,7 @@
    "type": "music",
    "date": "2027-04-10",
    "time": "20:00",
-   "price": "$23.00–$45.75",
+   "price": "$23–$45.75",
    "venue": "Harrah’s VooDoo Lounge",
    "lat": 39.1425,
    "lon": -94.5435,
@@ -6168,7 +6168,7 @@
    "type": "music",
    "date": "2027-04-16",
    "time": "19:00",
-   "price": "$20.00–$25.00",
+   "price": "$20–$25",
    "venue": "Bottleneck",
    "lat": 38.9706,
    "lon": -95.2349,
@@ -6405,7 +6405,7 @@
    "type": "music",
    "date": "2027-04-23",
    "time": "18:00",
-   "price": "$15.00–$25.00",
+   "price": "$15–$25",
    "venue": "The Ship",
    "lat": 39.1022,
    "lon": -94.5992,
@@ -6428,7 +6428,7 @@
    "type": "music",
    "date": "2027-04-23",
    "time": "19:30",
-   "price": "$50.00–$225.00",
+   "price": "$50–$225",
    "venue": "Yardley Hall",
    "lat": 38.9274,
    "lon": -94.7314,
@@ -6451,7 +6451,7 @@
    "type": "music",
    "date": "2027-04-23",
    "time": "20:00",
-   "price": "$20.00–$25.00",
+   "price": "$20–$25",
    "venue": "Bottleneck",
    "lat": 38.9706,
    "lon": -95.2349,
@@ -6530,7 +6530,7 @@
    "type": "music",
    "date": "2027-04-24",
    "time": "20:00",
-   "price": "$20.00–$25.00",
+   "price": "$20–$25",
    "venue": "Bottleneck",
    "lat": 38.9706,
    "lon": -95.2349,
@@ -7571,7 +7571,7 @@
    "type": "music",
    "date": "2027-05-31",
    "time": "19:00",
-   "price": "$40.50–$890.00",
+   "price": "$40.50–$890",
    "venue": "Morton Amphitheater",
    "lat": 39.1623,
    "lon": -94.6515,
