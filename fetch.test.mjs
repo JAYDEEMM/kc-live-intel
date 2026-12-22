@@ -186,6 +186,11 @@ test('parses a JamBase concert with its primary ticket link, and skips cancelled
   assert.deepEqual(fromJamBase(jb), { id: 'jb-123', title: 'Remi Wolf', type: 'music', date: '2027-05-11', time: '20:00', price: '$35–$55',
     venue: 'The Truman', lat: 39.0876, lon: -94.5761, url: 'https://tickets.example/remi' });
   assert.equal(fromJamBase({ ...jb, offers: [] }).url, 'https://www.jambase.com/show/remi-wolf');
+  assert.equal(fromJamBase({ ...jb, offers: [{ category: 'ticketingLinkPrimary', url: 'http://venue.example/' }] }).url, 'https://www.jambase.com/show/remi-wolf');
+  const priced = (minPrice, maxPrice) => fromJamBase({ ...jb, offers: [{ ...jb.offers[1], priceSpecification: { minPrice, maxPrice } }] }).price;
+  assert.equal(priced('10.00', '20.00'), '$10–$20');
+  assert.equal(priced('30.25', '30.25'), '$30.25');
+  assert.equal(priced('42.5', null), '$42.50');
   assert.equal(fromJamBase({ ...jb, startDate: '2027-05-11T00:00:00' }).time, null);
   assert.equal(fromJamBase({ ...jb, eventStatus: 'cancelled' }), null);
 });

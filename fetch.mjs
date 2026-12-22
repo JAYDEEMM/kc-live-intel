@@ -352,10 +352,13 @@ export function fromJamBase(e) {
   const at = coords(e.location?.geo?.latitude, e.location?.geo?.longitude);
   if (!/^\d{4}-\d\d-\d\d$/.test(date) || !at || e.eventStatus === 'cancelled') return null;
   const p = (e.offers ?? []).find((o) => o.category === 'ticketingLinkPrimary');
-  const { minPrice: lo, maxPrice: hi } = p?.priceSpecification ?? {};
-  const price = lo ? (hi && hi !== lo ? `$${lo}–$${hi}` : `$${lo}`) : null;
+  const usd = (n) => (n ? `$${Number(n).toFixed(2).replace(/\.00$/, '')}` : null); // "10.00" -> $10, "42.5" -> $42.50
+  const [lo, hi] = [usd(p?.priceSpecification?.minPrice), usd(p?.priceSpecification?.maxPrice)];
+  const price = lo && hi && hi !== lo ? `${lo}–${hi}` : lo;
+  // The maps only link https; a plain-http ticket link falls back to the show's JamBase page, as its terms allow.
+  const url = p?.url?.startsWith('https://') ? p.url : e.url;
   return { id: `jb-${String(e.identifier).replace(/^jambase:/, '')}`, title: e.name, type: 'music', date,
-    time: !clock || clock.startsWith('00:00') ? null : clock.slice(0, 5), price, venue: e.location.name, ...at, url: p?.url ?? e.url };
+    time: !clock || clock.startsWith('00:00') ? null : clock.slice(0, 5), price, venue: e.location.name, ...at, url };
 }
 
 // Calls past the free 1,000 a month are billed, so check what's left first and never use more than JAMBASE_MAX_PAGES a run.
