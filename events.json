@@ -1,52 +1,6 @@
 {
- "updated": "2026-12-26T16:48:36.553Z",
+ "updated": "2026-12-27T17:18:10.501Z",
  "events": [
-  {
-   "id": "vkc-100040-2026-12-26",
-   "title": "Free Open Jam Hosted by Billy Ebeling",
-   "type": "music",
-   "date": "2026-12-26",
-   "time": "12:30",
-   "venue": "Knuckleheads",
-   "url": "https://www.visitkc.com/events/free-open-jam-hosted-by-billy-ebeling/",
-   "lat": 39.120526,
-   "lon": -94.54854,
-   "price": "Free"
-  },
-  {
-   "id": "sg-18244580",
-   "title": "Wichita Thunder at Kansas City Mavericks",
-   "type": "sports",
-   "date": "2026-12-26",
-   "time": "18:05",
-   "venue": "Cable Dahmer Arena",
-   "lat": 39.0401,
-   "lon": -94.3566,
-   "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2026-12-26-6-05-pm/18244580"
-  },
-  {
-   "id": "jb-17521380",
-   "title": "Belle & the Vertigo Waves at The Ship",
-   "type": "music",
-   "date": "2026-12-26",
-   "time": "19:00",
-   "price": "$10–$20",
-   "venue": "The Ship",
-   "lat": 39.1022,
-   "lon": -94.5992,
-   "url": "https://www.eventbrite.com/e/2004494482958?aff=ebdijbjambase&utm_source=jambase"
-  },
-  {
-   "id": "sg-18970842",
-   "title": "Capochino",
-   "type": "music",
-   "date": "2026-12-26",
-   "time": "21:30",
-   "venue": "Aura Kansas City Nightclub",
-   "lat": 39.0572,
-   "lon": -94.5864,
-   "url": "https://seatgeek.com/capochino-tickets/kansas-city-missouri-aura-kansas-city-nightclub-2026-12-26-9-30-pm/concert/18970842"
-  },
   {
    "id": "sg-18014286",
    "title": "San Francisco 49ers at Kansas City Chiefs",
@@ -1586,17 +1540,6 @@
    "url": "https://seatgeek.com/kansas-city-mavericks-tickets/minor-league-hockey/2027-01-29-7-05-pm/18244596"
   },
   {
-   "id": "sg-18841858",
-   "title": "Marty Stuart and His Fabulous Superlatives",
-   "type": "music",
-   "date": "2027-01-29",
-   "time": "19:30",
-   "venue": "Muriel Kauffman Theatre at Kauffman Center for the Performing Arts",
-   "lat": 39.0943,
-   "lon": -94.5883,
-   "url": "https://seatgeek.com/marty-stuart-tickets/kansas-city-missouri-muriel-kauffman-theatre-at-kauffman-center-for-the-performing-arts-2027-01-29-7-30-pm/concert/18841858"
-  },
-  {
    "id": "sg-18879131",
    "title": "Julian Lage",
    "type": "music",
@@ -1606,6 +1549,17 @@
    "lat": 39.1003,
    "lon": -94.5872,
    "url": "https://seatgeek.com/julian-lage-tickets/kansas-city-missouri-folly-theater-2027-01-29-7-30-pm/concert/18879131"
+  },
+  {
+   "id": "sg-18841858",
+   "title": "Marty Stuart and His Fabulous Superlatives",
+   "type": "music",
+   "date": "2027-01-29",
+   "time": "19:30",
+   "venue": "Muriel Kauffman Theatre at Kauffman Center for the Performing Arts",
+   "lat": 39.0943,
+   "lon": -94.5883,
+   "url": "https://seatgeek.com/marty-stuart-tickets/kansas-city-missouri-muriel-kauffman-theatre-at-kauffman-center-for-the-performing-arts-2027-01-29-7-30-pm/concert/18841858"
   },
   {
    "id": "vkc-123350-2027-01-29",
@@ -3974,17 +3928,6 @@
    "url": "https://seatgeek.com/comehelpglo-tickets/kansas-city-missouri-warehouse-on-broadway-2027-03-09-8-pm/concert/18780215"
   },
   {
-   "id": "sg-18572803",
-   "title": "Brooke Alexx",
-   "type": "music",
-   "date": "2027-03-09",
-   "time": "20:00",
-   "venue": "Encore at The Uptown Theater",
-   "lat": 39.0608,
-   "lon": -94.5912,
-   "url": "https://seatgeek.com/brooke-alexx-tickets/kansas-city-missouri-encore-at-the-uptown-theater-2027-03-09-8-pm/concert/18572803"
-  },
-  {
    "id": "sg-18785027",
    "title": "The Strike",
    "type": "music",
@@ -3996,15 +3939,15 @@
    "url": "https://seatgeek.com/the-strike-tickets/lawrence-kansas-bottleneck-2027-03-09-8-pm/concert/18785027"
   },
   {
-   "id": "sg-18951230",
-   "title": "comehelpglo",
+   "id": "sg-18572803",
+   "title": "Brooke Alexx",
    "type": "music",
    "date": "2027-03-09",
    "time": "20:00",
-   "venue": "The Truman",
-   "lat": 39.0953,
-   "lon": -94.5761,
-   "url": "https://seatgeek.com/comehelpglo-tickets/kansas-city-missouri-the-truman-2027-03-09-8-pm/concert/18951230"
+   "venue": "Encore at The Uptown Theater",
+   "lat": 39.0608,
+   "lon": -94.5912,
+   "url": "https://seatgeek.com/brooke-alexx-tickets/kansas-city-missouri-encore-at-the-uptown-theater-2027-03-09-8-pm/concert/18572803"
   },
   {
    "id": "sg-18738950",
@@ -4016,6 +3959,17 @@
    "lat": 39.058,
    "lon": -94.5862,
    "url": "https://seatgeek.com/pepper-tickets/kansas-city-missouri-madrid-theatre-1-2027-03-09-8-pm/concert/18738950"
+  },
+  {
+   "id": "sg-18951230",
+   "title": "comehelpglo",
+   "type": "music",
+   "date": "2027-03-09",
+   "time": "20:00",
+   "venue": "The Truman",
+   "lat": 39.0953,
+   "lon": -94.5761,
+   "url": "https://seatgeek.com/comehelpglo-tickets/kansas-city-missouri-the-truman-2027-03-09-8-pm/concert/18951230"
   },
   {
    "id": "sg-18744751",
@@ -4151,17 +4105,6 @@
    "price": "$30"
   },
   {
-   "id": "sg-18743208",
-   "title": "Dexter and The Moonrocks (Moved from The Midland Theatre)",
-   "type": "music",
-   "date": "2027-03-12",
-   "time": "20:00",
-   "venue": "Cable Dahmer Arena",
-   "lat": 39.0401,
-   "lon": -94.3566,
-   "url": "https://seatgeek.com/dexter-and-the-moonrocks-tickets/independence-missouri-cable-dahmer-arena-2027-03-12-8-pm/concert/18743208"
-  },
-  {
    "id": "sg-18704313",
    "title": "Caroline Rose",
    "type": "music",
@@ -4171,6 +4114,17 @@
    "lat": 39.095,
    "lon": -94.5815,
    "url": "https://seatgeek.com/caroline-rose-tickets/kansas-city-missouri-recordbar-2027-03-12-8-pm/concert/18704313"
+  },
+  {
+   "id": "sg-18743208",
+   "title": "Dexter and The Moonrocks (Moved from The Midland Theatre)",
+   "type": "music",
+   "date": "2027-03-12",
+   "time": "20:00",
+   "venue": "Cable Dahmer Arena",
+   "lat": 39.0401,
+   "lon": -94.3566,
+   "url": "https://seatgeek.com/dexter-and-the-moonrocks-tickets/independence-missouri-cable-dahmer-arena-2027-03-12-8-pm/concert/18743208"
   },
   {
    "id": "sg-18900084",
@@ -5452,17 +5406,6 @@
    "url": "https://seatgeek.com/jack-jack-tickets/lawrence-kansas-bottleneck-2027-04-04-7-pm/concert/18706070"
   },
   {
-   "id": "sg-18655346",
-   "title": "From Ashes To New with Dark Divine, Nevertel, Hollow Pact",
-   "type": "music",
-   "date": "2027-04-04",
-   "time": "19:00",
-   "venue": "VooDoo Lounge at Harrah's Casino North Kansas City",
-   "lat": 39.14844,
-   "lon": -94.53532,
-   "url": "https://seatgeek.com/from-ashes-to-new-tickets/kansas-city-missouri-voodoo-lounge-at-harrah-s-casino-north-kansas-city-2027-04-04-7-pm/concert/18655346"
-  },
-  {
    "id": "sg-18900095",
    "title": "The Steel Wheels",
    "type": "music",
@@ -5472,6 +5415,17 @@
    "lat": 39.12051,
    "lon": -94.5488,
    "url": "https://seatgeek.com/the-steel-wheels-tickets/kansas-city-missouri-knuckleheads-4-2027-04-04-7-pm/concert/18900095"
+  },
+  {
+   "id": "sg-18655346",
+   "title": "From Ashes To New with Dark Divine, Nevertel, Hollow Pact",
+   "type": "music",
+   "date": "2027-04-04",
+   "time": "19:00",
+   "venue": "VooDoo Lounge at Harrah's Casino North Kansas City",
+   "lat": 39.14844,
+   "lon": -94.53532,
+   "url": "https://seatgeek.com/from-ashes-to-new-tickets/kansas-city-missouri-voodoo-lounge-at-harrah-s-casino-north-kansas-city-2027-04-04-7-pm/concert/18655346"
   },
   {
    "id": "jb-17180131",
@@ -5788,17 +5742,6 @@
    "url": "https://seatgeek.com/brakence-tickets/lawrence-kansas-liberty-hall-2027-04-10-8-pm/concert/18725843"
   },
   {
-   "id": "sg-18754863",
-   "title": "Oscar Lindsey",
-   "type": "music",
-   "date": "2027-04-10",
-   "time": "20:00",
-   "venue": "The Rino",
-   "lat": 39.1423,
-   "lon": -94.5765,
-   "url": "https://seatgeek.com/oscar-lindsey-tickets/north-kansas-city-missouri-the-rino-2027-04-10-8-pm/concert/18754863"
-  },
-  {
    "id": "sg-19122142",
    "title": "Pink Talking Fish",
    "type": "music",
@@ -5808,6 +5751,17 @@
    "lat": 39.12051,
    "lon": -94.5488,
    "url": "https://seatgeek.com/pink-talking-fish-tickets/kansas-city-missouri-knuckleheads-4-2027-04-10-8-pm/concert/19122142"
+  },
+  {
+   "id": "sg-18754863",
+   "title": "Oscar Lindsey",
+   "type": "music",
+   "date": "2027-04-10",
+   "time": "20:00",
+   "venue": "The Rino",
+   "lat": 39.1423,
+   "lon": -94.5765,
+   "url": "https://seatgeek.com/oscar-lindsey-tickets/north-kansas-city-missouri-the-rino-2027-04-10-8-pm/concert/18754863"
   },
   {
    "id": "sg-18535085",
