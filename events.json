@@ -1,51 +1,6 @@
 {
- "updated": "2026-12-29T18:31:20.085Z",
+ "updated": "2026-12-30T18:17:02.924Z",
  "events": [
-  {
-   "id": "sg-18573521",
-   "title": "Trans-Siberian Orchestra",
-   "type": "music",
-   "date": "2026-12-29",
-   "time": "15:00",
-   "venue": "T-Mobile Center",
-   "lat": 39.0974,
-   "lon": -94.58,
-   "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-3-pm/concert/18573521"
-  },
-  {
-   "id": "vkc-121940-2026-12-29",
-   "title": "Colby Gile: Live Music Tuesdays at Sail Away Wine",
-   "type": "music",
-   "date": "2026-12-29",
-   "time": "17:30",
-   "venue": "Sail Away Wine",
-   "url": "https://www.visitkc.com/events/colby-gile-live-music-tuesdays-at-sail-away-wine/",
-   "lat": 39.141859,
-   "lon": -94.576882,
-   "price": null
-  },
-  {
-   "id": "sg-18281998",
-   "title": "New Orleans Privateers at Kansas Jayhawks Mens Basketball",
-   "type": "sports",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "venue": "Allen Fieldhouse",
-   "lat": 38.9541,
-   "lon": -95.2528,
-   "url": "https://seatgeek.com/kansas-jayhawks-mens-basketball-tickets/ncaa-basketball/2026-12-29-7-pm/18281998"
-  },
-  {
-   "id": "sg-18573526",
-   "title": "Trans-Siberian Orchestra",
-   "type": "music",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "venue": "T-Mobile Center",
-   "lat": 39.0974,
-   "lon": -94.58,
-   "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/kansas-city-missouri-t-mobile-center-2026-12-29-7-30-pm/concert/18573526"
-  },
   {
    "id": "sg-18596133",
    "title": "Saint Mary Spires at Kansas City Roos Womens Basketball",
@@ -1119,17 +1074,6 @@
    "price": "$35 and up"
   },
   {
-   "id": "sg-19111141",
-   "title": "The Isaacs",
-   "type": "music",
-   "date": "2027-01-23",
-   "time": "15:00",
-   "venue": "First Baptist Church - Kearney",
-   "lat": 39.370586,
-   "lon": -94.36016,
-   "url": "https://seatgeek.com/the-isaacs-tickets/kearney-missouri-first-baptist-church-73-2027-01-23-3-pm/concert/19111141"
-  },
-  {
    "id": "folly-10000090-2027-01-23",
    "title": "Aha! Cabaret: Thanks, We’ll Call You",
    "type": "music",
@@ -1919,16 +1863,15 @@
    "url": "https://seatgeek.com/wade-bowen-tickets/kansas-city-missouri-knuckleheads-4-2027-02-04-7-30-pm/concert/18900074"
   },
   {
-   "id": "jb-17688480",
-   "title": "Indigenous at recordBar",
+   "id": "sg-19134544",
+   "title": "Indigenous",
    "type": "music",
    "date": "2027-02-04",
    "time": "19:30",
-   "price": null,
    "venue": "recordBar",
    "lat": 39.095,
-   "lon": -94.5813,
-   "url": "https://app.opendate.io/e/indigenous-february-04-2027-819844?utm_source=jambase"
+   "lon": -94.5815,
+   "url": "https://seatgeek.com/indigenous-tickets/kansas-city-missouri-recordbar-2027-02-04-7-30-pm/concert/19134544"
   },
   {
    "id": "sg-18674697",
@@ -2119,6 +2062,18 @@
    "lat": 39.12051,
    "lon": -94.5488,
    "url": "https://seatgeek.com/bumpin-uglies-tickets/kansas-city-missouri-knuckleheads-4-2027-02-06-8-pm/concert/18728281"
+  },
+  {
+   "id": "bottleneck-2297-2027-02-06",
+   "title": "Bob Marley Birthday Bash",
+   "type": "music",
+   "date": "2027-02-06",
+   "time": "20:00",
+   "price": "$10–$12",
+   "venue": "The Bottleneck",
+   "lat": 38.9692,
+   "lon": -95.2338,
+   "url": "https://thebottlenecklive.com/event/bob-marley-birthday-bash/"
   },
   {
    "id": "sg-19132216",
@@ -2385,16 +2340,15 @@
    "url": "https://seatgeek.com/yachtley-crew-tickets/kansas-city-missouri-ameristar-casino-hotel-kansas-city-2027-02-12-8-30-pm/concert/18990012"
   },
   {
-   "id": "jb-17547633",
-   "title": "DJ Chen at Warehouse On Broadway",
+   "id": "sg-19136335",
+   "title": "KPop Club Night",
    "type": "music",
    "date": "2027-02-12",
    "time": "21:00",
-   "price": "$26.50–$29.50",
    "venue": "Warehouse On Broadway",
    "lat": 39.0549,
    "lon": -94.5906,
-   "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/84722937/kpop-club-night-kansas-city-warehouse-on-broadway?utm_source=jambase"
+   "url": "https://seatgeek.com/kpop-club-night-tickets/kansas-city-missouri-warehouse-on-broadway-2027-02-12-9-pm/concert/19136335"
   },
   {
    "id": "vkc-99238-2027-02-13",
@@ -3769,27 +3723,16 @@
    "url": "https://seatgeek.com/dirty-dozen-brass-band-tickets/overland-park-kansas-midwest-trust-center-at-johnson-county-community-college-2027-03-07-7-pm/concert/18813689"
   },
   {
-   "id": "bottleneck-2271-2027-03-07",
-   "title": "Combat",
+   "id": "jb-17693524",
+   "title": "Combat at Bottleneck",
    "type": "music",
    "date": "2027-03-07",
    "time": "19:00",
-   "price": "$18–$22",
-   "venue": "The Bottleneck",
-   "lat": 38.9692,
-   "lon": -95.2338,
-   "url": "https://thebottlenecklive.com/event/combat/"
-  },
-  {
-   "id": "sg-18743542",
-   "title": "Emmet Cohen",
-   "type": "music",
-   "date": "2027-03-08",
-   "time": "19:30",
-   "venue": "Lied Center Of Kansas",
-   "lat": 38.955,
-   "lon": -95.2628,
-   "url": "https://seatgeek.com/emmet-cohen-tickets/lawrence-kansas-lied-center-of-kansas-2027-03-08-7-30-pm/concert/18743542"
+   "price": null,
+   "venue": "Bottleneck",
+   "lat": 38.9706,
+   "lon": -95.2349,
+   "url": "https://etix.prf.hn/click/camref:1101lGKCg/destination:https://www.etix.com/ticket/p/46206579/combat-lawrence-the-bottleneck-lawrence?utm_source=jambase"
   },
   {
    "id": "sg-18782286",
@@ -3801,6 +3744,17 @@
    "lat": 38.9665,
    "lon": -95.2344,
    "url": "https://seatgeek.com/emmet-cohen-trio-tickets/lawrence-kansas-lawrence-arts-center-2027-03-08-7-30-pm/concert/18782286"
+  },
+  {
+   "id": "sg-18743542",
+   "title": "Emmet Cohen",
+   "type": "music",
+   "date": "2027-03-08",
+   "time": "19:30",
+   "venue": "Lied Center Of Kansas",
+   "lat": 38.955,
+   "lon": -95.2628,
+   "url": "https://seatgeek.com/emmet-cohen-tickets/lawrence-kansas-lied-center-of-kansas-2027-03-08-7-30-pm/concert/18743542"
   },
   {
    "id": "sg-18323947",
@@ -3858,17 +3812,6 @@
    "url": "https://seatgeek.com/bo-staloch-tickets/kansas-city-missouri-recordbar-2027-03-09-7-pm/concert/18938600"
   },
   {
-   "id": "sg-18738950",
-   "title": "Pepper with Sensamotion",
-   "type": "music",
-   "date": "2027-03-09",
-   "time": "20:00",
-   "venue": "Madrid Theatre - Kansas City",
-   "lat": 39.058,
-   "lon": -94.5862,
-   "url": "https://seatgeek.com/pepper-tickets/kansas-city-missouri-madrid-theatre-1-2027-03-09-8-pm/concert/18738950"
-  },
-  {
    "id": "sg-18951230",
    "title": "comehelpglo",
    "type": "music",
@@ -3878,6 +3821,17 @@
    "lat": 39.0953,
    "lon": -94.5761,
    "url": "https://seatgeek.com/comehelpglo-tickets/kansas-city-missouri-the-truman-2027-03-09-8-pm/concert/18951230"
+  },
+  {
+   "id": "sg-18738950",
+   "title": "Pepper with Sensamotion",
+   "type": "music",
+   "date": "2027-03-09",
+   "time": "20:00",
+   "venue": "Madrid Theatre - Kansas City",
+   "lat": 39.058,
+   "lon": -94.5862,
+   "url": "https://seatgeek.com/pepper-tickets/kansas-city-missouri-madrid-theatre-1-2027-03-09-8-pm/concert/18738950"
   },
   {
    "id": "sg-18785027",
@@ -5358,17 +5312,6 @@
    "url": "https://seatgeek.com/jack-jack-tickets/lawrence-kansas-bottleneck-2027-04-04-7-pm/concert/18706070"
   },
   {
-   "id": "sg-18655346",
-   "title": "From Ashes To New with Dark Divine, Nevertel, Hollow Pact",
-   "type": "music",
-   "date": "2027-04-04",
-   "time": "19:00",
-   "venue": "VooDoo Lounge at Harrah's Casino North Kansas City",
-   "lat": 39.14844,
-   "lon": -94.53532,
-   "url": "https://seatgeek.com/from-ashes-to-new-tickets/kansas-city-missouri-voodoo-lounge-at-harrah-s-casino-north-kansas-city-2027-04-04-7-pm/concert/18655346"
-  },
-  {
    "id": "sg-18900095",
    "title": "The Steel Wheels",
    "type": "music",
@@ -5378,6 +5321,17 @@
    "lat": 39.12051,
    "lon": -94.5488,
    "url": "https://seatgeek.com/the-steel-wheels-tickets/kansas-city-missouri-knuckleheads-4-2027-04-04-7-pm/concert/18900095"
+  },
+  {
+   "id": "sg-18655346",
+   "title": "From Ashes To New with Dark Divine, Nevertel, Hollow Pact",
+   "type": "music",
+   "date": "2027-04-04",
+   "time": "19:00",
+   "venue": "VooDoo Lounge at Harrah's Casino North Kansas City",
+   "lat": 39.14844,
+   "lon": -94.53532,
+   "url": "https://seatgeek.com/from-ashes-to-new-tickets/kansas-city-missouri-voodoo-lounge-at-harrah-s-casino-north-kansas-city-2027-04-04-7-pm/concert/18655346"
   },
   {
    "id": "jb-17180131",
@@ -5628,17 +5582,6 @@
    "url": "https://seatgeek.com/staind-tickets/kansas-city-missouri-t-mobile-center-2027-04-10-6-pm/concert/18654526"
   },
   {
-   "id": "sg-19006902",
-   "title": "Melrose Avenue",
-   "type": "music",
-   "date": "2027-04-10",
-   "time": "19:00",
-   "venue": "Warehouse On Broadway",
-   "lat": 39.0549,
-   "lon": -94.5906,
-   "url": "https://seatgeek.com/melrose-avenue-tickets/kansas-city-missouri-warehouse-on-broadway-2027-04-10-7-pm/concert/19006902"
-  },
-  {
    "id": "sg-19049543",
    "title": "August Burns Red",
    "type": "music",
@@ -5648,6 +5591,17 @@
    "lat": 39.0953,
    "lon": -94.5761,
    "url": "https://seatgeek.com/august-burns-red-tickets/kansas-city-missouri-the-truman-2027-04-10-7-pm/concert/19049543"
+  },
+  {
+   "id": "sg-19006902",
+   "title": "Melrose Avenue",
+   "type": "music",
+   "date": "2027-04-10",
+   "time": "19:00",
+   "venue": "Warehouse On Broadway",
+   "lat": 39.0549,
+   "lon": -94.5906,
+   "url": "https://seatgeek.com/melrose-avenue-tickets/kansas-city-missouri-warehouse-on-broadway-2027-04-10-7-pm/concert/19006902"
   },
   {
    "id": "sg-18813690",
@@ -5694,17 +5648,6 @@
    "url": "https://seatgeek.com/hysteria-tickets/kansas-city-missouri-voodoo-lounge-at-harrah-s-casino-north-kansas-city-2027-04-10-8-pm/concert/19000169"
   },
   {
-   "id": "sg-18754863",
-   "title": "Oscar Lindsey",
-   "type": "music",
-   "date": "2027-04-10",
-   "time": "20:00",
-   "venue": "The Rino",
-   "lat": 39.1423,
-   "lon": -94.5765,
-   "url": "https://seatgeek.com/oscar-lindsey-tickets/north-kansas-city-missouri-the-rino-2027-04-10-8-pm/concert/18754863"
-  },
-  {
    "id": "sg-19122142",
    "title": "Pink Talking Fish",
    "type": "music",
@@ -5714,6 +5657,17 @@
    "lat": 39.12051,
    "lon": -94.5488,
    "url": "https://seatgeek.com/pink-talking-fish-tickets/kansas-city-missouri-knuckleheads-4-2027-04-10-8-pm/concert/19122142"
+  },
+  {
+   "id": "sg-18754863",
+   "title": "Oscar Lindsey",
+   "type": "music",
+   "date": "2027-04-10",
+   "time": "20:00",
+   "venue": "The Rino",
+   "lat": 39.1423,
+   "lon": -94.5765,
+   "url": "https://seatgeek.com/oscar-lindsey-tickets/north-kansas-city-missouri-the-rino-2027-04-10-8-pm/concert/18754863"
   },
   {
    "id": "jb-17530426",
@@ -8486,17 +8440,6 @@
    "url": "https://www.kcstarlight.com/blog/2027-broadway-season-kansas-city"
   },
   {
-   "id": "sg-19036833",
-   "title": "Washington Spirit at Kansas City Current",
-   "type": "sports",
-   "date": "2027-08-07",
-   "time": null,
-   "venue": "CPKC Stadium",
-   "lat": 39.119606,
-   "lon": -94.566475,
-   "url": "https://seatgeek.com/kansas-city-current-tickets/national-womens-soccer/2027-08-07-3-30-am/19036833"
-  },
-  {
    "id": "sg-18792222",
    "title": "Milwaukee Milkmen at Kansas City Monarchs",
    "type": "sports",
@@ -8506,6 +8449,17 @@
    "lat": 39.124,
    "lon": -94.832,
    "url": "https://seatgeek.com/kansas-city-monarchs-tickets/baseball/2027-08-07-3-30-am/18792222"
+  },
+  {
+   "id": "sg-19036833",
+   "title": "Washington Spirit at Kansas City Current",
+   "type": "sports",
+   "date": "2027-08-07",
+   "time": null,
+   "venue": "CPKC Stadium",
+   "lat": 39.119606,
+   "lon": -94.566475,
+   "url": "https://seatgeek.com/kansas-city-current-tickets/national-womens-soccer/2027-08-07-3-30-am/19036833"
   },
   {
    "id": "star-mary-poppins-2027-08-07-1400",
